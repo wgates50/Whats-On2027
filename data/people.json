@@ -1,23 +1,6 @@
 {
-  "generatedAt": "2026-11-29T02:02:36.452Z",
+  "generatedAt": "2026-11-30T02:43:01.868Z",
   "people": [
-    {
-      "id": "1000mods",
-      "name": "1000mods",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.1000mods.com",
-        "spotify": "https://open.spotify.com/artist/7EgAHTw2PMP7a1tAEtue89",
-        "instagram": "https://www.instagram.com/1000mods/",
-        "youtube": "https://www.youtube.com/channel/UCyTnFnzE2cF8QAxKUP-mCHg"
-      },
-      "tm": [
-        "K8vZ9174VC0"
-      ],
-      "genres": [
-        "Music/Rock/Psychedelic"
-      ]
-    },
     {
       "id": "16-horsepower",
       "name": "16 Horsepower",
@@ -3759,23 +3742,6 @@
       ]
     },
     {
-      "id": "boy-harsher",
-      "name": "Boy Harsher",
-      "kind": "music",
-      "links": {
-        "homepage": "https://boyharsher.com/",
-        "spotify": "https://open.spotify.com/artist/2fAw9bgWrAoK8oawWVhcNw?autoplay=true",
-        "instagram": "https://www.instagram.com/boyharsher/",
-        "youtube": "https://www.youtube.com/channel/UCcwLVJ0hC4YnSfMRlolkVDw"
-      },
-      "tm": [
-        "K8vZ917p1D7"
-      ],
-      "genres": [
-        "Music/Alternative/Industrial"
-      ]
-    },
-    {
       "id": "brad-paisley",
       "name": "Brad Paisley",
       "kind": "music",
@@ -5177,22 +5143,6 @@
       ],
       "genres": [
         "Music/Alternative/Adult Alternative Pop/Rock"
-      ]
-    },
-    {
-      "id": "choir-boy",
-      "name": "Choir Boy",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/2EvEdhJhS6JhayAsJZyAyL",
-        "instagram": "https://www.instagram.com/choirboyslc/",
-        "youtube": "https://www.youtube.com/channel/UCcXatQnUt3jKK9No2s_t68A"
-      },
-      "tm": [
-        "K8vZ9171uUV"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
       ]
     },
     {
@@ -7098,17 +7048,6 @@
       ]
     },
     {
-      "id": "debasement",
-      "name": "deBasement",
-      "kind": "music",
-      "tm": [
-        "K8vZ917qUmf"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Rave"
-      ]
-    },
-    {
       "id": "declan-j-donovan",
       "name": "Declan J Donovan",
       "kind": "music",
@@ -7934,20 +7873,6 @@
       ]
     },
     {
-      "id": "dog-rotten",
-      "name": "Dog Rotten",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/dogrottenband/"
-      },
-      "tm": [
-        "K8vZ917-Uj0"
-      ],
-      "genres": [
-        "Music/Rock/Punk"
-      ]
-    },
-    {
       "id": "dog-unit",
       "name": "Dog Unit",
       "kind": "music",
@@ -8640,21 +8565,6 @@
       ]
     },
     {
-      "id": "edis",
-      "name": "EDIS",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/1AM52XHXnWAEqnQwpxTLWm",
-        "instagram": "https://www.instagram.com/edis/"
-      },
-      "tm": [
-        "K8vZ917OAqV"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
-      ]
-    },
-    {
       "id": "editors",
       "name": "Editors",
       "kind": "music",
@@ -9324,7 +9234,10 @@
         "K8vZ9175Mg7"
       ],
       "genres": [
-        "Music/R&B/R&B"
+        "Music/R&B/R&B",
+        "Music/R&B",
+        "Music/Soul",
+        "Music/Soulful House"
       ]
     },
     {
@@ -9602,23 +9515,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "face-up",
-      "name": "Face Up!",
-      "kind": "music",
-      "links": {
-        "homepage": "https://faceupuk.com/",
-        "spotify": "https://open.spotify.com/artist/0otrAfxDZj7KH3Ccjhnizg",
-        "instagram": "https://www.instagram.com/face_upuk/",
-        "youtube": "https://www.youtube.com/channel/UCEGCXQX8z7GDkP9kYpGUJ2w"
-      },
-      "tm": [
-        "K8vZ917rEEf"
-      ],
-      "genres": [
-        "Music/Rock/Hardcore Punk"
       ]
     },
     {
@@ -10229,17 +10125,6 @@
       ],
       "genres": [
         "Music/R&B/Soul"
-      ]
-    },
-    {
-      "id": "forrest-nolan",
-      "name": "Forrest Nolan",
-      "kind": "music",
-      "tm": [
-        "K8vZ917_-OV"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
       ]
     },
     {
@@ -10952,20 +10837,6 @@
       ]
     },
     {
-      "id": "gianna",
-      "name": "Gianna",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/4V2V6Rrf5Q3tmL6bj5SI0E"
-      },
-      "tm": [
-        "K8vZ917LhW0"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
-      ]
-    },
-    {
       "id": "giant-rooks",
       "name": "Giant Rooks",
       "kind": "music",
@@ -11121,20 +10992,6 @@
       ]
     },
     {
-      "id": "give-me-the-night",
-      "name": "Give Me the Night",
-      "kind": "music",
-      "links": {
-        "youtube": "https://www.youtube.com/watch"
-      },
-      "tm": [
-        "K8vZ917rPX7"
-      ],
-      "genres": [
-        "Music/R&B/Soul"
-      ]
-    },
-    {
       "id": "give-me-the-night-george-bensons-birthday",
       "name": "Give Me the Night: George Benson's Birthday",
       "kind": "music",
@@ -11143,17 +11000,6 @@
       ],
       "genres": [
         "Music/Jazz/Jazz Funk"
-      ]
-    },
-    {
-      "id": "give-me-the-night-the-best-of-george-benson",
-      "name": "Give Me The Night: The Best of George Benson",
-      "kind": "music",
-      "tm": [
-        "K8vZ917OkU0"
-      ],
-      "genres": [
-        "Music/Jazz/Soul Jazz"
       ]
     },
     {
@@ -12898,17 +12744,6 @@
       ]
     },
     {
-      "id": "iain-stirling",
-      "name": "Iain Stirling",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ91745Y7"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "iamddb",
       "name": "IAMDDB",
       "kind": "music",
@@ -13480,17 +13315,6 @@
       ],
       "genres": [
         "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ]
-    },
-    {
-      "id": "ira-katsouda",
-      "name": "Ira Katsouda",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917x1af"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -14370,18 +14194,6 @@
       ],
       "genres": [
         "Music/Country/Country"
-      ]
-    },
-    {
-      "id": "jellyskin",
-      "name": "Jellyskin",
-      "kind": "music",
-      "genres": [
-        "Music/Indie",
-        "Music/Punk",
-        "Music/Experimental",
-        "Music/New Wave",
-        "Music/Hardcore Punk"
       ]
     },
     {
@@ -17636,20 +17448,6 @@
       ]
     },
     {
-      "id": "luke-morley",
-      "name": "Luke Morley",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/lukemorleymusic"
-      },
-      "tm": [
-        "K8vZ917qD1V"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
-      ]
-    },
-    {
       "id": "luke-white",
       "name": "Luke White",
       "kind": "music",
@@ -18383,6 +18181,22 @@
       ]
     },
     {
+      "id": "marvin-muoneke",
+      "name": "Marvin Muoneké",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/5YFQ8yR5mbP7edeuWZWL5F",
+        "instagram": "https://www.instagram.com/marvinmuonekeofficial/#",
+        "youtube": "https://www.youtube.com/channel/UCcMKTxGgbnh7RrWhlOOrIKQ"
+      },
+      "tm": [
+        "K8vZ917r9QV"
+      ],
+      "genres": [
+        "Music/Jazz/Jazz"
+      ]
+    },
+    {
       "id": "mary-bourke",
       "name": "Mary Bourke",
       "kind": "comedy",
@@ -18936,17 +18750,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "menace",
-      "name": "Menace",
-      "kind": "music",
-      "tm": [
-        "K8vZ917uGff"
-      ],
-      "genres": [
-        "Music/Rock/Alternative Rock"
       ]
     },
     {
@@ -19605,18 +19408,6 @@
       ],
       "genres": [
         "Music/Rock/Folk Rock"
-      ]
-    },
-    {
-      "id": "moni-jitchell",
-      "name": "Moni Jitchell",
-      "kind": "music",
-      "genres": [
-        "Music/Indie",
-        "Music/Punk",
-        "Music/Experimental",
-        "Music/New Wave",
-        "Music/Hardcore Punk"
       ]
     },
     {
@@ -21790,20 +21581,6 @@
       ]
     },
     {
-      "id": "our-lives-in-cinema",
-      "name": "Our Lives In Cinema",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/our_lives_in_cinema/"
-      },
-      "tm": [
-        "K8vZ917qWtf"
-      ],
-      "genres": [
-        "Music/Alternative/Alternative"
-      ]
-    },
-    {
       "id": "our-man-in-the-field",
       "name": "Our Man In the Field",
       "kind": "music",
@@ -22138,21 +21915,6 @@
       ]
     },
     {
-      "id": "pass-the-meerkat",
-      "name": "Pass the Meerkat",
-      "kind": "theatre",
-      "links": {
-        "spotify": "https://open.spotify.com/show/35QfAzsh3JcvO6fxz1pmvl",
-        "instagram": "https://www.instagram.com/passthemeerkat/"
-      },
-      "tm": [
-        "K8vZ917-hP7"
-      ],
-      "genres": [
-        "Arts & Theatre/Theatre/Podcast"
-      ]
-    },
-    {
       "id": "passenger",
       "name": "Passenger",
       "kind": "music",
@@ -22264,6 +22026,20 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "paul-dawkins",
+      "name": "Paul Dawkins",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/7ETBL7fPNhivo3VZa1HWvd"
+      },
+      "tm": [
+        "K8vZ917-OzV"
+      ],
+      "genres": [
+        "Music/Reggae/Lovers Rock"
       ]
     },
     {
@@ -23402,22 +23178,6 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Urban"
-      ]
-    },
-    {
-      "id": "raquel-rodriguez",
-      "name": "Raquel Rodriguez",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.raquel.la/",
-        "spotify": "https://open.spotify.com/artist/7CPwAwFBnruFlDqUQCrM1Q",
-        "instagram": "https://www.instagram.com/rqlrod/"
-      },
-      "tm": [
-        "K8vZ9174Ss7"
-      ],
-      "genres": [
-        "Music/R&B/Soul"
       ]
     },
     {
@@ -27775,37 +27535,6 @@
       ]
     },
     {
-      "id": "tank-and-the-bangas",
-      "name": "Tank and the Bangas",
-      "kind": "music",
-      "links": {
-        "homepage": "http://www.tankandthebangas.com/",
-        "spotify": "https://open.spotify.com/artist/5cAtakaadWHJLxmGKrKcX7",
-        "instagram": "https://www.instagram.com/tankandthebangas",
-        "youtube": "https://www.youtube.com/user/TankandtheBangas"
-      },
-      "tm": [
-        "K8vZ917oV9f"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
-      ]
-    },
-    {
-      "id": "tape-it-shut",
-      "name": "Tape It Shut",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/tapeitshut/"
-      },
-      "tm": [
-        "K8vZ917-zZ0"
-      ],
-      "genres": [
-        "Music/Rock/Punk"
-      ]
-    },
-    {
       "id": "taqbir",
       "name": "Taqbir",
       "kind": "music",
@@ -29108,14 +28837,6 @@
       ]
     },
     {
-      "id": "the-gangsters",
-      "name": "the gangsters",
-      "kind": "music",
-      "genres": [
-        "Music/Ska"
-      ]
-    },
-    {
       "id": "the-gems",
       "name": "The Gems",
       "kind": "music",
@@ -29624,17 +29345,6 @@
       ]
     },
     {
-      "id": "the-little-angels",
-      "name": "The Little Angels",
-      "kind": "music",
-      "tm": [
-        "K8vZ9171y17"
-      ],
-      "genres": [
-        "Music/Metal/Heavy Metal"
-      ]
-    },
-    {
       "id": "the-lives-of-others",
       "name": "The Lives of Others",
       "kind": "theatre",
@@ -29646,17 +29356,6 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Drama"
-      ]
-    },
-    {
-      "id": "the-lord-of-the-rings-the-fellowship-of-the-ring-in-concert",
-      "name": "The Lord of the Rings: The Fellowship of the Ring in Concert",
-      "kind": "music",
-      "tm": [
-        "K8vZ917qM_7"
-      ],
-      "genres": [
-        "Arts & Theatre/Classical/Symphonic"
       ]
     },
     {
@@ -31414,17 +31113,6 @@
       ]
     },
     {
-      "id": "tigertailz",
-      "name": "Tigertailz",
-      "kind": "music",
-      "tm": [
-        "K8vZ917KlHV"
-      ],
-      "genres": [
-        "Music/Metal/Hair Metal"
-      ]
-    },
-    {
       "id": "till-lindemann",
       "name": "Till Lindemann",
       "kind": "music",
@@ -31509,17 +31197,6 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Musical"
-      ]
-    },
-    {
-      "id": "to-die-for-a-comedy",
-      "name": "To Die For (A Comedy)",
-      "kind": "music",
-      "tm": [
-        "K8vZ917O1J7"
-      ],
-      "genres": [
-        "Arts & Theatre/Opera/Opera"
       ]
     },
     {
@@ -32548,20 +32225,6 @@
       ]
     },
     {
-      "id": "vampire-slumber-party",
-      "name": "Vampire Slumber Party",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/vampire_slumber_party/"
-      },
-      "tm": [
-        "K8vZ917-zZV"
-      ],
-      "genres": [
-        "Music/Alternative/Alternative"
-      ]
-    },
-    {
       "id": "van-morrison-alumni-band",
       "name": "Van Morrison Alumni Band",
       "kind": "music",
@@ -32904,17 +32567,6 @@
       ]
     },
     {
-      "id": "vortex-jam-session",
-      "name": "Vortex Jam Session",
-      "kind": "music",
-      "tm": [
-        "K8vZ917L73f"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "vraell",
       "name": "Vraell",
       "kind": "music",
@@ -33192,20 +32844,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "what-did-you-expect",
-      "name": "What Did You Expect?",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/sowhatdidyouexpect/"
-      },
-      "tm": [
-        "K8vZ917LNdV"
-      ],
-      "genres": [
-        "Music/Rock/Punk"
       ]
     },
     {
@@ -34084,468 +33722,6 @@
   ],
   "elsewhere": [
     {
-      "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-J8K&date=2026-11-29&time=1.00PM",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": "2027-06-28",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-11-29",
-        "times": [],
-        "days": "10011111001111100111111110001111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111"
-      },
-      "genres": [
-        "Music/Pop/Electro Pop"
-      ],
-      "people": [
-        "abba-voyage"
-      ],
-      "venueName": "ABBA Arena"
-    },
-    {
-      "id": "~blue-note-london:event-230065049de00980",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Tank and the Bangas",
-      "url": "https://www.ticketmaster.co.uk/tank-and-the-bangas-london-29-11-2026/event/230065049DE00980",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/e/c49/f80f928c-4bcc-4211-bafb-cae942a0cc49_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Doors open at 17:00, two hours before the event starts",
-      "genres": [
-        "Music/R&B/R&B"
-      ],
-      "people": [
-        "tank-and-the-bangas"
-      ],
-      "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-sunday-soul-sessions-tickets-m79q02-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Sunday Soul Sessions",
-      "url": "https://www.universe.com/events/sunday-soul-sessions-tickets-M79Q02?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-23",
-      "startTime": "12:30",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "sunday-soul-sessions"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~dream-bags-jaguar-shoes:moni-jitchell-aware-tour-london-sunday-29-november-43163152",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "Moni Jitchell - 'AWARE' Tour, London - Sunday 29 November",
-      "url": "https://www.skiddle.com/whats-on/London/Dream-Bags-Jaguar-Shoes/Moni-Jitchell---AWARE-Tour-London---Sunday-29-November/43163152/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-08",
-      "startTime": "19:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/3/0/9/2468064_00e3da18_moni-jitchell-aware-tour-london-sunday-29-november.jpg",
-      "description": "Moni Jitchell w/ support from jellyskin and Rubbernecking",
-      "genres": [
-        "Music/Indie",
-        "Music/Punk",
-        "Music/Experimental",
-        "Music/New Wave",
-        "Music/Hardcore Punk"
-      ],
-      "people": [
-        "jellyskin",
-        "moni-jitchell"
-      ],
-      "venueName": "Dream Bags Jaguar Shoes"
-    },
-    {
-      "id": "~jazz-cafe:raquel-rodriguez-evening-show-jazz-cafe-tickets-14108574-referral-id-tmfeed",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Raquel Rodriguez (Evening Show)",
-      "url": "https://www.ticketweb.uk/event/raquel-rodriguez-evening-show-jazz-cafe-tickets/14108574?REFERRAL_ID=tmfeed",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/a/f72/02783911-b72c-43be-9e92-85be80f1ff72_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "raquel-rodriguez"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~jazz-cafe:raquel-rodriguez-evening-show-jazz-cafe-tickets-14108594-referral-id-tmfeed",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Raquel Rodriguez (Evening Show) - Restaurant",
-      "url": "https://www.ticketweb.uk/event/raquel-rodriguez-evening-show-jazz-cafe-tickets/14108594?REFERRAL_ID=tmfeed",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/a/f72/02783911-b72c-43be-9e92-85be80f1ff72_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "raquel-rodriguez"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~jazz-cafe:raquel-rodriguez-matinee-show-jazz-cafe-tickets-14108544-referral-id-tmfeed",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Raquel Rodriguez (Matinee Show)",
-      "url": "https://www.ticketweb.uk/event/raquel-rodriguez-matinee-show-jazz-cafe-tickets/14108544?REFERRAL_ID=tmfeed",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "16:00",
-      "image": "https://s1.ticketm.net/dam/a/f72/02783911-b72c-43be-9e92-85be80f1ff72_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "raquel-rodriguez"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~jazz-cafe:raquel-rodriguez-matinee-show-jazz-cafe-tickets-14108564-referral-id-tmfeed",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Raquel Rodriguez (Matinee Show) - Restaurant",
-      "url": "https://www.ticketweb.uk/event/raquel-rodriguez-matinee-show-jazz-cafe-tickets/14108564?REFERRAL_ID=tmfeed",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "16:00",
-      "image": "https://s1.ticketm.net/dam/a/f72/02783911-b72c-43be-9e92-85be80f1ff72_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "raquel-rodriguez"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-face-up-tickets-7gprz1-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Face Up",
-      "url": "https://www.universe.com/events/face-up-tickets-7GPRZ1?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "14:00",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Hardcore Punk"
-      ],
-      "people": [
-        "face-up",
-        "dog-rotten",
-        "tape-it-shut",
-        "our-lives-in-cinema",
-        "vampire-slumber-party",
-        "what-did-you-expect"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~o2-forum-kentish-town:event-3e00644dcbc15a8b",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Little Angels present Big Bad And Back Tour",
-      "url": "https://www.ticketmaster.co.uk/little-angels-present-big-bad-and-london-29-11-2026/event/3E00644DCBC15A8B",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/a/d82/4a58c6a0-f206-4e65-88e4-6d902676dd82_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Security -- Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag -- and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must ",
-      "genres": [
-        "Music/Metal/Nu-Metal"
-      ],
-      "people": [
-        "the-little-angels",
-        "luke-morley",
-        "tigertailz"
-      ],
-      "venueName": "O2 Forum Kentish Town"
-    },
-    {
-      "id": "~outernet-live:event-370064a8a207362f",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "EDIS",
-      "url": "https://www.ticketmaster.co.uk/edis-london-29-11-2026/event/370064A8A207362F",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/c0b/0cbb13ae-729a-4a28-b136-6d38ae1d7c0b_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Pop/Electro Pop"
-      ],
-      "people": [
-        "edis"
-      ],
-      "venueName": "Outernet Live"
-    },
-    {
-      "id": "~president-hotel:book-1gltr-faulty-towers-the-dining-experience-in-londons-west-end-2024",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Faulty Towers the Dining Experience",
-      "url": "https://theatre.ticketmaster.co.uk/book/1GLTR-faulty-towers-the-dining-experience-in-londons-west-end-2024/#perf=1GLTR-22D&date=2026-11-29&time=1.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": "2027-11-28",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/15e/dda96bd9-563a-48b8-95e1-7226ffd7715e_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-11-29",
-        "times": [
-          "12:30",
-          "13:30",
-          "14:30",
-          "18:30",
-          "19:30"
-        ],
-        "days": "a00gigia00gigia00gigi2.................ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi400gggi200gggi200gggi2000ggi200gggi200gggi200gggi200gggi200gggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi0000ggi2000ggi2000ggg2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi100gggi200gggi200gigia00gigia"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Comedy"
-      ],
-      "people": [
-        "faulty-towers-the-dining-experience"
-      ],
-      "venueName": "President Hotel"
-    },
-    {
-      "id": "~seven-dials-club:events-ira-katsouda-tickets-n9fh26-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Ira Katsouda - \"Όμορφες Σκέψεις\"",
-      "url": "https://www.universe.com/events/ira-katsouda-tickets-N9FH26?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-04",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "ira-katsouda"
-      ],
-      "venueName": "Seven Dials Club"
-    },
-    {
-      "id": "~soul-mama-islington:events-benna-brunch-unplugged-a-musical-renaissance-tickets-mf5xzg-ref-ticketmas",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Benna Brunch Unplugged – A Musical Renaissance",
-      "url": "https://www.universe.com/events/benna-brunch-unplugged-a-musical-renaissance-tickets-MF5XZG?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-06",
-      "startTime": "12:00",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Alternative Rock"
-      ],
-      "people": [
-        "menace"
-      ],
-      "venueName": "Soul Mama Islington"
-    },
-    {
-      "id": "~soul-mama-islington:events-give-me-the-night-george-benson-s-greatest-hits-tickets-ysgr9p-ref-ticket",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Give Me the Night | George Benson’s Greatest Hits!",
-      "url": "https://www.universe.com/events/give-me-the-night-george-benson-s-greatest-hits-tickets-YSGR9P?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:30",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Soul Jazz"
-      ],
-      "people": [
-        "give-me-the-night-the-best-of-george-benson",
-        "give-me-the-night"
-      ],
-      "venueName": "Soul Mama Islington"
-    },
-    {
-      "id": "~the-garage:events-1000mods-tickets-dsf5wg-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "1000MODS",
-      "url": "https://www.universe.com/events/1000mods-tickets-DSF5WG?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/771/14020b55-f1bd-4fd9-8ad4-d518c52cf771_596171_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Psychedelic"
-      ],
-      "people": [
-        "1000mods"
-      ],
-      "venueName": "The Garage"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-W&date=2026-11-29&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-11-29",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "33333333333333333333333331023333103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-lower-third:events-forrest-nolan-tickets-m5ljfy-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Forrest Nolan",
-      "url": "https://www.universe.com/events/forrest-nolan-tickets-M5LJFY?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/e83/ca9d73b0-e06b-42e5-843e-173dcd8f7e83_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Pop/Pop"
-      ],
-      "people": [
-        "forrest-nolan",
-        "gianna"
-      ],
-      "venueName": "The Lower Third"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-23C&date=2026-11-29&time=4.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": "2027-11-28",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-11-29",
-        "times": [],
-        "days": "100111110011111001111101100110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
-    },
-    {
-      "id": "~vortex-jazz-club:events-vortex-jam-session-tickets-42fqhs-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Vortex Jam Session",
-      "url": "https://www.universe.com/events/vortex-jam-session-tickets-42FQHS?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-11-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:45",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "vortex-jam-session"
-      ],
-      "venueName": "Vortex Jazz Club"
-    },
-    {
       "id": "~blue-note-london:event-2300652f1031220c",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -34657,6 +33833,34 @@
         "i-dont-know-how-but-they-found-me"
       ],
       "venueName": "The Dome London"
+    },
+    {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-Y&date=2026-11-30&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-11-30",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-11-30",
+        "times": [
+          "12:45",
+          "18:45"
+        ],
+        "days": "3333333333333333333333331023333103"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
     },
     {
       "id": "~boisdale-canary-wharf:events-boisdale-christmas-all-stars-tickets-bzx5f1-ref-ticketmaster",
@@ -34955,6 +34159,31 @@
       "venueName": "Underworld"
     },
     {
+      "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "ABBA Voyage",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-J9H&date=2026-12-02&time=7.45PM",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-02",
+      "endDate": "2027-06-28",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-02",
+        "times": [],
+        "days": "11111001111100111111110001111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111"
+      },
+      "genres": [
+        "Music/Pop/Electro Pop"
+      ],
+      "people": [
+        "abba-voyage"
+      ],
+      "venueName": "ABBA Arena"
+    },
+    {
       "id": "~blue-note-london:event-23006527b1c827a6",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35113,6 +34342,37 @@
       "venueName": "Piano Bar Soho"
     },
     {
+      "id": "~president-hotel:book-1gltr-faulty-towers-the-dining-experience-in-londons-west-end-2024",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Faulty Towers the Dining Experience",
+      "url": "https://theatre.ticketmaster.co.uk/book/1GLTR-faulty-towers-the-dining-experience-in-londons-west-end-2024/#perf=1GLTR-22F&date=2026-12-02&time=7.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-02",
+      "endDate": "2027-11-28",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/15e/dda96bd9-563a-48b8-95e1-7226ffd7715e_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-02",
+        "times": [
+          "12:30",
+          "13:30",
+          "14:30",
+          "18:30",
+          "19:30"
+        ],
+        "days": "gigia00gigia00gigi2.................ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi400gggi200gggi200gggi2000ggi200gggi200gggi200gggi200gggi200gggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi0000ggi2000ggi2000ggg2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi100gggi200gggi200gigia00gigia"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Comedy"
+      ],
+      "people": [
+        "faulty-towers-the-dining-experience"
+      ],
+      "venueName": "President Hotel"
+    },
+    {
       "id": "~scala:events-martin-luke-brown-tickets-9ncbkd-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35177,6 +34437,31 @@
         "ugly-ozo"
       ],
       "venueName": "The Lower Third"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-23E&date=2026-12-02&time=7.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-02",
+      "endDate": "2027-11-28",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-02",
+        "times": [],
+        "days": "111110011111001111101100110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
     },
     {
       "id": "~the-troubadour:events-just-like-honey-scarsdale-fats-mayfair-hallowed-ground-more-tickets-gfw28",
@@ -35246,6 +34531,27 @@
         "phil-durrant"
       ],
       "venueName": "Vortex Jazz Club"
+    },
+    {
+      "id": "~21-soho:events-thursday-comedy-club-london-covent-garden-tickets-j1lb2h-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Thursday Comedy Club London | Covent Garden",
+      "url": "https://www.universe.com/events/thursday-comedy-club-london-covent-garden-tickets-J1LB2H?ref=ticketmaster",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-03",
+      "endDate": null,
+      "firstSeen": "2026-11-30",
+      "startTime": "20:00",
+      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ],
+      "people": [
+        "comedy-carnival"
+      ],
+      "venueName": "21 Soho"
     },
     {
       "id": "~229:events-the-family-silver-tickets-mcwl76-ref-ticketmaster",
@@ -35353,27 +34659,6 @@
         ],
         "days": "12200001220000122............22000002200000220000122000012200000220000122000002200001220000022000012200001220000122000002200000220000122000002200001220000022000012200000220000122"
       },
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "comedy-carnival"
-      ],
-      "venueName": "Comedy Carnival Covent Garden"
-    },
-    {
-      "id": "~comedy-carnival-covent-garden:events-thursday-comedy-club-london-covent-garden-tickets-j1lb2h-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Thursday Comedy Club London | Covent Garden",
-      "url": "https://www.universe.com/events/thursday-comedy-club-london-covent-garden-tickets-J1LB2H?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-03",
-      "endDate": null,
-      "firstSeen": "2026-11-20",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
       ],
@@ -36962,6 +36247,27 @@
       "venueName": "26 Leake Street"
     },
     {
+      "id": "~boisdale-canary-wharf:events-sunday-soul-sessions-tickets-l3gz7f-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Sunday Soul Sessions",
+      "url": "https://www.universe.com/events/sunday-soul-sessions-tickets-L3GZ7F?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-06",
+      "endDate": null,
+      "firstSeen": "2026-11-30",
+      "startTime": "12:30",
+      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/R&B/Soul"
+      ],
+      "people": [
+        "sunday-soul-sessions"
+      ],
+      "venueName": "Boisdale, Canary Wharf"
+    },
+    {
       "id": "~electric-brixton:events-tiffany-day-tickets-3x2s5y-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -37936,6 +37242,29 @@
       "venueName": "St John's Church, Hyde Park"
     },
     {
+      "id": "~the-02-peninsula-square-se10-0dx-london:ocean-colour-scene-02-arena-wednesday-9th-december-2026-43242555",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Ocean Colour Scene 02 Arena Wednesday 9th December 2026",
+      "url": "https://www.skiddle.com/whats-on/London/The-02-Peninsula-Square%2C-SE10-0DX-London%2C-UK/Ocean-Colour-Scene-02-Arena-Wednesday-9th-December-2026/43242555/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-09",
+      "endDate": null,
+      "firstSeen": "2026-11-30",
+      "startTime": "19:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/7/e/c/2480752_2aa68fa7_ocean-colour-scene-02-arena-wednesday-9th-december-2026.jpg",
+      "description": "2 Tickets to Ocean Colour scene Wednesday 9th December lower level seated Row V Section 106 Seats 170 & 171",
+      "genres": [
+        "Live music"
+      ],
+      "people": [
+        "ocean-colour-scene",
+        "the-enemy"
+      ],
+      "venueName": "The 02 Peninsula Square, SE10 0DX London, UK"
+    },
+    {
       "id": "~the-george-tavern:event-37006563a3542873",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -38064,6 +37393,27 @@
         "zena"
       ],
       "venueName": "Blue Note London"
+    },
+    {
+      "id": "~comedy-carnival-covent-garden:events-thursday-comedy-club-london-covent-garden-tickets-07xyck-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Thursday Comedy Club London | Covent Garden",
+      "url": "https://www.universe.com/events/thursday-comedy-club-london-covent-garden-tickets-07XYCK?ref=ticketmaster",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-10",
+      "endDate": null,
+      "firstSeen": "2026-11-30",
+      "startTime": "20:00",
+      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ],
+      "people": [
+        "comedy-carnival"
+      ],
+      "venueName": "Comedy Carnival Covent Garden"
     },
     {
       "id": "~downstairs-at-the-dome:event-37006536b28a3948",
@@ -41066,28 +40416,6 @@
       "venueName": "O2 Forum Kentish Town"
     },
     {
-      "id": "~the-cabbage-patch:the-gangsters-at-skamass-42736383",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "The Gangsters at skamass",
-      "url": "https://www.skiddle.com/whats-on/Twickenham/The-Cabbage-Patch/The-Gangsters-at-skamass/42736383/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-19",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "20:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/6/0/6/2342474_954092b1_the-gangsters-at-skamass.jpg",
-      "description": "The Gangsters are a south coast ska and 2-tone band celebrating the music of madness bad manners the specials and the beat etc. packed dance floors",
-      "genres": [
-        "Music/Ska"
-      ],
-      "people": [
-        "the-gangsters"
-      ],
-      "venueName": "The Cabbage Patch"
-    },
-    {
       "id": "~basing-house:absolute-amy-amy-winehouse-tribute-42498392",
       "venueId": "",
       "sourceId": "skiddle",
@@ -43381,6 +42709,27 @@
         "isaiah-rashad"
       ],
       "venueName": "O2 Forum Kentish Town"
+    },
+    {
+      "id": "~soul-mama-islington:events-the-marvin-muoneke-quartet-tickets-21zc4s-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Marvin Muoneké Quartet",
+      "url": "https://www.universe.com/events/the-marvin-muoneke-quartet-tickets-21ZC4S?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-14",
+      "endDate": null,
+      "firstSeen": "2026-11-30",
+      "startTime": "18:30",
+      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Jazz/Jazz"
+      ],
+      "people": [
+        "marvin-muoneke"
+      ],
+      "venueName": "Soul Mama Islington"
     },
     {
       "id": "~swimmer-at-the-grafton:good-ship-comedy-feat-shappi-khorsandi-43221492",
@@ -55679,6 +55028,27 @@
         "charlotte-cardin"
       ],
       "venueName": "O2 Forum Kentish Town"
+    },
+    {
+      "id": "~soul-mama-islington:events-paul-dawkins-lovers-rock-dinner-tickets-hd5b60-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Paul Dawkins | Lovers Rock Dinner",
+      "url": "https://www.universe.com/events/paul-dawkins-lovers-rock-dinner-tickets-HD5B60?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-05-01",
+      "endDate": null,
+      "firstSeen": "2026-11-30",
+      "startTime": "18:30",
+      "image": "https://s1.ticketm.net/dam/c/27e/458d1b62-6e4f-4ffd-8941-9ed303d8e27e_106041_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Reggae/Lovers Rock"
+      ],
+      "people": [
+        "paul-dawkins"
+      ],
+      "venueName": "Soul Mama Islington"
     },
     {
       "id": "~the-grace-london:events-robert-grace-tickets-428k3n-ref-ticketmaster",
