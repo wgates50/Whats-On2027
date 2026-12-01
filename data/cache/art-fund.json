@@ -705,10 +705,6 @@
    },
    "at": "2026-11-30"
   },
-  "https://www.artfund.org/explore/exhibitions/2026/03/25/american-connections": {
-   "raw": null,
-   "at": "2026-11-30"
-  },
   "https://www.artfund.org/explore/exhibitions/2026/03/25/soldierly-splendour-the-1st-duke-of-wellingtons-military-uniforms": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2026/03/25/soldierly-splendour-the-1st-duke-of-wellingtons-military-uniforms",
@@ -724,38 +720,6 @@
     "cancelled": false
    },
    "at": "2026-11-24"
-  },
-  "https://www.artfund.org/explore/exhibitions/2026/03/26/the-coming-of-age": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/03/26/the-coming-of-age",
-    "title": "The Coming of Age",
-    "dates": {
-     "startDate": "2026-03-26",
-     "endDate": "2026-11-29"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/7D841B41-9DB3-4851-A6E8B9D0C98EE1D5/f2d0c0bbb02707b47a38116aece20b4d-md.png",
-    "description": "An exploration of ageing and how society can support longer lives",
-    "venueName": "Wellcome Collection, London",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-11-26"
-  },
-  "https://www.artfund.org/explore/exhibitions/2026/03/27/four-seasons": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/03/27/four-seasons",
-    "title": "Four Seasons",
-    "dates": {
-     "startDate": "2026-03-27",
-     "endDate": "2026-11-29"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/6e22e747-99c3-4b07-a681-7e57269a2ab0/8d47b49e3d73dac260a790dab3cb7c75-md.png",
-    "description": "Light, landscape and memory explored through unique father-daughter collaboration",
-    "venueName": "Waddesdon Manor, Aylesbury",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-11-26"
   },
   "https://www.artfund.org/explore/exhibitions/2026/03/27/frank-bowling-seeking-the-sublime": {
    "raw": {
@@ -916,10 +880,6 @@
     "cancelled": false
    },
    "at": "2026-11-26"
-  },
-  "https://www.artfund.org/explore/exhibitions/2026/04/15/the-rothschild-story": {
-   "raw": null,
-   "at": "2026-11-30"
   },
   "https://www.artfund.org/explore/exhibitions/2026/04/18/the-music-is-black-a-british-story": {
    "raw": {
@@ -1112,22 +1072,6 @@
     "cancelled": false
    },
    "at": "2026-11-26"
-  },
-  "https://www.artfund.org/explore/exhibitions/2026/05/23/winston-churchill-the-painter": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/05/23/winston-churchill-the-painter",
-    "title": "Winston Churchill: The Painter",
-    "dates": {
-     "startDate": "2026-05-23",
-     "endDate": "2026-11-29"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/6027B305-3FE0-421F-AB34C447B2D1EE65/326a1463764159a1b6b7c9d02eab3156-md.jpg",
-    "description": "Explore the artistic world of Winston Churchill beyond his political career.",
-    "venueName": "The Wallace Collection, London",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-11-29"
   },
   "https://www.artfund.org/explore/exhibitions/2026/05/27/make-believe": {
    "raw": {
@@ -1431,7 +1375,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/07/16/folkmoot": {
    "raw": {
@@ -2553,22 +2497,6 @@
    },
    "at": "2026-11-26"
   },
-  "https://www.artfund.org/explore/exhibitions/2026/10/02/paola-estrella-deep-time-currents": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/10/02/paola-estrella-deep-time-currents",
-    "title": "Paola Estrella: Deep Time Currents",
-    "dates": {
-     "startDate": "2026-10-02",
-     "endDate": "2026-11-29"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/a8843a70-404d-4a31-9b19-710cd47b7319/fb00d994eb36acbce2f84f89600eb6eb-md.jpg",
-    "description": "Deep Time Currents is a new iteration of The Cenote Ring, bringing together painting, moving image, sound & garments.",
-    "venueName": "Orleans House Gallery, Twickenham",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-11-29"
-  },
   "https://www.artfund.org/explore/exhibitions/2026/10/03/ancient-landscape-modern-times": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2026/10/03/ancient-landscape-modern-times",
@@ -2644,22 +2572,6 @@
     "image": "https://d3ir5jsauc24hh.cloudfront.net/0b63c2cf-41b9-4d40-b59b-aafa77ef5866/a5b1d805694db58424b5be92845f3f3d-md.jpg",
     "description": "This unique art exhibition explores the cultural world of fungi through a lens of scientific enquiry.",
     "venueName": "Royal Albert Memorial Museum & Art Gallery (RAMM), Exeter",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-11-29"
-  },
-  "https://www.artfund.org/explore/exhibitions/2026/10/03/marking-out-the-boundaries": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/10/03/marking-out-the-boundaries",
-    "title": "Marking Out the Boundaries",
-    "dates": {
-     "startDate": "2026-10-03",
-     "endDate": "2026-11-30"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/f34ab345-abf0-4741-ac90-d6b9d1c9f543/d11d58d13278d1e64873609bd8943c80-md.png",
-    "description": "Athelhampton’s East Wing Gallery: abstract landscape paintings by Day Bowman with sculptural basketry by Henrietta Irving",
-    "venueName": "Athelhampton House & Gardens, Dorchester",
     "schemaType": "Event",
     "cancelled": false
    },
@@ -3433,22 +3345,6 @@
    },
    "at": "2026-11-26"
   },
-  "https://www.artfund.org/explore/exhibitions/2026/10/21/standing-with-giants": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/10/21/standing-with-giants",
-    "title": "Standing with Giants",
-    "dates": {
-     "startDate": "2026-10-21",
-     "endDate": "2026-11-29"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/c8750b8a-08a2-4a81-8134-98842d244b7b/aaf1755c0ba730edd69269847b8e0975-md.jpg",
-    "description": "Standing with Giants is returning to Waddesdon Manor with their D-Day 1475 installation in Autumn 2026.",
-    "venueName": "Waddesdon Manor, Aylesbury",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-11-24"
-  },
   "https://www.artfund.org/explore/exhibitions/2026/10/23/a-call-to-art-william-morris-and-the-pre-raphaelites-6a58c1fbde5fc": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2026/10/23/a-call-to-art-william-morris-and-the-pre-raphaelites-6a58c1fbde5fc",
@@ -3863,7 +3759,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-22"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/07/peter-beard-a-walk-on-the-wild-side": {
    "raw": {
@@ -3991,7 +3887,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-18"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/12/vanessa-bell-and-duncan-grant-inside-bloomsbury": {
    "raw": {
@@ -4135,7 +4031,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-23"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/14/people-watching": {
    "raw": {
@@ -4152,6 +4048,22 @@
     "cancelled": false
    },
    "at": "2026-11-26"
+  },
+  "https://www.artfund.org/explore/exhibitions/2026/11/14/roman-scotland-life-on-the-edge-of-empire": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2026/11/14/roman-scotland-life-on-the-edge-of-empire",
+    "title": "Roman Scotland: Life on the Edge of Empire",
+    "dates": {
+     "startDate": "2026-11-14",
+     "endDate": "2027-04-18"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/F2142431-6114-4E1F-A5058C814B8E0D85/8b1976580ac3c0d8fe89cce7b0502f32-md.jpg",
+    "description": "Journey beyond Hadrian’s Wall to uncover the untold stories of Rome’s northernmost frontier.",
+    "venueName": "National Museum of Scotland, Edinburgh",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/14/the-pleasure-garden-by-lubaina-himid-and-rebecca-chesney": {
    "raw": {
@@ -4247,7 +4159,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-22"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/21/alfred-wallis-an-artists-artist": {
    "raw": {
@@ -4473,6 +4385,22 @@
    },
    "at": "2026-11-24"
   },
+  "https://www.artfund.org/explore/exhibitions/2026/11/21/van-eyck-the-portraits": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2026/11/21/van-eyck-the-portraits",
+    "title": "Van Eyck: The Portraits",
+    "dates": {
+     "startDate": "2026-11-21",
+     "endDate": "2027-04-11"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/E4C41753-56DC-4A8A-BA00294CDB1AB616/4b453337e47b69a0c8de6b4eefafa80f-md.jpg",
+    "description": "Come face to face with the people who inspired a revolution in portrait painting.",
+    "venueName": "National Gallery, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-01"
+  },
   "https://www.artfund.org/explore/exhibitions/2026/11/23/ross-loveday-a-journey-in-carborundum": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2026/11/23/ross-loveday-a-journey-in-carborundum",
@@ -4680,6 +4608,38 @@
     "cancelled": false
    },
    "at": "2026-11-29"
+  },
+  "https://www.artfund.org/explore/exhibitions/2026/12/05/john-akomfrah-listening-all-night-to-the-rain": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2026/12/05/john-akomfrah-listening-all-night-to-the-rain",
+    "title": "John Akomfrah: Listening All Night To The Rain",
+    "dates": {
+     "startDate": "2026-12-05",
+     "endDate": "2027-03-21"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/7D841B41-9DB3-4851-A6E8B9D0C98EE1D5/f2d0c0bbb02707b47a38116aece20b4d-md.jpg",
+    "description": "Film, sound and archival imagery collide in a powerful meditation on migration and colonialism.",
+    "venueName": "Dundee Contemporary Arts, Dundee",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-01"
+  },
+  "https://www.artfund.org/explore/exhibitions/2026/12/05/william-morris-common-paradise": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2026/12/05/william-morris-common-paradise",
+    "title": "William Morris: Common Paradise",
+    "dates": {
+     "startDate": "2026-12-05",
+     "endDate": "2027-10-31"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/76A5ADB7-910B-4795-9089DD12635E0C1B/0ac13f861c89eb03c59a6d1f0894ef29-md.jpg",
+    "description": "Explore the radical social and environmental ideas behind some of Britain’s best-loved decorative designs.",
+    "venueName": "The Whitworth, Manchester",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2026/12/11/kang-seung-lee-weeds-of-cultivation": {
    "raw": {
@@ -4934,7 +4894,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-22"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2027/01/23/carla-accardi-abstraction-and-activism-6b0805b949649": {
    "raw": {
@@ -5062,7 +5022,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-22"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2027/02/06/francisco-tun": {
    "raw": {
@@ -5206,7 +5166,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "https://www.artfund.org/explore/exhibitions/2027/04/28/lasting-threads-stories-woven-for-a-sustainable-world-farfield-mill-textile-comp": {
    "raw": {
