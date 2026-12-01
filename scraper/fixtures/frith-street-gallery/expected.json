@@ -1,0 +1,36 @@
+{
+  "sourceId": "frith-street-gallery",
+  "recordedAt": "2026-12-01",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.frithstreetgallery.com/exhibitions/"
+    ],
+    "cards": {
+      "item": "li a:has(> div.content > span.date)",
+      "dates": "span.date",
+      "title": "h2",
+      "venue": "span.location"
+    }
+  },
+  "rawCount": 21,
+  "events": [
+    {
+      "id": "frith-street-gallery:exhibitions-256-jaki-irvine-five-lines-of-song-smoke",
+      "venueId": "frith-street-gallery",
+      "sourceId": "frith-street-gallery",
+      "title": "Jaki Irvine: Five lines of song-smoke",
+      "url": "https://www.frithstreetgallery.com/exhibitions/256-jaki-irvine-five-lines-of-song-smoke/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-20",
+      "endDate": "2027-01-23",
+      "firstSeen": "2026-12-01",
+      "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-frithstreetgallery/usr/images/exhibitions/main_image_override/256/jaki-irvine-installation-09-.jpg"
+    }
+  ]
+}
