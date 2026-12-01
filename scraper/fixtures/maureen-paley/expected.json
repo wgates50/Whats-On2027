@@ -1,0 +1,34 @@
+{
+  "sourceId": "maureen-paley",
+  "recordedAt": "2026-12-01",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.maureenpaley.com/exhibitions"
+    ],
+    "cards": {
+      "item": "a.exhibition-link",
+      "title": "div.title",
+      "dates": "div.details p"
+    }
+  },
+  "rawCount": 1,
+  "events": [
+    {
+      "id": "maureen-paley:exhibitions-rebecca-warren",
+      "venueId": "maureen-paley",
+      "sourceId": "maureen-paley",
+      "title": "Rebecca Warren There Will Be Another You",
+      "url": "https://www.maureenpaley.com/exhibitions/rebecca-warren",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-10-09",
+      "endDate": "2026-12-12",
+      "firstSeen": "2026-12-01"
+    }
+  ]
+}

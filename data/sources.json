@@ -38,6 +38,44 @@
     "notes": "Exhibitions from the sitemap (the listing page draws them from a script); dates from each page banner. Added 2026-11-21."
   },
   {
+    "id": "frith-street-gallery",
+    "name": "Frith Street Gallery",
+    "enabled": true,
+    "venueId": "frith-street-gallery",
+    "venueFilter": "Golden Square|Soho|London",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.frithstreetgallery.com/exhibitions/"
+      ],
+      "cards": {
+        "item": "li a:has(> div.content > span.date)",
+        "dates": "span.date",
+        "title": "h2",
+        "venue": "span.location"
+      }
+    },
+    "notes": "Exhibitions listing (Artlogic cards). venueFilter keeps the Golden Square space; pop-ups abroad have no location and drop out. Added 2026-12-01."
+  },
+  {
+    "id": "maureen-paley",
+    "name": "Maureen Paley",
+    "enabled": true,
+    "venueId": "maureen-paley",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.maureenpaley.com/exhibitions"
+      ],
+      "cards": {
+        "item": "a.exhibition-link",
+        "title": "div.title",
+        "dates": "div.details p"
+      }
+    },
+    "notes": "Exhibitions page; dates from the details paragraphs (the first is the address). Added 2026-12-01."
+  },
+  {
     "id": "official-london-theatre",
     "name": "Official London Theatre (West End & beyond)",
     "enabled": false,
