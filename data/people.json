@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:55:50.486Z",
+  "generatedAt": "2026-12-02T16:47:57.085Z",
   "people": [
     {
       "id": "16-horsepower",
@@ -10,22 +10,6 @@
       ],
       "genres": [
         "Music/Rock/Alternative Rock"
-      ]
-    },
-    {
-      "id": "1914",
-      "name": "1914",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/0IpKWttPlwhd7Cevxsh1Bz?autoplay=true",
-        "instagram": "https://www.instagram.com/1914_official/",
-        "youtube": "https://www.youtube.com/channel/UCIi5hWkPUWkWUXRN7KDKQiA"
-      },
-      "tm": [
-        "K8vZ917boEV"
-      ],
-      "genres": [
-        "Music/Metal/Death Metal/Black Metal"
       ]
     },
     {
@@ -738,24 +722,6 @@
       ]
     },
     {
-      "id": "alcatrazz",
-      "name": "Alcatrazz",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.alcatrazzofficial.com",
-        "spotify": "https://open.spotify.com/artist/1LLiPRA3oThhxVf7W7gXQZ",
-        "instagram": "https://www.instagram.com/alcatrazz_official/",
-        "wiki": "https://en.wikipedia.org/wiki/Alcatrazz",
-        "youtube": "https://www.youtube.com/channel/UCnLCCQe68LpSPWIwm-Dx14w"
-      },
-      "tm": [
-        "K8vZ917Cqz7"
-      ],
-      "genres": [
-        "Music/Metal/Heavy Metal"
-      ]
-    },
-    {
       "id": "aled-jones",
       "name": "Aled Jones",
       "kind": "music",
@@ -860,6 +826,21 @@
       ]
     },
     {
+      "id": "alexander-stewart",
+      "name": "Alexander Stewart",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT",
+        "instagram": "https://www.instagram.com/alexanderstewart/"
+      },
+      "tm": [
+        "K8vZ9172rIV"
+      ],
+      "genres": [
+        "Music/Pop/Pop"
+      ]
+    },
+    {
       "id": "alexandra-kay",
       "name": "Alexandra Kay",
       "kind": "music",
@@ -896,6 +877,17 @@
       ],
       "genres": [
         "Arts & Theatre/Classical/Classical/Vocal"
+      ]
+    },
+    {
+      "id": "alfie-brown",
+      "name": "Alfie Brown",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ9178UK0"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -1309,6 +1301,17 @@
       ]
     },
     {
+      "id": "andy-cortes",
+      "name": "Andy Cortes",
+      "kind": "music",
+      "tm": [
+        "K8vZ917xns7"
+      ],
+      "genres": [
+        "Music/Blues/Blues"
+      ]
+    },
+    {
       "id": "angele",
       "name": "Angèle",
       "kind": "music",
@@ -1531,6 +1534,15 @@
       ],
       "genres": [
         "Arts & Theatre/Dance/Dance"
+      ]
+    },
+    {
+      "id": "apache-indian",
+      "name": "Apache Indian",
+      "kind": "music",
+      "genres": [
+        "Music/World Music",
+        "Music/Reggae"
       ]
     },
     {
@@ -1926,22 +1938,6 @@
       ]
     },
     {
-      "id": "australian-pink-floyd-show",
-      "name": "Australian Pink Floyd Show",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.aussiefloyd.com/",
-        "instagram": "https://www.instagram.com/australianpinkfloyd/",
-        "youtube": "https://www.youtube.com/user/aussiefloyddotcom"
-      },
-      "tm": [
-        "K8vZ917GdAV"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
-      ]
-    },
-    {
       "id": "author-and-punisher",
       "name": "Author & Punisher",
       "kind": "music",
@@ -2107,6 +2103,22 @@
       ]
     },
     {
+      "id": "babymonster",
+      "name": "BABYMONSTER",
+      "kind": "music",
+      "links": {
+        "homepage": "https://ygfamily.com/ko/artists/babymonster/main",
+        "instagram": "https://www.instagram.com/babymonster_ygofficial",
+        "youtube": "https://www.youtube.com/@BABYMONSTER"
+      },
+      "tm": [
+        "K8vZ917qpo7"
+      ],
+      "genres": [
+        "Music/Pop/K-Pop"
+      ]
+    },
+    {
       "id": "babyrat",
       "name": "BABYRAT",
       "kind": "music",
@@ -2136,6 +2148,21 @@
       ],
       "genres": [
         "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "bad-nerves",
+      "name": "Bad Nerves",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/7IPyXY4ZHkuvQY1ny8TnMQ",
+        "instagram": "https://www.instagram.com/badbadnerves"
+      },
+      "tm": [
+        "K8vZ9179fOf"
+      ],
+      "genres": [
+        "Music/Alternative/Indie Rock"
       ]
     },
     {
@@ -2185,6 +2212,20 @@
       ],
       "genres": [
         "Music/World/African"
+      ]
+    },
+    {
+      "id": "ballad-lines",
+      "name": "Ballad Lines",
+      "kind": "theatre",
+      "links": {
+        "homepage": "https://theotherpalace.co.uk/ballad-lines/"
+      },
+      "tm": [
+        "K8vZ917xnZ0"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
       ]
     },
     {
@@ -2421,6 +2462,22 @@
       ],
       "genres": [
         "Music/Alternative/Alternative Rock"
+      ]
+    },
+    {
+      "id": "be-svendsen",
+      "name": "Be Svendsen",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.besvendsen.com/",
+        "instagram": "https://www.instagram.com/be_svendsen/",
+        "youtube": "https://www.youtube.com/channel/UC9A2higfCbJa1fXLyxoFs3g"
+      },
+      "tm": [
+        "K8vZ9179ref"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Dance/Electronic"
       ]
     },
     {
@@ -2769,6 +2826,24 @@
       ]
     },
     {
+      "id": "beverley-knight",
+      "name": "Beverley Knight",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.beverleyknight.com/",
+        "spotify": "https://open.spotify.com/artist/30AzZL0valZQ62OIQiFWvk",
+        "instagram": "https://www.instagram.com/beverleyknight/",
+        "wiki": "https://en.wikipedia.org/wiki/Beverley_Knight",
+        "youtube": "https://www.youtube.com/channel/UC02tgpywaVtg2fzLrhFRsDA"
+      },
+      "tm": [
+        "K8vZ9175IGf"
+      ],
+      "genres": [
+        "Music/R&B/R&B"
+      ]
+    },
+    {
       "id": "bex",
       "name": "BEX",
       "kind": "music",
@@ -2865,6 +2940,24 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "big-big-train",
+      "name": "Big Big Train",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.bigbigtrain.com/",
+        "spotify": "https://open.spotify.com/artist/68VJJPVAVNAmwsDDf1i70g",
+        "instagram": "https://www.instagram.com/bigbigtrain/",
+        "wiki": "https://en.wikipedia.org/wiki/Big_Big_Train",
+        "youtube": "https://www.youtube.com/channel/UCYl-LJDxj2Uc4Tuc8HgdbUg"
+      },
+      "tm": [
+        "K8vZ917KUgV"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
       ]
     },
     {
@@ -3107,17 +3200,6 @@
         "Music/Folk",
         "Music/Choral",
         "Music/Orchestral"
-      ]
-    },
-    {
-      "id": "black-bordello",
-      "name": "Black Bordello",
-      "kind": "music",
-      "tm": [
-        "K8vZ917OP5V"
-      ],
-      "genres": [
-        "Music/Alternative/Alternative"
       ]
     },
     {
@@ -4456,6 +4538,17 @@
       ]
     },
     {
+      "id": "calema",
+      "name": "Calema",
+      "kind": "music",
+      "tm": [
+        "K8vZ917hAZf"
+      ],
+      "genres": [
+        "Music/Pop/Brazilian Pop"
+      ]
+    },
+    {
       "id": "caliber",
       "name": "Caliber",
       "kind": "music",
@@ -4637,7 +4730,14 @@
       "kind": "music",
       "genres": [
         "Music/House",
-        "Music/Techno"
+        "Music/Techno",
+        "Music/Dance/Electronic/Dance/Electronic"
+      ],
+      "links": {
+        "instagram": "https://www.instagram.com/carinalawrence/"
+      },
+      "tm": [
+        "K8vZ917ODgf"
       ]
     },
     {
@@ -5069,20 +5169,6 @@
       ]
     },
     {
-      "id": "cheap-street",
-      "name": "Cheap Street",
-      "kind": "music",
-      "links": {
-        "instagram": "http://instagram.com/cheapstreetband"
-      },
-      "tm": [
-        "K8vZ917OPr0"
-      ],
-      "genres": [
-        "Music/Alternative/Alternative Rock"
-      ]
-    },
-    {
       "id": "chelsea-wolfe",
       "name": "Chelsea Wolfe",
       "kind": "music",
@@ -5137,6 +5223,20 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Dance/Electronic"
+      ]
+    },
+    {
+      "id": "cherrie-b",
+      "name": "Cherrie B",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/cherriebxxo/"
+      },
+      "tm": [
+        "K8vZ917xnsf"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative"
       ]
     },
     {
@@ -5203,6 +5303,20 @@
       ],
       "genres": [
         "Music/Rock/Funk-Rock"
+      ]
+    },
+    {
+      "id": "chimer",
+      "name": "CHIMER",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/chimer_chimer_chimer"
+      },
+      "tm": [
+        "K8vZ917xnw7"
+      ],
+      "genres": [
+        "Music/Rock/Post-Punk"
       ]
     },
     {
@@ -5304,6 +5418,20 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "christian-foley",
+      "name": "Christian Foley",
+      "kind": "theatre",
+      "links": {
+        "instagram": "https://www.instagram.com/christianfoleypoetry/"
+      },
+      "tm": [
+        "K8vZ917xnvf"
+      ],
+      "genres": [
+        "Arts & Theatre/Performance Art/Performance Art"
       ]
     },
     {
@@ -5782,6 +5910,17 @@
       ]
     },
     {
+      "id": "cold-night-for-alligators",
+      "name": "Cold Night For Alligators",
+      "kind": "music",
+      "tm": [
+        "K8vZ917rcFV"
+      ],
+      "genres": [
+        "Music/Metal/Metal"
+      ]
+    },
+    {
       "id": "cole-swindell",
       "name": "Cole Swindell",
       "kind": "music",
@@ -6145,22 +6284,6 @@
       ]
     },
     {
-      "id": "courtney-pine",
-      "name": "Courtney Pine",
-      "kind": "music",
-      "links": {
-        "homepage": "http://courtney-pine.com/",
-        "spotify": "https://open.spotify.com/artist/2OfIB3yNJjX3AElLJnz8am?autoplay=true",
-        "wiki": "https://en.wikipedia.org/wiki/Courtney_Pine"
-      },
-      "tm": [
-        "K8vZ9175lJf"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "covenant",
       "name": "Covenant",
       "kind": "music",
@@ -6304,20 +6427,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "cry-99",
-      "name": "CRY-99",
-      "kind": "music",
-      "links": {
-        "instagram": "http://instagram.com/dialcry99"
-      },
-      "tm": [
-        "K8vZ917OWI7"
-      ],
-      "genres": [
-        "Music/Alternative/Sadcore"
       ]
     },
     {
@@ -6702,6 +6811,17 @@
       ]
     },
     {
+      "id": "danny-mellin",
+      "name": "Danny Mellin",
+      "kind": "music",
+      "genres": [
+        "Music/Pop",
+        "Music/Indie",
+        "Music/Alternative",
+        "Music/Indie Pop"
+      ]
+    },
+    {
       "id": "daoud",
       "name": "daoud",
       "kind": "music",
@@ -6895,17 +7015,6 @@
       ]
     },
     {
-      "id": "davey-horne",
-      "name": "Davey Horne",
-      "kind": "music",
-      "tm": [
-        "K8vZ9172AU7"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
-      ]
-    },
-    {
       "id": "david-bowie-youre-not-alone",
       "name": "David Bowie: You're Not Alone",
       "kind": "other",
@@ -6928,17 +7037,6 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
-      "id": "david-j",
-      "name": "David J",
-      "kind": "music",
-      "tm": [
-        "K8vZ917Qzs0"
-      ],
-      "genres": [
-        "Music/Country/Country"
       ]
     },
     {
@@ -7243,9 +7341,18 @@
       ]
     },
     {
-      "id": "definately-oasis",
-      "name": "Definately Oasis",
-      "kind": "music"
+      "id": "defences",
+      "name": "Defences",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.defencesofficial.com/"
+      },
+      "tm": [
+        "K8vZ917rkYV"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative"
+      ]
     },
     {
       "id": "del-amitri",
@@ -8194,6 +8301,17 @@
       ]
     },
     {
+      "id": "doodseskader",
+      "name": "Doodseskader",
+      "kind": "music",
+      "tm": [
+        "K8vZ917j_Zf"
+      ],
+      "genres": [
+        "Music/Metal/Sludge Metal"
+      ]
+    },
+    {
       "id": "dookie",
       "name": "Dookie",
       "kind": "music",
@@ -8336,6 +8454,24 @@
       ],
       "genres": [
         "Music/Alternative/Indie Rock"
+      ]
+    },
+    {
+      "id": "dream-theater",
+      "name": "Dream Theater",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.dreamtheater.net/",
+        "spotify": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep",
+        "instagram": "https://www.instagram.com/dreamtheaterofficial/",
+        "wiki": "https://en.wikipedia.org/wiki/Dream_Theater",
+        "youtube": "https://www.youtube.com/user/dreamtheater"
+      },
+      "tm": [
+        "K8vZ9171GKf"
+      ],
+      "genres": [
+        "Music/Metal/Heavy Metal"
       ]
     },
     {
@@ -8562,17 +8698,6 @@
       ]
     },
     {
-      "id": "ebbb",
-      "name": "Ebbb",
-      "kind": "music",
-      "tm": [
-        "K8vZ917jcl7"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Techno"
-      ]
-    },
-    {
       "id": "ebo-taylor",
       "name": "Ebo Taylor",
       "kind": "music",
@@ -8586,6 +8711,23 @@
       ],
       "genres": [
         "Music"
+      ]
+    },
+    {
+      "id": "echo-and-the-bunnymen",
+      "name": "Echo & the Bunnymen",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.bunnymen.com/",
+        "spotify": "https://open.spotify.com/artist/0fgYKF9Avljex0L9Wt5b8Z?autoplay=true",
+        "instagram": "https://www.instagram.com/officialbunnymen/",
+        "youtube": "https://www.youtube.com/channel/UCUc_GvRm-HCUuNcUHE53s8A"
+      },
+      "tm": [
+        "K8vZ91716Vf"
+      ],
+      "genres": [
+        "Music/Rock/Alternative Rock"
       ]
     },
     {
@@ -8623,6 +8765,21 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "edbl",
+      "name": "Edbl",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/7ncd26zzbpqgZRroBKmReO",
+        "instagram": "https://www.instagram.com/edbledbl/"
+      },
+      "tm": [
+        "K8vZ917xPf0"
+      ],
+      "genres": [
+        "Music/R&B/Neo-Soul"
       ]
     },
     {
@@ -8880,6 +9037,17 @@
       ]
     },
     {
+      "id": "elijah-minnelli",
+      "name": "Elijah Minnelli",
+      "kind": "music",
+      "tm": [
+        "K8vZ917xtTf"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Dub Electronica"
+      ]
+    },
+    {
       "id": "elis-james-and-john-robins",
       "name": "Elis James & John Robins",
       "kind": "comedy",
@@ -9042,6 +9210,20 @@
       ]
     },
     {
+      "id": "embryonic-autopsy",
+      "name": "Embryonic Autopsy",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/1XHZM5pGtHbDWVHh24C1wy"
+      },
+      "tm": [
+        "K8vZ917-AIf"
+      ],
+      "genres": [
+        "Music/Metal/Death Metal/Black Metal"
+      ]
+    },
+    {
       "id": "emei",
       "name": "Emei",
       "kind": "music",
@@ -9108,20 +9290,6 @@
       ]
     },
     {
-      "id": "emily-ricks",
-      "name": "Emily Ricks",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/imemilyricks/"
-      },
-      "tm": [
-        "K8vZ917-Tqf"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
-      ]
-    },
-    {
       "id": "emily-volt",
       "name": "Emily Volt",
       "kind": "music",
@@ -9144,6 +9312,22 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "emma-rawicz",
+      "name": "Emma Rawicz",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.emmarawicz.com/",
+        "spotify": "https://open.spotify.com/artist/1lnfMuTAKnEVC5dLB4N0wl",
+        "instagram": "https://www.instagram.com/emmarawiczmusic/"
+      },
+      "tm": [
+        "K8vZ917QypV"
+      ],
+      "genres": [
+        "Music/Jazz/Jazz"
       ]
     },
     {
@@ -9959,17 +10143,6 @@
       ]
     },
     {
-      "id": "fiona-allen",
-      "name": "Fiona Allen",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917hXRf"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "fionn-regan",
       "name": "Fionn Regan",
       "kind": "music",
@@ -10641,24 +10814,6 @@
       ]
     },
     {
-      "id": "gaby-moreno",
-      "name": "Gaby Moreno",
-      "kind": "music",
-      "links": {
-        "homepage": "http://www.gaby-moreno.com/",
-        "spotify": "https://open.spotify.com/artist/0K9pSmFx0kWESA9jqx8aCW?autoplay=true",
-        "instagram": "https://www.instagram.com/gaby_moreno/?hl=es-la",
-        "wiki": "https://en.wikipedia.org/wiki/Gaby_Moreno",
-        "youtube": "https://www.youtube.com/user/officialgabymoreno"
-      },
-      "tm": [
-        "K8vZ917CgwV"
-      ],
-      "genres": [
-        "Music/Rock/Alternative Rock"
-      ]
-    },
-    {
       "id": "gad-elmaleh",
       "name": "Gad Elmaleh",
       "kind": "comedy",
@@ -10816,6 +10971,20 @@
       ]
     },
     {
+      "id": "gbemi-oladipo",
+      "name": "Gbemi Oladipo",
+      "kind": "comedy",
+      "links": {
+        "instagram": "https://www.instagram.com/gbemicomedy/"
+      },
+      "tm": [
+        "K8vZ917q-s7"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "gbh",
       "name": "GBH",
       "kind": "music",
@@ -10940,6 +11109,21 @@
       ],
       "genres": [
         "Music/Alternative/Alternative Dance"
+      ]
+    },
+    {
+      "id": "gfoty",
+      "name": "GFOTY",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/3FPflECmvkrze212dLPRSC__;!!GeIQSb45FBw!sWFPqucDT8UGAmIfxJjuCP7glNPwe4L3oxj42i7s3rg48o8SAy8pNerv7SPO4x3XJOP8t7y7vzex2qilv3NkoT33ij3Zswode4OZpDDj7fQ$",
+        "instagram": "https://www.instagram.com/gfoty/"
+      },
+      "tm": [
+        "K8vZ917-b8f"
+      ],
+      "genres": [
+        "Music/Pop/Pop"
       ]
     },
     {
@@ -11138,23 +11322,6 @@
       ],
       "genres": [
         "Music/R&B/R&B"
-      ]
-    },
-    {
-      "id": "girlschool",
-      "name": "Girlschool",
-      "kind": "music",
-      "links": {
-        "homepage": "http://girlschool.co.uk",
-        "spotify": "https://open.spotify.com/artist/2TRtXTjjmyzK5oUGec1Gv8",
-        "wiki": "https://en.wikipedia.org/wiki/Girlschool",
-        "youtube": "https://www.youtube.com/channel/UCHYKzyqS2j_HwaTmpMoowRQ"
-      },
-      "tm": [
-        "K8vZ91711y0"
-      ],
-      "genres": [
-        "Music/Metal/Metal"
       ]
     },
     {
@@ -11448,17 +11615,6 @@
       ]
     },
     {
-      "id": "greek",
-      "name": "greek",
-      "kind": "music",
-      "tm": [
-        "K8vZ917QbP0"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
-      ]
-    },
-    {
       "id": "green-lung",
       "name": "Green Lung",
       "kind": "music",
@@ -11635,6 +11791,17 @@
       ],
       "genres": [
         "Music"
+      ]
+    },
+    {
+      "id": "guthrie-govan",
+      "name": "Guthrie Govan",
+      "kind": "music",
+      "tm": [
+        "K8vZ917ut-f"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
       ]
     },
     {
@@ -11994,6 +12161,20 @@
       ]
     },
     {
+      "id": "harry-baker",
+      "name": "Harry Baker",
+      "kind": "theatre",
+      "links": {
+        "instagram": "https://www.instagram.com/harrybakerpoet/"
+      },
+      "tm": [
+        "K8vZ917xnv7"
+      ],
+      "genres": [
+        "Arts & Theatre/Performance Art/Performance Art"
+      ]
+    },
+    {
       "id": "harry-mold",
       "name": "Harry Mold",
       "kind": "music",
@@ -12115,6 +12296,21 @@
       ],
       "genres": [
         "Music/Metal/Death Metal/Black Metal"
+      ]
+    },
+    {
+      "id": "headwired",
+      "name": "Headwired",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/3UOlYv3Pos0b1lSlTc9gZx",
+        "instagram": "https://www.instagram.com/headwiredband/"
+      },
+      "tm": [
+        "K8vZ917Oa1V"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative Rock"
       ]
     },
     {
@@ -12265,7 +12461,17 @@
     {
       "id": "helen-bauer",
       "name": "Helen Bauer",
-      "kind": "comedy"
+      "kind": "comedy",
+      "links": {
+        "homepage": "https://www.helenbauer.co.uk/",
+        "instagram": "https://www.instagram.com/helenbabauer/"
+      },
+      "tm": [
+        "K8vZ917Qx-0"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
     },
     {
       "id": "hellbent-forever",
@@ -12382,23 +12588,6 @@
       ],
       "genres": [
         "Arts & Theatre/Dance/Ballet"
-      ]
-    },
-    {
-      "id": "hermanos-gutierrez",
-      "name": "Hermanos Gutiérrez",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.hermanosgutierrez.ch/",
-        "spotify": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV?si=AoZQjZrNSyurDZvLaGOe6Q",
-        "instagram": "https://www.instagram.com/hermanosgutierrezmusic/?hl=en",
-        "youtube": "https://www.youtube.com/channel/UC-XWcJGMTGq9Id_qGeSHA9A"
-      },
-      "tm": [
-        "K8vZ917Q430"
-      ],
-      "genres": [
-        "Music/Latin/Latin"
       ]
     },
     {
@@ -12908,6 +13097,17 @@
       ]
     },
     {
+      "id": "hyphen",
+      "name": "Hyphen",
+      "kind": "music",
+      "tm": [
+        "K8vZ917jLI0"
+      ],
+      "genres": [
+        "Music/Hip-Hop/Rap/Alternative Rap"
+      ]
+    },
+    {
       "id": "hysterical-women",
       "name": "Hysterical Women",
       "kind": "comedy",
@@ -12986,6 +13186,21 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "ian-van-dahl",
+      "name": "Ian Van Dahl",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/27IuDZNaLuEtupD8QZftiZ",
+        "youtube": "https://www.youtube.com/user/ianvandahlOFFICIAL"
+      },
+      "tm": [
+        "K8vZ917rsS7"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Dance/Electronic"
       ]
     },
     {
@@ -13805,20 +14020,6 @@
       ]
     },
     {
-      "id": "jackie-evans",
-      "name": "Jackie Evans",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/jackieevansmusic/"
-      },
-      "tm": [
-        "K8vZ917QMT7"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
-      ]
-    },
-    {
       "id": "jackson-dean",
       "name": "Jackson Dean",
       "kind": "music",
@@ -14173,6 +14374,28 @@
       ]
     },
     {
+      "id": "jamie-fine",
+      "name": "Jamie Fine",
+      "kind": "music",
+      "tm": [
+        "K8vZ917QRJV"
+      ],
+      "genres": [
+        "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "jamie-miller",
+      "name": "Jamie Miller",
+      "kind": "music",
+      "tm": [
+        "K8vZ917_xf0"
+      ],
+      "genres": [
+        "Music/Pop/Pop"
+      ]
+    },
+    {
       "id": "jamie-muscato",
       "name": "Jamie Muscato",
       "kind": "theatre",
@@ -14411,6 +14634,21 @@
       ]
     },
     {
+      "id": "jeff-innocent",
+      "name": "Jeff Innocent",
+      "kind": "comedy",
+      "links": {
+        "homepage": "https://www.jeffinnocent.com/",
+        "instagram": "https://www.instagram.com/jeffinnocentofficial/"
+      },
+      "tm": [
+        "K8vZ917ovb7"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "jeffrey-martin",
       "name": "Jeffrey Martin",
       "kind": "music",
@@ -14448,17 +14686,6 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Hip-Hop/Rap"
-      ]
-    },
-    {
-      "id": "jen-brister",
-      "name": "Jen Brister",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ9173AFV"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -14561,20 +14788,6 @@
       "kind": "comedy",
       "tm": [
         "K8vZ917_wf0"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
-      "id": "jo-caulfield",
-      "name": "Jo Caulfield",
-      "kind": "comedy",
-      "links": {
-        "homepage": "https://jocaulfield.com/"
-      },
-      "tm": [
-        "K8vZ9175VP0"
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
@@ -14865,6 +15078,24 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "john-legend",
+      "name": "John Legend",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.johnlegend.com/",
+        "spotify": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t",
+        "instagram": "http://instagram.com/johnlegend",
+        "wiki": "https://en.wikipedia.org/wiki/John_Legend",
+        "youtube": "https://www.youtube.com/user/johnlegend"
+      },
+      "tm": [
+        "K8vZ9175Ei7"
+      ],
+      "genres": [
+        "Music/R&B/R&B"
       ]
     },
     {
@@ -15230,6 +15461,17 @@
       ],
       "genres": [
         "Music/Pop/Singer-Songwriter"
+      ]
+    },
+    {
+      "id": "joy-division-undercover",
+      "name": "Joy Division Undercover",
+      "kind": "music",
+      "tm": [
+        "K8vZ917K7xf"
+      ],
+      "genres": [
+        "Music/Blues/Blues"
       ]
     },
     {
@@ -15712,22 +15954,6 @@
       ]
     },
     {
-      "id": "karlla-koa",
-      "name": "Karlla Koa",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/6AhjfEKamVhBqU7Z2j6jhu",
-        "instagram": "https://www.instagram.com/karllakoa/",
-        "youtube": "https://www.youtube.com/channel/UCH1Zx-uyzRIEuWETqPPevog"
-      },
-      "tm": [
-        "K8vZ917xvcf"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
-      ]
-    },
-    {
       "id": "karma-police-radiohead-tribute",
       "name": "Karma Police - Radiohead tribute",
       "kind": "music",
@@ -15984,6 +16210,20 @@
       ]
     },
     {
+      "id": "kelvin-momo",
+      "name": "Kelvin Momo",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/4VlxI0WKDh7HFgHjXcfj6v"
+      },
+      "tm": [
+        "K8vZ917rwk0"
+      ],
+      "genres": [
+        "Music"
+      ]
+    },
+    {
       "id": "keni-titus",
       "name": "Keni Titus",
       "kind": "music",
@@ -16093,6 +16333,20 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "kevin-de-vries",
+      "name": "Kevin De Vries",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx"
+      },
+      "tm": [
+        "K8vZ917qu8V"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Techno"
       ]
     },
     {
@@ -16525,6 +16779,21 @@
       ],
       "genres": [
         "Music/R&B/R&B"
+      ]
+    },
+    {
+      "id": "kool-g-rap",
+      "name": "Kool G Rap",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.koolgrap.net/",
+        "wiki": "https://en.wikipedia.org/wiki/Kool_G_Rap"
+      },
+      "tm": [
+        "K8vZ91715fV"
+      ],
+      "genres": [
+        "Music/Hip-Hop/Rap/Urban"
       ]
     },
     {
@@ -17089,6 +17358,17 @@
       ]
     },
     {
+      "id": "lee-mead",
+      "name": "Lee Mead",
+      "kind": "theatre",
+      "tm": [
+        "K8vZ917uDD0"
+      ],
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ]
+    },
+    {
       "id": "lee-peart",
       "name": "Lee Peart",
       "kind": "theatre",
@@ -17254,6 +17534,17 @@
       ]
     },
     {
+      "id": "light-of-the-world",
+      "name": "Light of the World",
+      "kind": "music",
+      "tm": [
+        "K8vZ9172V_0"
+      ],
+      "genres": [
+        "Music/R&B/Soul"
+      ]
+    },
+    {
       "id": "lighthouse-family",
       "name": "Lighthouse Family",
       "kind": "music",
@@ -17290,6 +17581,20 @@
       ],
       "genres": [
         "Music/Latin/Latin"
+      ]
+    },
+    {
+      "id": "linska",
+      "name": "Linska",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/5f7jxYF5js7lD5lMyIPUBq"
+      },
+      "tm": [
+        "K8vZ917qFXf"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Techno"
       ]
     },
     {
@@ -17804,6 +18109,20 @@
       ]
     },
     {
+      "id": "lucy-darling",
+      "name": "Lucy Darling",
+      "kind": "comedy",
+      "links": {
+        "homepage": "https://www.thelucydarling.com/"
+      },
+      "tm": [
+        "K8vZ917raX7"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "luke-manning",
       "name": "Luke Manning",
       "kind": "comedy",
@@ -17854,6 +18173,20 @@
       ],
       "genres": [
         "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "lunatic-soul",
+      "name": "Lunatic Soul",
+      "kind": "music",
+      "links": {
+        "homepage": "https://lunaticsoul.com/"
+      },
+      "tm": [
+        "K8vZ917x_70"
+      ],
+      "genres": [
+        "Music/Rock/Neo-Prog"
       ]
     },
     {
@@ -18415,22 +18748,6 @@
       ]
     },
     {
-      "id": "martha-may",
-      "name": "Martha May",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/53cceVtscntcZcSRWGwFUh",
-        "instagram": "https://www.instagram.com/martha_may_music/",
-        "youtube": "https://music.youtube.com/playlist"
-      },
-      "tm": [
-        "K8vZ917xvc7"
-      ],
-      "genres": [
-        "Music/Pop/Pop"
-      ]
-    },
-    {
       "id": "marti-pellow",
       "name": "Marti Pellow",
       "kind": "music",
@@ -18815,20 +19132,6 @@
       ]
     },
     {
-      "id": "matter",
-      "name": "Matter",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/matter_doom/"
-      },
-      "tm": [
-        "K8vZ917Kh7V"
-      ],
-      "genres": [
-        "Music/Metal/Doom Metal"
-      ]
-    },
-    {
       "id": "matthew-bournes-new-adventures-cinderella",
       "name": "Matthew Bourne's New Adventures Cinderella",
       "kind": "dance",
@@ -19207,6 +19510,22 @@
       ]
     },
     {
+      "id": "mf-robots",
+      "name": "MF Robots",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/3gfBx0SvMGdMQ2ZsjPvIV4?autoplay=true",
+        "instagram": "https://www.instagram.com/mfrobots/",
+        "youtube": "https://www.youtube.com/channel/UCcSR8ssa59jODQPesuGTTDA"
+      },
+      "tm": [
+        "K8vZ9179da0"
+      ],
+      "genres": [
+        "Music"
+      ]
+    },
+    {
       "id": "mi-soul",
       "name": "Mi-Soul",
       "kind": "music",
@@ -19301,17 +19620,6 @@
       ],
       "genres": [
         "Sports/Cricket/Cricket"
-      ]
-    },
-    {
-      "id": "michael-weston-king",
-      "name": "Michael Weston King",
-      "kind": "music",
-      "tm": [
-        "K8vZ917GgRV"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
       ]
     },
     {
@@ -19486,6 +19794,17 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Miscellaneous"
+      ]
+    },
+    {
+      "id": "mike-gunn",
+      "name": "Mike Gunn",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ917KKWf"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -19724,6 +20043,17 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "modern-era-fest",
+      "name": "Modern Era Fest",
+      "kind": "music",
+      "tm": [
+        "K8vZ917xtT7"
+      ],
+      "genres": [
+        "Music/Metal/Metal"
       ]
     },
     {
@@ -20109,6 +20439,17 @@
       ]
     },
     {
+      "id": "mozart-estate",
+      "name": "Mozart Estate",
+      "kind": "music",
+      "tm": [
+        "K8vZ917otd0"
+      ],
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ]
+    },
+    {
       "id": "mr-cee",
       "name": "Mr Cee",
       "kind": "comedy",
@@ -20246,23 +20587,6 @@
       ],
       "genres": [
         "Music/Metal/Death Metal/Black Metal"
-      ]
-    },
-    {
-      "id": "my-darling-clementine",
-      "name": "My Darling Clementine",
-      "kind": "music",
-      "links": {
-        "homepage": "https://mydarlingclementinemusic.co.uk/",
-        "spotify": "https://open.spotify.com/artist/37XogEIHY83QtnonKGhM6J?autoplay=true",
-        "instagram": "https://instagram.com/mydarlingclementineofficial/",
-        "youtube": "https://www.youtube.com/playlist?list=PL4sQ_yINtKNmbOwNENJ4n2JhyHpTt4ReG"
-      },
-      "tm": [
-        "K8vZ917oz30"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
       ]
     },
     {
@@ -20544,6 +20868,20 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Hip-Hop/Rap"
+      ]
+    },
+    {
+      "id": "natty-bo-and-the-top-cats",
+      "name": "Natty Bo & The Top Cats",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/nattyboandthetopcats/"
+      },
+      "tm": [
+        "K8vZ917xnsV"
+      ],
+      "genres": [
+        "Music/Rock/Ska Revival"
       ]
     },
     {
@@ -20972,6 +21310,17 @@
       ]
     },
     {
+      "id": "ninia-benjamin",
+      "name": "Ninia Benjamin",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ917b5sV"
+      ],
+      "genres": [
+        "Miscellaneous/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "nirvana-tribute",
       "name": "Nirvana Tribute",
       "kind": "music",
@@ -21069,6 +21418,24 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Hip-Hop/Rap"
+      ]
+    },
+    {
+      "id": "norman-jay",
+      "name": "Norman Jay",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.normanjaymbe.com/",
+        "spotify": "https://open.spotify.com/artist/0UTbeMH3r0QJB50wYA4VTE?autoplay=true",
+        "instagram": "https://www.instagram.com/normanjaymbe/",
+        "wiki": "https://en.wikipedia.org/wiki/Norman_Jay",
+        "youtube": "https://www.youtube.com/channel/UCm_J6Jn66ZPT1hLhIEoD56Q"
+      },
+      "tm": [
+        "K8vZ917C1v7"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
       ]
     },
     {
@@ -22631,20 +22998,6 @@
       ]
     },
     {
-      "id": "persuader",
-      "name": "Persuader",
-      "kind": "music",
-      "links": {
-        "instagram": "http://instagram.com/_persuader_"
-      },
-      "tm": [
-        "K8vZ917OWIf"
-      ],
-      "genres": [
-        "Music/Alternative/Alternative Rock"
-      ]
-    },
-    {
       "id": "perturbator",
       "name": "Perturbator",
       "kind": "music",
@@ -22862,20 +23215,6 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
-      "id": "phobetor",
-      "name": "Phobetor",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/2pU1Bryb4JCsWLGJcmSJwL"
-      },
-      "tm": [
-        "K8vZ917-Hp7"
-      ],
-      "genres": [
-        "Music/Rock/Thrash & Speed Metal"
       ]
     },
     {
@@ -23181,6 +23520,21 @@
       ],
       "genres": [
         "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "pretty-sick",
+      "name": "Pretty Sick",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/5JUGL6ec4eULQ5eVEbOC7e?si=EIgUqv6_QtuLUG9I77Gkkw&dl_branch=1",
+        "instagram": "https://www.instagram.com/sickysab/"
+      },
+      "tm": [
+        "K8vZ917_E3f"
+      ],
+      "genres": [
+        "Music/Rock/Alternative Rock"
       ]
     },
     {
@@ -23582,22 +23936,6 @@
       ],
       "genres": [
         "Music/Alternative/Alternative"
-      ]
-    },
-    {
-      "id": "raven",
-      "name": "Raven",
-      "kind": "music",
-      "links": {
-        "homepage": "https://ravenlunatics.com/",
-        "spotify": "https://open.spotify.com/artist/1EH9eSje47IiRyVsq3gfkl?autoplay=true",
-        "youtube": "https://www.youtube.com/channel/UCTdOff7M3BUNTVmP-0z69-w"
-      },
-      "tm": [
-        "K8vZ917GNgV"
-      ],
-      "genres": [
-        "Music/Metal/Heavy Metal"
       ]
     },
     {
@@ -24641,6 +24979,17 @@
       ]
     },
     {
+      "id": "rosie-jones",
+      "name": "Rosie Jones",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ917hu97"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "royal-blood",
       "name": "Royal Blood",
       "kind": "music",
@@ -24744,6 +25093,20 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "russia-neumann",
+      "name": "Russia Neumann",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/russianeumann_/"
+      },
+      "tm": [
+        "K8vZ917x0xV"
+      ],
+      "genres": [
+        "Music/Pop/Singer-Songwriter"
       ]
     },
     {
@@ -25280,6 +25643,17 @@
       ]
     },
     {
+      "id": "sara-pascoe",
+      "name": "Sara Pascoe",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ9172ESV"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "sarkodie",
       "name": "Sarkodie",
       "kind": "music",
@@ -25593,17 +25967,6 @@
       ]
     },
     {
-      "id": "seann-walsh",
-      "name": "Seann Walsh",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917CJKf"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "seasick-steve",
       "name": "Seasick Steve",
       "kind": "music",
@@ -25784,6 +26147,21 @@
       ]
     },
     {
+      "id": "sextile",
+      "name": "Sextile",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/4ReoJ2faKfdjI0plizlL56?autoplay=true",
+        "instagram": "https://www.instagram.com/sextileband/"
+      },
+      "tm": [
+        "K8vZ917paff"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
+      ]
+    },
+    {
       "id": "sgt-peppers-lonely-hearts-club-band-60th-anniversary",
       "name": "Sgt. Pepper's Lonely Hearts Club Band - 60th Anniversary",
       "kind": "music",
@@ -25932,6 +26310,22 @@
       ],
       "genres": [
         "Music/Folk/Folk"
+      ]
+    },
+    {
+      "id": "shez-raja",
+      "name": "Shez Raja",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/0jJ8xlTOMzTHHI6Sk1YbwU",
+        "instagram": "https://www.instagram.com/shez_raja/",
+        "youtube": "https://www.youtube.com/channel/UCQmiKOKIaQm0vcanhgcaNKQ"
+      },
+      "tm": [
+        "K8vZ917ry57"
+      ],
+      "genres": [
+        "Music/Jazz/Jazz Funk"
       ]
     },
     {
@@ -26213,6 +26607,22 @@
       ]
     },
     {
+      "id": "six-feet-under",
+      "name": "Six Feet Under",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/4pFAF1L1tYnJHLe5hgyKuI?autoplay=true",
+        "wiki": "https://en.wikipedia.org/wiki/Six_Feet_Under_(band)",
+        "youtube": "https://www.youtube.com/user/SiXfEeTuNdEr"
+      },
+      "tm": [
+        "K8vZ9171fwV"
+      ],
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ]
+    },
+    {
       "id": "six-the-musical",
       "name": "SIX the Musical",
       "kind": "theatre",
@@ -26339,6 +26749,23 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Underground Rap"
+      ]
+    },
+    {
+      "id": "slayyyter",
+      "name": "Slayyyter",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.slayyyter.com/",
+        "spotify": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC?autoplay=true",
+        "instagram": "https://www.instagram.com/slayyyter/?hl=en",
+        "youtube": "https://www.youtube.com/channel/UCjbIFp5s_kUgrH1S8-bG0vw"
+      },
+      "tm": [
+        "K8vZ917bAof"
+      ],
+      "genres": [
+        "Music/Pop/Pop"
       ]
     },
     {
@@ -26992,6 +27419,20 @@
       ]
     },
     {
+      "id": "splitknuckle",
+      "name": "Splitknuckle",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/splitknuckle.skc/"
+      },
+      "tm": [
+        "K8vZ917r29f"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative Rock"
+      ]
+    },
+    {
       "id": "spoilers",
       "name": "Spoilers",
       "kind": "music",
@@ -27181,17 +27622,6 @@
       "kind": "comedy",
       "tm": [
         "K8vZ917Gfcf"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
-      "id": "stephen-k-amos",
-      "name": "Stephen K Amos",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917Gkj0"
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
@@ -27881,6 +28311,20 @@
       ]
     },
     {
+      "id": "szn4",
+      "name": "SZN4",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/szn4music/"
+      },
+      "tm": [
+        "K8vZ917rc4f"
+      ],
+      "genres": [
+        "Music/R&B/Soul"
+      ]
+    },
+    {
       "id": "tpau",
       "name": "T'pau",
       "kind": "music",
@@ -28306,6 +28750,23 @@
       ]
     },
     {
+      "id": "textures",
+      "name": "Textures",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.texturesband.com/",
+        "instagram": "https://www.instagram.com/texturesbandofficial/?hl=en",
+        "wiki": "https://en.wikipedia.org/wiki/Textures_(band)",
+        "youtube": "https://www.youtube.com/user/texturestv"
+      },
+      "tm": [
+        "K8vZ917Ge00"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
+      ]
+    },
+    {
       "id": "the-900",
       "name": "The 900",
       "kind": "music",
@@ -28427,6 +28888,23 @@
       ],
       "genres": [
         "Music/Rock/Rock"
+      ]
+    },
+    {
+      "id": "the-australian-pink-floyd-show",
+      "name": "The Australian Pink Floyd Show",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.aussiefloyd.com/",
+        "instagram": "https://www.instagram.com/australianpinkfloyd",
+        "wiki": "https://en.wikipedia.org/wiki/The_Australian_Pink_Floyd_Show",
+        "youtube": "https://www.youtube.com/user/aussiefloyddotcom"
+      },
+      "tm": [
+        "K8vZ9171ms7"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
       ]
     },
     {
@@ -30329,24 +30807,6 @@
       ]
     },
     {
-      "id": "the-pretty-reckless",
-      "name": "The Pretty Reckless",
-      "kind": "music",
-      "links": {
-        "homepage": "http://www.theprettyreckless.com/",
-        "spotify": "https://open.spotify.com/artist/2R57sY41L9XvGPiIgHOaYq?autoplay=true",
-        "instagram": "https://www.instagram.com/theprettyreckless/",
-        "wiki": "https://en.wikipedia.org/wiki/The_Pretty_Reckless",
-        "youtube": "https://www.youtube.com/user/PrettyRecklessVEVO"
-      },
-      "tm": [
-        "K8vZ917u8C7"
-      ],
-      "genres": [
-        "Music/Rock/Alternative Rock"
-      ]
-    },
-    {
       "id": "the-primitives",
       "name": "The Primitives",
       "kind": "music",
@@ -30936,18 +31396,18 @@
       ]
     },
     {
-      "id": "the-temperance-movement",
-      "name": "The Temperance Movement",
+      "id": "the-temper-trap",
+      "name": "The Temper Trap",
       "kind": "music",
       "links": {
-        "homepage": "http://thetemperancemovement.com/",
-        "spotify": "https://open.spotify.com/artist/3SUI6pbPumjijbLHHY6vss",
-        "instagram": "http://instagram.com/thetemperancemovement",
-        "wiki": "https://en.wikipedia.org/wiki/The_Temperance_Movement_(band)",
-        "youtube": "https://www.youtube.com/user/temperanceband"
+        "homepage": "http://www.thetempertrap.com/",
+        "spotify": "https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq",
+        "instagram": "http://instagram.com/thetempertrap",
+        "wiki": "https://en.wikipedia.org/wiki/The_Temper_Trap",
+        "youtube": "https://www.youtube.com/user/TheTemperTraptv"
       },
       "tm": [
-        "K8vZ91725AV"
+        "K8vZ917GQef"
       ],
       "genres": [
         "Music/Rock/Pop"
@@ -31572,6 +32032,20 @@
       ]
     },
     {
+      "id": "tia-zakura",
+      "name": "Tia-Zakura",
+      "kind": "theatre",
+      "links": {
+        "instagram": "https://www.instagram.com/tiazakura/"
+      },
+      "tm": [
+        "K8vZ917xlx7"
+      ],
+      "genres": [
+        "Arts & Theatre/Performance Art/Performance Art"
+      ]
+    },
+    {
       "id": "tif",
       "name": "Tif",
       "kind": "music",
@@ -31980,6 +32454,17 @@
       ]
     },
     {
+      "id": "tommy-saint",
+      "name": "Tommy Saint",
+      "kind": "music",
+      "tm": [
+        "K8vZ917qF27"
+      ],
+      "genres": [
+        "Music/Hip-Hop/Rap/Hip-Hop/Rap"
+      ]
+    },
+    {
       "id": "tommy-sandhu",
       "name": "Tommy Sandhu",
       "kind": "comedy",
@@ -32133,6 +32618,20 @@
       ],
       "genres": [
         "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "tortured-demon",
+      "name": "Tortured Demon",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.tortureddemon.com/"
+      },
+      "tm": [
+        "K8vZ917Oc7V"
+      ],
+      "genres": [
+        "Music/Metal/Metal"
       ]
     },
     {
@@ -32894,6 +33393,21 @@
       ]
     },
     {
+      "id": "verbz",
+      "name": "Verbz",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/2GLeuQsqfwk8iIkqyp1c3w",
+        "instagram": "https://www.instagram.com/verbzyygram/"
+      },
+      "tm": [
+        "K8vZ917x0N7"
+      ],
+      "genres": [
+        "Music/Hip-Hop/Rap/British Rap"
+      ]
+    },
+    {
       "id": "vetle-n-ro",
       "name": "Vetle Næro",
       "kind": "music",
@@ -33263,6 +33777,23 @@
       ]
     },
     {
+      "id": "wargasm",
+      "name": "WARGASM",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.wargasm.online/",
+        "spotify": "https://open.spotify.com/artist/1NRudBLaT84LXxfsYdFMhB?si=oQAtR31_TfebZ5Axshg7YQ",
+        "instagram": "http://instagram.com/thisiswargasmuk",
+        "youtube": "https://www.youtube.com/channel/UCitCoejtkfQAdvc1uozw-KA?view_as=subscriber"
+      },
+      "tm": [
+        "K8vZfZ7vnl6"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative"
+      ]
+    },
+    {
       "id": "warhaus",
       "name": "WARHAUS",
       "kind": "music",
@@ -33291,17 +33822,6 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Hip-Hop/Rap"
-      ]
-    },
-    {
-      "id": "waterline-festival",
-      "name": "Waterline Festival",
-      "kind": "music",
-      "tm": [
-        "K8vZ917pOYf"
-      ],
-      "genres": [
-        "Music/Pop/Pop Rock"
       ]
     },
     {
@@ -33601,6 +34121,20 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Musical"
+      ]
+    },
+    {
+      "id": "wicked-part-one-in-concert",
+      "name": "Wicked: Part One in Concert",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.wickedinconcert.com/"
+      },
+      "tm": [
+        "K8vZ917-JAV"
+      ],
+      "genres": [
+        "Arts & Theatre/Classical/Symphonic"
       ]
     },
     {
@@ -34043,6 +34577,22 @@
       ]
     },
     {
+      "id": "yellowjackets",
+      "name": "Yellowjackets",
+      "kind": "music",
+      "links": {
+        "homepage": "http://www.yellowjackets.com/",
+        "spotify": "https://open.spotify.com/artist/1zHPRenzLeI2vhT7nlR6Mq?si=spczUNBYTBOMI6bRSv9vhw&nd=1",
+        "wiki": "https://en.wikipedia.org/wiki/Yellowjackets"
+      },
+      "tm": [
+        "K8vZ917fHc0"
+      ],
+      "genres": [
+        "Music/Jazz/Jazz"
+      ]
+    },
+    {
       "id": "yemi-bolatiwa",
       "name": "Yemi Bolatiwa",
       "kind": "music",
@@ -34106,23 +34656,6 @@
       ],
       "genres": [
         "Music/Jazz/Jazz"
-      ]
-    },
-    {
-      "id": "yonaka",
-      "name": "Yonaka",
-      "kind": "music",
-      "links": {
-        "homepage": "http://www.weareyonaka.com",
-        "spotify": "https://open.spotify.com/artist/4JukJVN8F6gWv6WGAggm5k",
-        "instagram": "https://www.instagram.com/weareyonaka/",
-        "youtube": "https://www.youtube.com/channel/UCzBddYqg5UYiz3U6EhwDCEA"
-      },
-      "tm": [
-        "K8vZ917p1Nf"
-      ],
-      "genres": [
-        "Music/Alternative/Indie Rock"
       ]
     },
     {
@@ -34232,6 +34765,20 @@
       ],
       "genres": [
         "Music/R&B/Neo-Soul"
+      ]
+    },
+    {
+      "id": "zar",
+      "name": "Zar",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/zar_anima/"
+      },
+      "tm": [
+        "K8vZ917xJ77"
+      ],
+      "genres": [
+        "Music/Hip-Hop/Rap/British Rap"
       ]
     },
     {
@@ -34350,372 +34897,6 @@
     }
   ],
   "elsewhere": [
-    {
-      "id": "~blue-note-london:event-2300652f103b2211",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "COURTNEY PINE - OUT OF THE GHETTO - A MODERN DAY JAZZ STORY",
-      "url": "https://www.ticketmaster.co.uk/courtney-pine-out-of-the-ghetto-london-01-12-2026/event/2300652F103B2211",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-12-01",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/e/59e/bfc30f3d-cf0f-4497-8397-6090e34e159e_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Doors open at 5pm, two hours before the event starts",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "courtney-pine"
-      ],
-      "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-boisdale-christmas-all-stars-tickets-bzx5f1-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Boisdale Christmas All Stars",
-      "url": "https://www.universe.com/events/boisdale-christmas-all-stars-tickets-BZX5F1?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-11",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "richard-hadfield",
-        "boisdale-christmas-all-stars"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~club-cheek:ebbb-club-cheek-tickets-14895323-referral-id-tmfeed",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Ebbb",
-      "url": "https://www.ticketweb.uk/event/ebbb-club-cheek-tickets/14895323?REFERRAL_ID=tmfeed",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Amapiano"
-      ],
-      "people": [
-        "ebbb"
-      ],
-      "venueName": "Club Cheek"
-    },
-    {
-      "id": "~downstairs-at-the-dome:events-1914-tickets-zwd65k-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "1914",
-      "url": "https://www.universe.com/events/1914-tickets-ZWD65K?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/f50/e5ffc552-8a06-4b65-b8ea-954787614f50_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Metal/Death Metal/Black Metal"
-      ],
-      "people": [
-        "1914",
-        "phobetor",
-        "born-again-concerts"
-      ],
-      "venueName": "Downstairs at The Dome"
-    },
-    {
-      "id": "~electric-ballroom:event-1f0064a67df3156f",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Bleech 9:3",
-      "url": "https://www.ticketmaster.co.uk/bleech-93-london-01-12-2026/event/1F0064A67DF3156F",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/0b8/3acce32e-aad6-4e5b-9670-a2cba2b4b0b8_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Alternative Rock"
-      ],
-      "people": [
-        "bleech-9-3"
-      ],
-      "venueName": "Electric Ballroom"
-    },
-    {
-      "id": "~jazz-cafe:events-horace-andy-the-dub-asante-band-tickets-lg934t-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Horace Andy & The Dub Asante Band",
-      "url": "https://www.universe.com/events/horace-andy-the-dub-asante-band-tickets-LG934T?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-06",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-01",
-        "times": [
-          "18:00",
-          "19:00"
-        ],
-        "days": "200001"
-      },
-      "genres": [
-        "Music"
-      ],
-      "people": [
-        "horace-andy",
-        "greensleeves-hifi"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~london-oslo:event-350064d8d204e025",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "greek",
-      "url": "https://www.ticketmaster.co.uk/greek-london-01-12-2026/event/350064D8D204E025",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/17a/a6d40ab3-ba61-4ba4-9a58-86493469717a_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Plus support: Chiderah",
-      "genres": [
-        "Music/Rock/Pop"
-      ],
-      "people": [
-        "greek"
-      ],
-      "venueName": "London Oslo"
-    },
-    {
-      "id": "~moth-club:events-david-j-bauhaus-love-rockets-black-bordello-tickets-6c45tz-ref-ticketmast",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "David J (Bauhaus, Love & Rockets) + Black Bordello",
-      "url": "https://www.universe.com/events/david-j-bauhaus-love-rockets-black-bordello-tickets-6C45TZ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-20",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Country/Country"
-      ],
-      "people": [
-        "david-j",
-        "black-bordello"
-      ],
-      "venueName": "Moth Club"
-    },
-    {
-      "id": "~new-cross-inn:events-snowy-tickets-1tdf0g-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Snowy",
-      "url": "https://www.universe.com/events/snowy-tickets-1TDF0G?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Metal/Doom Metal"
-      ],
-      "people": [
-        "matter"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~o2-academy-brixton:event-3e00646cc64b4414",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Pretty Reckless",
-      "url": "https://www.ticketmaster.co.uk/the-pretty-reckless-london-01-12-2026/event/3E00646CC64B4414",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/2f8/658c3a56-ee9a-4fd3-a1d0-073db58c22f8_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
-      "genres": [
-        "Music/Rock/Alternative Rock"
-      ],
-      "people": [
-        "the-pretty-reckless",
-        "yonaka",
-        "the-cruel-knives"
-      ],
-      "venueName": "O2 Academy Brixton"
-    },
-    {
-      "id": "~o2-forum-kentish-town:event-3e00648ddce4521f",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Temperance Movement - Let It All Out Tour 2026",
-      "url": "https://www.ticketmaster.co.uk/the-temperance-movement-let-it-all-london-01-12-2026/event/3E00648DDCE4521F",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/865/5b15c219-4768-4b90-911c-cff213a26865_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
-      "genres": [
-        "Music/Rock/Pop"
-      ],
-      "people": [
-        "the-temperance-movement",
-        "davey-horne"
-      ],
-      "venueName": "O2 Forum Kentish Town"
-    },
-    {
-      "id": "~the-dome-london:event-370064c1a6c34eb2",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "I DONT KNOW HOW BUT THEY FOUND ME",
-      "url": "https://www.ticketmaster.co.uk/i-dont-know-how-but-they-london-01-12-2026/event/370064C1A6C34EB2",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-04",
-      "firstSeen": "2026-12-01",
-      "image": "https://s1.ticketm.net/dam/a/2c9/567c7cf6-7d40-40af-9f46-34ccb3b262c9_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Pop"
-      ],
-      "people": [
-        "i-dont-know-how-but-they-found-me"
-      ],
-      "venueName": "The Dome London"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-10&date=2026-12-01&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-01",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "333333333333333333333331023333103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-troubadour:events-martha-may-emily-ricks-karlla-koa-anastasia-tickets-8t70mc-ref-ticketmast",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "MARTHA MAY + EMILY RICKS + KARLLA KOA + ANASTASÍA",
-      "url": "https://www.universe.com/events/martha-may-emily-ricks-karlla-koa-anastasia-tickets-8T70MC?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-12-01",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Pop/Pop"
-      ],
-      "people": [
-        "martha-may",
-        "emily-ricks",
-        "karlla-koa"
-      ],
-      "venueName": "The Troubadour"
-    },
-    {
-      "id": "~the-water-rats:events-michael-weston-king-lou-dalgleish-tickets-nmshwz-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Michael Weston King & Lou Dalgleish",
-      "url": "https://www.universe.com/events/michael-weston-king-lou-dalgleish-tickets-NMSHWZ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Pop"
-      ],
-      "people": [
-        "my-darling-clementine",
-        "michael-weston-king"
-      ],
-      "venueName": "The Water Rats"
-    },
-    {
-      "id": "~underworld:events-girlschool-x-raven-x-alcatrazz-tickets-jsyb6h-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "GIRLSCHOOL x RAVEN x ALCATRAZZ",
-      "url": "https://www.universe.com/events/girlschool-x-raven-x-alcatrazz-tickets-JSYB6H?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/a/313/58f08a84-6c61-4110-917c-2bc5d1512313_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Metal/Metal"
-      ],
-      "people": [
-        "girlschool",
-        "raven",
-        "alcatrazz"
-      ],
-      "venueName": "Underworld"
-    },
     {
       "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
       "venueId": "",
@@ -34908,7 +35089,7 @@
       "type": "show",
       "category": "shows",
       "startDate": "2026-12-02",
-      "endDate": "2027-11-28",
+      "endDate": "2027-12-01",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/15e/dda96bd9-563a-48b8-95e1-7226ffd7715e_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
@@ -34920,7 +35101,7 @@
           "18:30",
           "19:30"
         ],
-        "days": "gigia00gigia00gigi2.................ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi400gggi200gggi200gggi2000ggi200gggi200gggi200gggi200gggi200gggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi0000ggi2000ggi2000ggg2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi100gggi200gggi200gigia00gigia"
+        "days": "gigia00gigia00gigi2.................ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi200gggi400gggi200gggi200gggi2000ggi200gggi200gggi200gggi200gggi200gggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi0000ggi2000ggi2000ggg2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi2000ggi200gggi200gggi200gggi200gggi100gggi200gggi200gigia00gigia00g"
       },
       "genres": [
         "Arts & Theatre/Theatre/Comedy"
@@ -34974,6 +35155,34 @@
       "venueName": "St Matthias Church"
     },
     {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-12&date=2026-12-02&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-02",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-02",
+        "times": [
+          "12:45",
+          "18:45"
+        ],
+        "days": "33333333333333333333331023333103"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
+    },
+    {
       "id": "~the-lower-third:event-350064b40bd2858f",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35005,13 +35214,13 @@
       "type": "show",
       "category": "shows",
       "startDate": "2026-12-02",
-      "endDate": "2027-11-28",
+      "endDate": "2027-12-01",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
         "from": "2026-12-02",
         "times": [],
-        "days": "111110011111001111101100110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111"
+        "days": "111110011111001111101100110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111001"
       },
       "genres": [
         "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
@@ -35107,7 +35316,8 @@
         "Arts & Theatre/Comedy/Comedy"
       ],
       "people": [
-        "comedy-carnival"
+        "comedy-carnival",
+        "jeff-innocent"
       ],
       "venueName": "21 Soho"
     },
@@ -35423,6 +35633,27 @@
       "venueName": "Ram Jam Club"
     },
     {
+      "id": "~the-dome-london:event-370064c1aa895373",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "I DONT KNOW HOW BUT THEY FOUND ME",
+      "url": "https://www.ticketmaster.co.uk/i-dont-know-how-but-they-london-03-12-2026/event/370064C1AA895373",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-04",
+      "firstSeen": "2026-12-02",
+      "image": "https://s1.ticketm.net/dam/a/2c9/567c7cf6-7d40-40af-9f46-34ccb3b262c9_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Support act: sadplanet",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "i-dont-know-how-but-they-found-me"
+      ],
+      "venueName": "The Dome London"
+    },
+    {
       "id": "~top-secret-comedy-club:events-bring-the-laughter-london-tickets-9lt3w5-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35491,6 +35722,28 @@
         "karim-saber"
       ],
       "venueName": "Vortex Jazz Club"
+    },
+    {
+      "id": "~229:events-joy-division-undercover-tickets-n562b3-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "JOY DIVISION UNDERCOVER",
+      "url": "https://www.universe.com/events/joy-division-undercover-tickets-N562B3?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-04",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/5c8/aac97e71-6ca4-4f6a-9d92-6496eb38e5c8_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Blues/Blues"
+      ],
+      "people": [
+        "joy-division-undercover",
+        "born-again-concerts"
+      ],
+      "venueName": "229"
     },
     {
       "id": "~blue-note-london:event-23006505bf5d0c94",
@@ -35616,7 +35869,8 @@
         "Arts & Theatre/Comedy/Comedy"
       ],
       "people": [
-        "comedy-carnival"
+        "comedy-carnival",
+        "jeff-innocent"
       ],
       "venueName": "Comedy Carnival Covent Garden"
     },
@@ -35890,6 +36144,37 @@
         "horsegiirl"
       ],
       "venueName": "O2 Academy Brixton"
+    },
+    {
+      "id": "~o2-academy-islington:event-3e0065828c9020fe",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "InPop",
+      "url": "https://www.ticketmaster.co.uk/inpop-london-04-12-2026/event/3E0065828C9020FE",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-04",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
+      "onSale": {
+        "start": "2026-12-04T11:00:00Z",
+        "presales": [
+          {
+            "name": "Priority from O2",
+            "start": "2026-12-02T11:00:00Z"
+          }
+        ]
+      },
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "inpop-presents"
+      ],
+      "venueName": "O2 Academy Islington"
     },
     {
       "id": "~o2-forum-kentish-town:event-3e0065417aa11277",
@@ -36328,7 +36613,9 @@
         "Music/Dance/Electronic/Drum 'n' Bass"
       ],
       "people": [
-        "drs"
+        "drs",
+        "verbz",
+        "zar"
       ],
       "venueName": "Jazz Cafe"
     },
@@ -36511,7 +36798,8 @@
         "Music/Indie Pop"
       ],
       "people": [
-        "felix-ross"
+        "felix-ross",
+        "danny-mellin"
       ],
       "venueName": "Oslo Hackney London"
     },
@@ -36738,28 +37026,6 @@
       "venueName": "Vortex Jazz Club"
     },
     {
-      "id": "~xoyo:definitely-oasis-live-in-london-2026-12-05",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "Definitely Oasis: Live In London",
-      "url": "https://www.skiddle.com/whats-on/London/XOYO/Definitely-Oasis-Live-In-London/42808255/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-05",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/9/9/3/2352448_60023858_Definitely-Oasis--Live-In-London.jpg",
-      "description": "The world’s #1 Oasis tribute band, Definitely Oasis, takes over XOYO London for one massive Christmas show on Saturday 5 December.",
-      "genres": [
-        "Live music"
-      ],
-      "people": [
-        "definately-oasis"
-      ],
-      "venueName": "XOYO"
-    },
-    {
       "id": "~26-leake-street:event-35006548de018147",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -36822,6 +37088,28 @@
         "somewhere-special"
       ],
       "venueName": "Electric Brixton"
+    },
+    {
+      "id": "~jazz-cafe:events-horace-andy-the-dub-asante-band-tickets-cr1g8j-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Horace Andy & The Dub Asante Band",
+      "url": "https://www.universe.com/events/horace-andy-the-dub-asante-band-tickets-CR1G8J?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-06",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music"
+      ],
+      "people": [
+        "horace-andy",
+        "greensleeves-hifi"
+      ],
+      "venueName": "Jazz Cafe"
     },
     {
       "id": "~koko:event-1f00649718b99b25",
@@ -37033,6 +37321,28 @@
       "venueName": "Vittoria Wharf Studio"
     },
     {
+      "id": "~boisdale-canary-wharf:events-boisdale-christmas-all-stars-tickets-ntvdfs-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Boisdale Christmas All Stars",
+      "url": "https://www.universe.com/events/boisdale-christmas-all-stars-tickets-NTVDFS?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-07",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Jazz/Jazz"
+      ],
+      "people": [
+        "richard-hadfield",
+        "boisdale-christmas-all-stars"
+      ],
+      "venueName": "Boisdale, Canary Wharf"
+    },
+    {
       "id": "~jazz-cafe:events-venezuela-all-stars-tickets-qn78vf-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -37234,7 +37544,8 @@
         "Music/R&B/Neo-Soul"
       ],
       "people": [
-        "tamera"
+        "tamera",
+        "tommy-saint"
       ],
       "venueName": "The Lower Third"
     },
@@ -38061,6 +38372,33 @@
       "venueName": "O2 Academy Brixton"
     },
     {
+      "id": "~o2-forum-kentish-town:event-3e00657eb349450f",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Snuts - Joy in Short Moments + The Kairos",
+      "url": "https://www.ticketmaster.co.uk/the-snuts-joy-in-short-moments-london-10-12-2026/event/3E00657EB349450F",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-10",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/efc/12aea5b4-82ac-4b12-8a5b-cee05317defc_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
+      "onSale": {
+        "start": "2026-12-02T17:00:00Z"
+      },
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "the-snuts",
+        "the-kairos",
+        "the-rooks"
+      ],
+      "venueName": "O2 Forum Kentish Town"
+    },
+    {
       "id": "~paper-dress-vintage:event-1f0064d9a4d7ebd0",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -38655,16 +38993,16 @@
       "venueName": "The Social"
     },
     {
-      "id": "~the-troubadour:events-tom-szczech-ivy-mam-sasha-moon-tbc-tickets-t5cpwj-ref-ticketmaster",
+      "id": "~the-troubadour:events-tom-szczech-ivy-mam-sasha-moon-saint-ronnie-tickets-t5cpwj-ref-ticketmast",
       "venueId": "",
       "sourceId": "ticketmaster",
-      "title": "TOM SZCZECH + IVY MAM + SASHA MOON + TBC",
-      "url": "https://www.universe.com/events/tom-szczech-ivy-mam-sasha-moon-tbc-tickets-T5CPWJ?ref=ticketmaster",
+      "title": "TOM SZCZECH + IVY MAM + SASHA MOON + SAINT RONNIE",
+      "url": "https://www.universe.com/events/tom-szczech-ivy-mam-sasha-moon-saint-ronnie-tickets-T5CPWJ?ref=ticketmaster",
       "type": "concert",
       "category": "shows",
       "startDate": "2026-12-11",
       "endDate": null,
-      "firstSeen": "2026-11-26",
+      "firstSeen": "2026-12-02",
       "startTime": "19:30",
       "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
       "genres": [
@@ -38939,6 +39277,37 @@
       "venueName": "O2 Academy Islington"
     },
     {
+      "id": "~o2-academy2-islington:event-3e0065829d6d36f6",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "InPop presents",
+      "url": "https://www.ticketmaster.co.uk/inpop-presents-london-12-12-2026/event/3E0065829D6D36F6",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-12",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
+      "onSale": {
+        "start": "2026-12-05T11:00:00Z",
+        "presales": [
+          {
+            "name": "Priority from O2",
+            "start": "2026-12-03T11:00:00Z"
+          }
+        ]
+      },
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "inpop-presents"
+      ],
+      "venueName": "O2 Academy2 Islington"
+    },
+    {
       "id": "~o2-forum-kentish-town:event-3e00648ad4f45751",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -39116,7 +39485,7 @@
       "venueId": "",
       "sourceId": "ticketmaster",
       "title": "The Brand New Heavies",
-      "url": "https://www.ticketmaster.co.uk/brand-new-heavies-london-13-12-2026/event/23006504E2410DD8",
+      "url": "https://www.ticketmaster.co.uk/the-brand-new-heavies-london-13-12-2026/event/23006504E2410DD8",
       "type": "concert",
       "category": "shows",
       "startDate": "2026-12-13",
@@ -40484,7 +40853,8 @@
         "Music/R&B/Soul"
       ],
       "people": [
-        "mica-paris"
+        "mica-paris",
+        "russia-neumann"
       ],
       "venueName": "Jazz Cafe"
     },
@@ -40505,7 +40875,8 @@
         "Music/R&B/Soul"
       ],
       "people": [
-        "mica-paris"
+        "mica-paris",
+        "russia-neumann"
       ],
       "venueName": "Jazz Cafe"
     },
@@ -40859,6 +41230,27 @@
         "filthy-militia"
       ],
       "venueName": "New Cross Inn"
+    },
+    {
+      "id": "~new-river-studios:events-splitknuckle-tickets-kg4mps-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "SPLITKNUCKLE",
+      "url": "https://www.universe.com/events/splitknuckle-tickets-KG4MPS?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-19",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "15:00",
+      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Alternative/Alternative Rock"
+      ],
+      "people": [
+        "splitknuckle"
+      ],
+      "venueName": "New River Studios"
     },
     {
       "id": "~o2-academy-islington:event-3e006472d4c84503",
@@ -41803,7 +42195,7 @@
       "endDate": null,
       "firstSeen": "2026-11-02",
       "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/e/656/dce8dea6-e497-47dc-9cb4-3eaeeca68656_RETINA_LANDSCAPE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/e/0bb/a42d8fba-78ee-41ae-b88d-c2e00e5730bb_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Doors will open at 6pm, two hours before the start of the event, at 8pm.",
       "genres": [
         "Music/Hip-Hop/Rap/Trap"
@@ -42156,29 +42548,6 @@
         "soul-city"
       ],
       "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-cheap-street-tickets-pn63wm-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Cheap Street",
-      "url": "https://www.universe.com/events/cheap-street-tickets-PN63WM?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-02",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Alternative/Alternative Rock"
-      ],
-      "people": [
-        "cheap-street",
-        "cry-99",
-        "persuader"
-      ],
-      "venueName": "New Cross Inn"
     },
     {
       "id": "~vortex-jazz-club:events-tony-kofi-and-the-organisation-celebrates-lou-donaldson-tickets-47gcyk-re",
@@ -42680,6 +43049,27 @@
         "the-seeds"
       ],
       "venueName": "229"
+    },
+    {
+      "id": "~blondies:events-chimer-tickets-2g7cjd-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Chimer",
+      "url": "https://www.universe.com/events/chimer-tickets-2G7CJD?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-09",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Post-Punk"
+      ],
+      "people": [
+        "chimer"
+      ],
+      "venueName": "Blondies"
     },
     {
       "id": "~blue-note-london:event-2300655eb0031416",
@@ -43574,6 +43964,27 @@
       "venueName": "Electric Brixton"
     },
     {
+      "id": "~fox-and-firkin:events-natty-bo-the-top-cats-tickets-vwtz0x-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Natty Bo & The Top Cats",
+      "url": "https://www.universe.com/events/natty-bo-the-top-cats-tickets-VWTZ0X?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-16",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Ska Revival"
+      ],
+      "people": [
+        "natty-bo-and-the-top-cats"
+      ],
+      "venueName": "Fox and Firkin"
+    },
+    {
       "id": "~jazz-cafe:events-the-disco-express-all-stars-tickets-wpr2ls-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -43665,6 +44076,50 @@
         "wind-walkers"
       ],
       "venueName": "O2 Forum Kentish Town"
+    },
+    {
+      "id": "~vortex-jazz-club:events-emma-rawicz-paintbox-tickets-6xm432-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Emma Rawicz PAINTBOX",
+      "url": "https://www.universe.com/events/emma-rawicz-paintbox-tickets-6XM432?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-16",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Jazz/Jazz"
+      ],
+      "people": [
+        "emma-rawicz"
+      ],
+      "venueName": "Vortex Jazz Club"
+    },
+    {
+      "id": "~blue-note-london:event-2300655eb02b1438",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Shez Raja ft Guthrie Govan",
+      "url": "https://www.ticketmaster.co.uk/shez-raja-ft-guthrie-govan-london-17-01-2027/event/2300655EB02B1438",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-17",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/e/40d/828ad430-fa51-4526-bfe0-16251cff440d_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Doors open at 4.30pm, an hour and a half before the event starts",
+      "genres": [
+        "Music/Jazz/Jazz"
+      ],
+      "people": [
+        "shez-raja",
+        "guthrie-govan"
+      ],
+      "venueName": "Blue Note London"
     },
     {
       "id": "~new-cross-inn:events-momotuskan-tickets-s4pfl0-ref-ticketmaster",
@@ -44814,7 +45269,10 @@
         "Music/Jazz/Jazz"
       ],
       "people": [
-        "spitnights"
+        "spitnights",
+        "tia-zakura",
+        "christian-foley",
+        "harry-baker"
       ],
       "venueName": "Jazz Cafe"
     },
@@ -45217,6 +45675,27 @@
       "venueName": "Electric Ballroom"
     },
     {
+      "id": "~fox-and-firkin:events-norman-jay-mbe-tickets-2xzdq0-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Norman Jay MBE",
+      "url": "https://www.universe.com/events/norman-jay-mbe-tickets-2XZDQ0?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-29",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "norman-jay"
+      ],
+      "venueName": "Fox and Firkin"
+    },
+    {
       "id": "~jazz-cafe:events-la-la-brooks-of-the-crystals-tickets-wzpfn9-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -45459,6 +45938,27 @@
         "kwesi-arthur"
       ],
       "venueName": "Electric Brixton"
+    },
+    {
+      "id": "~fox-and-firkin:events-diversion-holy-present-jahtari-elijah-minnelli-lnr-oxman-tickets-h3vs6x-r",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Diversion & Holy present Jahtari, Elijah Minnelli, LNR, Oxman",
+      "url": "https://www.universe.com/events/diversion-holy-present-jahtari-elijah-minnelli-lnr-oxman-tickets-H3VS6X?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-30",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Dance/Electronic/Dub Electronica"
+      ],
+      "people": [
+        "elijah-minnelli"
+      ],
+      "venueName": "Fox and Firkin"
     },
     {
       "id": "~jazz-cafe:events-the-legacy-of-frankie-knuckles-early-show-tickets-m4ldq0-ref-ticketmaster",
@@ -46208,6 +46708,30 @@
         "corto-alto"
       ],
       "venueName": "Electric Brixton"
+    },
+    {
+      "id": "~folklore:events-alexander-stewart-tickets-48hxbp-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Alexander Stewart",
+      "url": "https://www.universe.com/events/alexander-stewart-tickets-48HXBP?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-05",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/f3a/a9803687-2c5d-4867-8bdd-2e22e09b4f3a_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z"
+      },
+      "genres": [
+        "Music/Pop/Pop"
+      ],
+      "people": [
+        "alexander-stewart"
+      ],
+      "venueName": "Folklore"
     },
     {
       "id": "~jazz-cafe:events-dar-disku-tickets-8gj46q-ref-ticketmaster",
@@ -47904,6 +48428,37 @@
       "venueName": "The Lower Third"
     },
     {
+      "id": "~blue-note-london:event-2300655eb0c114e8",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "MF Robots",
+      "url": "https://www.ticketmaster.co.uk/mf-robots-london-17-02-2027/event/2300655EB0C114E8",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-17",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/e/f65/b4e83bf3-7964-4246-8fca-f42d1f9cdf65_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Doors open at 5pm, two hours before the event starts",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z",
+        "presales": [
+          {
+            "name": "Members' Presale",
+            "start": "2026-12-01T18:00:00Z"
+          }
+        ]
+      },
+      "genres": [
+        "Music"
+      ],
+      "people": [
+        "mf-robots"
+      ],
+      "venueName": "Blue Note London"
+    },
+    {
       "id": "~jazz-cafe:events-ana-lua-caiano-tickets-p8xlq3-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -48002,9 +48557,6 @@
       "firstSeen": "2026-12-01",
       "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "onSale": {
-        "start": "2026-12-02T11:00:00Z"
-      },
       "genres": [
         "Music/Jazz/Jazz"
       ],
@@ -48465,6 +49017,29 @@
       "venueName": "The Garage"
     },
     {
+      "id": "~the-tate-institute:nuff-vibes-with-apache-indian-2027-02-19",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Nuff Vibes with Apache Indian",
+      "url": "https://www.skiddle.com/whats-on/London/The-Tate-Institute/Nuff-Vibes-with-Apache-Indian/43249248/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-19",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "17:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/c/9/1/2483242_42325313_Nuff-Vibes-with-Apache-Indian.jpg",
+      "description": "Apache Indian and Open The Gate Sound kick off Ja Live's new reggae, dub and sound system programme in Newham!",
+      "genres": [
+        "Music/World Music",
+        "Music/Reggae"
+      ],
+      "people": [
+        "apache-indian"
+      ],
+      "venueName": "The Tate Institute"
+    },
+    {
       "id": "~blondies:events-obeyer-x-break-fifty-tickets-06ty5p-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -48726,6 +49301,27 @@
         "eville"
       ],
       "venueName": "The Grace, London"
+    },
+    {
+      "id": "~the-steelyard:events-iconic-trance-tickets-sbhv6k-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Iconic Trance",
+      "url": "https://www.universe.com/events/iconic-trance-tickets-SBHV6K?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-20",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "15:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Dance/Electronic/Dance/Electronic"
+      ],
+      "people": [
+        "ian-van-dahl"
+      ],
+      "venueName": "The Steelyard"
     },
     {
       "id": "~blue-note-london:event-2300655eb0d71500",
@@ -49028,6 +49624,27 @@
         "in-color"
       ],
       "venueName": "The Garage"
+    },
+    {
+      "id": "~the-lexington:events-andy-cortes-tickets-zpbcds-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Andy Cortes",
+      "url": "https://www.universe.com/events/andy-cortes-tickets-ZPBCDS?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-24",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/c/7be/4e1e9428-29ec-401f-aa45-f1577614b7be_105421_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Blues/Blues"
+      ],
+      "people": [
+        "andy-cortes"
+      ],
+      "venueName": "The Lexington"
     },
     {
       "id": "~downstairs-at-the-dome:events-the-last-internationale-tickets-9gfhbn-ref-ticketmaster",
@@ -49377,6 +49994,29 @@
         "sabrina-washington"
       ],
       "venueName": "O2 Forum Kentish Town"
+    },
+    {
+      "id": "~outernet-live:events-labyrinth-presents-kevin-de-vries-extended-set-tickets-pdv59s-ref-ticketm",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Labyrinth presents: Kevin de Vries (Extended Set)",
+      "url": "https://www.universe.com/events/labyrinth-presents-kevin-de-vries-extended-set-tickets-PDV59S?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-26",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "22:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Dance/Electronic/Techno"
+      ],
+      "people": [
+        "kevin-de-vries",
+        "linska",
+        "carina-lawrence"
+      ],
+      "venueName": "Outernet Live"
     },
     {
       "id": "~ovo-arena-wembley:event-3700649df2bc81f3",
@@ -50248,6 +50888,30 @@
       "venueName": "Village Underground"
     },
     {
+      "id": "~electric-brixton:events-be-svendsen-tickets-5w8621-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Be Svendsen",
+      "url": "https://www.universe.com/events/be-svendsen-tickets-5W8621?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-05",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "22:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-11T12:00:00Z"
+      },
+      "genres": [
+        "Music/Dance/Electronic/Dance/Electronic"
+      ],
+      "people": [
+        "be-svendsen"
+      ],
+      "venueName": "Electric Brixton"
+    },
+    {
       "id": "~fox-and-firkin:events-ebo-taylor-tribute-w-afla-sackey-afrik-bawantu-tickets-3l1htm-ref-ticketm",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -50288,6 +50952,27 @@
         "saxon-studio-international"
       ],
       "venueName": "Fox and Firkin"
+    },
+    {
+      "id": "~jazz-cafe:events-kool-g-rap-40th-anniversary-tickets-sz5d61-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Kool G Rap 40th Anniversary",
+      "url": "https://www.universe.com/events/kool-g-rap-40th-anniversary-tickets-SZ5D61?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-05",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:30",
+      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Hip-Hop/Rap/Urban"
+      ],
+      "people": [
+        "kool-g-rap"
+      ],
+      "venueName": "Jazz Cafe"
     },
     {
       "id": "~koko:events-nouvelle-vague-a-date-with-depeche-mode-tickets-c53wgd-ref-ticketmaster",
@@ -50528,6 +51213,37 @@
         "an-afternoon-of-rock-the-over-30s-rock-and-metal-party"
       ],
       "venueName": "The Lower Third"
+    },
+    {
+      "id": "~blue-note-london:event-2300655eb12c154d",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "LIGHT OF THE WORLD",
+      "url": "https://www.ticketmaster.co.uk/light-of-the-world-london-07-03-2027/event/2300655EB12C154D",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-07",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/e/ad1/da95fdde-cac0-480c-8912-d35107b33ad1_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Doors open at 4.30pm, an hour and a half before the event starts",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z",
+        "presales": [
+          {
+            "name": "Members' Presale",
+            "start": "2026-12-01T18:00:00Z"
+          }
+        ]
+      },
+      "genres": [
+        "Music/R&B/Soul"
+      ],
+      "people": [
+        "light-of-the-world"
+      ],
+      "venueName": "Blue Note London"
     },
     {
       "id": "~jazz-cafe:events-nearly-dan-perform-steely-dan-tickets-szl92q-ref-ticketmaster",
@@ -50942,6 +51658,29 @@
         "jonah-kagen"
       ],
       "venueName": "KOKO"
+    },
+    {
+      "id": "~new-cross-inn:events-gfoty-tickets-blk7vr-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "GFOTY",
+      "url": "https://www.universe.com/events/gfoty-tickets-BLK7VR?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-11",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Pop/Pop"
+      ],
+      "people": [
+        "gfoty",
+        "coupdekat",
+        "cherrie-b"
+      ],
+      "venueName": "New Cross Inn"
     },
     {
       "id": "~o2-academy-brixton:event-3e006499f4547604",
@@ -51959,6 +52698,30 @@
       "venueName": "Jazz Cafe"
     },
     {
+      "id": "~next-door-records-two:events-your-mates-ex-tickets-rh48cx-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Your Mate's Ex",
+      "url": "https://www.universe.com/events/your-mates-ex-tickets-RH48CX?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-18",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z"
+      },
+      "genres": [
+        "Music/Pop/Electro Pop"
+      ],
+      "people": [
+        "your-mates-ex"
+      ],
+      "venueName": "Next Door Records Two"
+    },
+    {
       "id": "~o2-academy-brixton:event-3e0064ded29d8723",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -52607,6 +53370,29 @@
       "venueName": "The Lower Third"
     },
     {
+      "id": "~electric-ballroom:event-1f00657e247fb0d9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "WARGASM",
+      "url": "https://www.ticketmaster.co.uk/wargasm-london-25-03-2027/event/1F00657E247FB0D9",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-25",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/bed/8dced019-fbde-495a-8579-2c123cca6bed_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ],
+      "people": [
+        "wargasm",
+        "tropic-gold",
+        "doodseskader"
+      ],
+      "venueName": "Electric Ballroom"
+    },
+    {
       "id": "~jazz-cafe:events-easter-thursday-jeremy-underground-bank-holiday-on-friday-tickets-c2hg6t",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -52987,9 +53773,6 @@
       "firstSeen": "2026-11-28",
       "startTime": "15:00",
       "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "onSale": {
-        "start": "2026-12-01T12:00:00Z"
-      },
       "genres": [
         "Music/Dance/Electronic/Club Dance"
       ],
@@ -53214,6 +53997,36 @@
         "lizzy-mcalpine"
       ],
       "venueName": "O2 Academy Brixton"
+    },
+    {
+      "id": "~ovo-arena-wembley:event-3700658198b53996",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN LONDON",
+      "url": "https://www.ticketmaster.co.uk/202627-babymonster-world-tour-choom-in-london-31-03-2027/event/3700658198B53996",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-31",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/a/4c7/1ff7afd7-6a2f-434a-9cae-bb711eb4a4c7_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-09T15:00:00Z",
+        "presales": [
+          {
+            "name": "Weverse Presale",
+            "start": "2026-12-09T10:00:00Z"
+          }
+        ]
+      },
+      "genres": [
+        "Music/Pop/K-Pop"
+      ],
+      "people": [
+        "babymonster"
+      ],
+      "venueName": "OVO Arena Wembley"
     },
     {
       "id": "~paper-dress-vintage:events-niamh-bury-tickets-1k46dy-ref-ticketmaster",
@@ -53766,6 +54579,27 @@
         "flower-face"
       ],
       "venueName": "Village Underground"
+    },
+    {
+      "id": "~dingwalls:events-headwired-london-dingwalls-tickets-gch7mq-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Headwired | London, Dingwalls",
+      "url": "https://www.universe.com/events/headwired-london-dingwalls-tickets-GCH7MQ?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-07",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Alternative/Alternative Rock"
+      ],
+      "people": [
+        "headwired"
+      ],
+      "venueName": "Dingwalls"
     },
     {
       "id": "~koko:event-1f00656ac6e467e6",
@@ -54361,7 +55195,7 @@
       "startDate": "2027-04-11",
       "endDate": "2027-04-12",
       "firstSeen": "2026-12-01",
-      "image": "https://s1.ticketm.net/dam/a/ec3/a26ba2f0-b4bf-458e-9972-73f198510ec3_RETINA_LANDSCAPE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/e5e/612315c9-08fb-4562-9404-b2d548328e5e_RETINA_LANDSCAPE_16_9.jpg",
       "description": "No Bags Security measures are in place with bag checks on arrival. Only one small bag per person is permitted and it must not be bigger than A4 size. Large bags - including rucksacks - are not allowed. If you're coming to the show with bags bigger than A4, pre-book and drop them ",
       "onSale": {
         "start": "2026-12-03T10:00:00Z",
@@ -54656,19 +55490,19 @@
       "endDate": null,
       "firstSeen": "2026-12-01",
       "startTime": "17:00",
-      "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
       "genres": [
-        "Music/Pop/Pop Rock"
+        "Music/Rock/Rock"
       ],
       "people": [
-        "waterline-festival",
         "tropic-gold",
         "graphic-nature",
         "rituals-of-mine",
         "lonesome-traveler",
         "lowlife",
         "cut-short",
-        "kila-kosa"
+        "kila-kosa",
+        "modern-era-fest"
       ],
       "venueName": "New Cross Inn"
     },
@@ -54757,6 +55591,30 @@
         "the-kairos"
       ],
       "venueName": "The Garage"
+    },
+    {
+      "id": "~underworld:events-defences-tickets-4yq517-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "DEFENCES",
+      "url": "https://www.universe.com/events/defences-tickets-4YQ517?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-16",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z"
+      },
+      "genres": [
+        "Music/Alternative/Alternative"
+      ],
+      "people": [
+        "defences"
+      ],
+      "venueName": "Underworld"
     },
     {
       "id": "~british-airways-arc:event-370064e3a6911bda",
@@ -55494,6 +56352,30 @@
       "venueName": "Blue Note London"
     },
     {
+      "id": "~the-lower-third:events-szn4-tickets-yv64gl-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "SZN4",
+      "url": "https://www.universe.com/events/szn4-tickets-YV64GL?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-25",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/84f/fcbeaec0-8157-451f-9002-a908a4d5b84f_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z"
+      },
+      "genres": [
+        "Music/R&B/Soul"
+      ],
+      "people": [
+        "szn4"
+      ],
+      "venueName": "The Lower Third"
+    },
+    {
       "id": "~o2-forum-kentish-town:event-3e00657afa749a3e",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -55520,7 +56402,8 @@
         "Music/Rock/Pop"
       ],
       "people": [
-        "the-brian-jonestown-massacre"
+        "the-brian-jonestown-massacre",
+        "mozart-estate"
       ],
       "venueName": "O2 Forum Kentish Town"
     },
@@ -55773,9 +56656,6 @@
       "firstSeen": "2026-12-01",
       "startTime": "18:00",
       "image": "https://s1.ticketm.net/dam/a/429/1ad3508d-6c0f-4617-b55e-793b84d28429_RETINA_LANDSCAPE_16_9.jpg",
-      "onSale": {
-        "start": "2026-12-03T10:00:00Z"
-      },
       "genres": [
         "Music/Rock/Pop"
       ],
@@ -56419,15 +57299,6 @@
       "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
       "description": "No Bags Security measures are in place with bag checks on arrival. Only one small bag per person is permitted and it must not be bigger than A4 size. Large bags - including rucksacks - are not allowed. If you're coming to the show with bags bigger than A4, pre-book and drop them ",
-      "onSale": {
-        "start": "2026-12-02T10:00:00Z",
-        "presales": [
-          {
-            "name": "Priority from O2 Presale",
-            "start": "2026-11-27T10:00:00Z"
-          }
-        ]
-      },
       "genres": [
         "Music/Pop/Electro Pop"
       ],
@@ -56721,6 +57592,41 @@
       "venueName": "Scala"
     },
     {
+      "id": "~o2-academy-brixton:event-3e00657ae97788a6",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Echo & The Bunnymen and Happy Mondays",
+      "url": "https://www.ticketmaster.co.uk/echo-the-bunnymen-and-happy-mondays-london-05-14-2027/event/3E00657AE97788A6",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-05-14",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/474/053daaed-55c0-49fa-a013-77f7e568e474_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
+      "onSale": {
+        "start": "2026-12-04T09:00:00Z",
+        "presales": [
+          {
+            "name": "Priority from O2 Presale",
+            "start": "2026-12-02T09:00:00Z"
+          },
+          {
+            "name": "Artist Presale",
+            "start": "2026-12-02T09:00:00Z"
+          }
+        ]
+      },
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ],
+      "people": [
+        "echo-and-the-bunnymen"
+      ],
+      "venueName": "O2 Academy Brixton"
+    },
+    {
       "id": "~o2-forum-kentish-town:event-3e00652d16c664b8",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -56850,6 +57756,30 @@
       "venueName": "Colours Hoxton"
     },
     {
+      "id": "~the-garage:event-1f006581c43a4f16",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Jamie Fine",
+      "url": "https://www.ticketmaster.co.uk/jamie-fine-london-16-05-2027/event/1F006581C43A4F16",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-05-16",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/fef/505e0f5c-08b9-4f86-8ec1-ed3860fd4fef_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T12:00:00Z"
+      },
+      "genres": [
+        "Music/Pop/Electro Pop"
+      ],
+      "people": [
+        "jamie-fine"
+      ],
+      "venueName": "The Garage"
+    },
+    {
       "id": "~scala:event-1f00654ef13182f6",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -56910,6 +57840,30 @@
         "yasmine-hamdan"
       ],
       "venueName": "Village Underground"
+    },
+    {
+      "id": "~london-oslo:event-35006581229bc6ac",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Tom A. Smith",
+      "url": "https://www.ticketmaster.co.uk/tom-a-smith-london-20-05-2027/event/35006581229BC6AC",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-05-20",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/a/a63/7289d776-a8dd-4b46-9873-159fc5e9da63_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z"
+      },
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ],
+      "people": [
+        "tom-a-smith"
+      ],
+      "venueName": "London Oslo"
     },
     {
       "id": "~o2-academy-islington:event-3e00653cac2b4935",
@@ -56977,6 +57931,27 @@
         "nekrogoblikon"
       ],
       "venueName": "The Dome"
+    },
+    {
+      "id": "~jazz-cafe:events-yellowjackets-tickets-j50398-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Yellowjackets",
+      "url": "https://www.universe.com/events/yellowjackets-tickets-J50398?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-05-21",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "18:30",
+      "image": "https://s1.ticketm.net/dam/a/59d/e9ad4c81-a577-4d6f-a67a-394f990b559d_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Jazz/Jazz"
+      ],
+      "people": [
+        "yellowjackets"
+      ],
+      "venueName": "Jazz Cafe"
     },
     {
       "id": "~o2-academy-brixton:event-3e006556ec21890a",
@@ -57202,9 +58177,6 @@
       "firstSeen": "2026-12-01",
       "startTime": "19:30",
       "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
-      "onSale": {
-        "start": "2026-12-02T10:00:00Z"
-      },
       "genres": [
         "Music/Alternative/Indie Rock"
       ],
@@ -57784,6 +58756,27 @@
       "venueName": "The Royal Hospital Chelsea"
     },
     {
+      "id": "~fulham-palace:events-the-temper-trap-presents-sungazer-tour-tickets-4vsryh-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Temper Trap presents Sungazer Tour",
+      "url": "https://www.universe.com/events/the-temper-trap-presents-sungazer-tour-tickets-4VSRYH?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-06-12",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "14:00",
+      "image": "https://s1.ticketm.net/dam/a/ff6/6cd634cd-1e25-4486-9a9d-a108d1171ff6_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "the-temper-trap"
+      ],
+      "venueName": "Fulham Palace"
+    },
+    {
       "id": "~jazz-cafe:events-tom-jobim-centenary-w-will-santt-tickets-lrd50q-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -57994,9 +58987,6 @@
       "firstSeen": "2026-12-01",
       "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/a/547/709295a2-da29-4c29-afdb-474a057f9547_RETINA_LANDSCAPE_16_9.jpg",
-      "onSale": {
-        "start": "2026-12-02T10:00:00Z"
-      },
       "genres": [
         "Music/Country/Bluegrass"
       ],
@@ -58895,6 +59885,32 @@
       "venueName": "229"
     },
     {
+      "id": "~the-dome:events-six-feet-under-tickets-tn4b08-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "SIX FEET UNDER",
+      "url": "https://www.universe.com/events/six-feet-under-tickets-TN4B08?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-07-17",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/980/e7ca4ecc-8628-4e4f-b20a-f1aa99763980_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2026-12-04T10:00:00Z"
+      },
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ],
+      "people": [
+        "six-feet-under",
+        "tortured-demon",
+        "embryonic-autopsy"
+      ],
+      "venueName": "The Dome"
+    },
+    {
       "id": "~gunnersbury-park:event-370065799775360e",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -59028,7 +60044,7 @@
             "start": "2026-12-02T10:00:00Z"
           },
           {
-            "name": "Artists Presale",
+            "name": "Artist Presale",
             "start": "2026-12-02T10:00:00Z"
           },
           {
@@ -59084,6 +60100,28 @@
         "james"
       ],
       "venueName": "Gunnersbury Park"
+    },
+    {
+      "id": "~london-barfly:events-textures-tickets-yjdwh3-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Textures",
+      "url": "https://www.universe.com/events/textures-tickets-YJDWH3?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-07-29",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/a/982/834f3841-f995-4631-aed9-029ebe916982_421901_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "textures",
+        "cold-night-for-alligators"
+      ],
+      "venueName": "London Barfly"
     },
     {
       "id": "~hampton-court:event-1f0065718f6730ab",
@@ -59228,9 +60266,8 @@
       "type": "concert",
       "category": "shows",
       "startDate": "2027-08-24",
-      "endDate": null,
+      "endDate": "2027-08-25",
       "firstSeen": "2026-11-13",
-      "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/a/689/ec9b63ed-0876-4a10-9698-eb73c4fec689_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
       "genres": [
@@ -59985,23 +61022,6 @@
       "startTime": "18:00",
       "image": "https://s1.ticketm.net/dam/a/10e/480ca93f-76aa-4352-a3f6-3d973422410e_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Please be advised that Wembley Arena seating is divided into bays: - Blocks A and B are not raked and other customers may stand during the performance. - Blocks C and D are tiered behind these. - Block E represents the East Terrace. Higher rows may not be suitable for patrons who",
-      "onSale": {
-        "start": "2026-12-02T10:00:00Z",
-        "presales": [
-          {
-            "name": "Priority from O2",
-            "start": "2026-11-27T10:00:00Z"
-          },
-          {
-            "name": "Live Nation Presale",
-            "start": "2026-11-30T10:00:00Z"
-          },
-          {
-            "name": "Spotify Presale",
-            "start": "2026-11-30T12:00:00Z"
-          }
-        ]
-      },
       "genres": [
         "Music/Metal/Nu-Metal"
       ],
