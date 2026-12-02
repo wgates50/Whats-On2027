@@ -530,14 +530,18 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
+        "https://www.ica.art/upcoming",
         "https://www.ica.art/exhibitions"
       ],
-      "cards": {
-        "item": "a",
-        "dates": "div.date.sans"
+      "linkPattern": "^https://www\\.ica\\.art/(talks|live|exhibitions)/(?!about-exhibitions|today|tomorrow|next-7-days|\\d{4}$)[a-z0-9-]+$",
+      "maxLinks": 30,
+      "cacheDays": 3,
+      "detail": {
+        "title": "div#title span.title, h1",
+        "dates": "div.performance.future > div.date.sans, div > b"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "Talks, live events and exhibitions from /upcoming and /exhibitions, dates from each page (first future performance, or the run). The cinema programme is left out. Changed 2026-12-02: the old exhibitions-only cards found nothing between shows."
   },
   {
     "id": "freud-museum-london",

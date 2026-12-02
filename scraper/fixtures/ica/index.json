@@ -1,8 +1,38 @@
 {
+  "https://www.ica.art/upcoming": {
+    "file": "b7b099e7bf32.html.gz",
+    "status": 200,
+    "finalUrl": "https://www.ica.art/upcoming",
+    "contentType": "text/html; charset=UTF-8"
+  },
   "https://www.ica.art/exhibitions": {
     "file": "95ddcf108362.html.gz",
     "status": 200,
     "finalUrl": "https://www.ica.art/exhibitions",
+    "contentType": "text/html; charset=UTF-8"
+  },
+  "https://www.ica.art/talks/momostar": {
+    "file": "620cc9adb015.html.gz",
+    "status": 200,
+    "finalUrl": "https://www.ica.art/talks/momostar",
+    "contentType": "text/html; charset=UTF-8"
+  },
+  "https://www.ica.art/talks/maite-de-orbe-in-conversation-with-moffy-gathorne-hardy": {
+    "file": "8ee1915bb995.html.gz",
+    "status": 200,
+    "finalUrl": "https://www.ica.art/talks/maite-de-orbe-in-conversation-with-moffy-gathorne-hardy",
+    "contentType": "text/html; charset=UTF-8"
+  },
+  "https://www.ica.art/live/planningtorock": {
+    "file": "ba1257cf9b4d.html.gz",
+    "status": 200,
+    "finalUrl": "https://www.ica.art/live/planningtorock",
+    "contentType": "text/html; charset=UTF-8"
+  },
+  "https://www.ica.art/live/tygapaw": {
+    "file": "d94e12251814.html.gz",
+    "status": 200,
+    "finalUrl": "https://www.ica.art/live/tygapaw",
     "contentType": "text/html; charset=UTF-8"
   }
 }

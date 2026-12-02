@@ -1,6 +1,6 @@
 {
   "sourceId": "ica",
-  "recordedAt": "2026-11-02",
+  "recordedAt": "2026-12-02",
   "limits": {
     "maxPages": 1,
     "maxLinks": 4
@@ -8,92 +8,74 @@
   "adapter": {
     "type": "pages",
     "listUrls": [
+      "https://www.ica.art/upcoming",
       "https://www.ica.art/exhibitions"
     ],
-    "cards": {
-      "item": "a",
-      "dates": "div.date.sans"
+    "linkPattern": "^https://www\\.ica\\.art/(talks|live|exhibitions)/(?!about-exhibitions|today|tomorrow|next-7-days|\\d{4}$)[a-z0-9-]+$",
+    "maxLinks": 30,
+    "cacheDays": 3,
+    "detail": {
+      "title": "div#title span.title, h1",
+      "dates": "div.performance.future > div.date.sans, div > b"
     }
   },
-  "rawCount": 6,
+  "rawCount": 4,
   "events": [
     {
-      "id": "ica:exhibitions-autumn-knight",
+      "id": "ica:talks-momostar",
       "venueId": "ica",
       "sourceId": "ica",
-      "title": "Autumn Knight: I Can't Complain",
-      "url": "https://www.ica.art/exhibitions/autumn-knight",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-09-29",
-      "endDate": "2026-11-29",
-      "firstSeen": "2026-11-02",
-      "image": "https://www.ica.art/media/13549.png"
+      "title": "MOMOSTAR: Unbaptising Exhibition",
+      "url": "https://www.ica.art/talks/momostar",
+      "type": "talk",
+      "category": "art-events",
+      "startDate": "2026-12-02",
+      "endDate": null,
+      "firstSeen": "2026-12-02",
+      "image": "https://www.ica.art/media/14339.png",
+      "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
     },
     {
-      "id": "ica:exhibitions-members-curator-tour-autumn-knight",
+      "id": "ica:talks-maite-de-orbe-in-conversation-with-moffy-gathorne-hardy",
       "venueId": "ica",
       "sourceId": "ica",
-      "title": "Members' Curator Tour Autumn Knight: I Can't Complain",
-      "url": "https://www.ica.art/exhibitions/members-curator-tour-autumn-knight",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-11-03",
+      "title": "Maite de Orbe in conversation with Moffy Gathorne-Hardy",
+      "url": "https://www.ica.art/talks/maite-de-orbe-in-conversation-with-moffy-gathorne-hardy",
+      "type": "talk",
+      "category": "art-events",
+      "startDate": "2026-12-03",
       "endDate": null,
-      "firstSeen": "2026-11-02",
-      "image": "https://www.ica.art/media/13998.jpg"
+      "firstSeen": "2026-12-02",
+      "image": "https://www.ica.art/media/14517.jpg",
+      "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
     },
     {
-      "id": "ica:exhibitions-autumn-knight-party-done",
+      "id": "ica:live-planningtorock",
       "venueId": "ica",
       "sourceId": "ica",
-      "title": "party done: Performance by Samra Mayanja",
-      "url": "https://www.ica.art/exhibitions/autumn-knight-party-done",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-11-06",
+      "title": "Planningtorock",
+      "url": "https://www.ica.art/live/planningtorock",
+      "type": "event",
+      "category": "art-events",
+      "startDate": "2026-12-04",
       "endDate": null,
-      "firstSeen": "2026-11-02",
-      "image": "https://www.ica.art/media/13993.png"
+      "firstSeen": "2026-12-02",
+      "image": "https://www.ica.art/media/13979.jpeg",
+      "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
     },
     {
-      "id": "ica:exhibitions-lecture-sara-ahmed-on-complaining-again",
+      "id": "ica:live-tygapaw",
       "venueId": "ica",
       "sourceId": "ica",
-      "title": "Sara Ahmed on Complaining, Again! Lecture",
-      "url": "https://www.ica.art/exhibitions/lecture-sara-ahmed-on-complaining-again",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-11-10",
+      "title": "TYGAPAW (live)",
+      "url": "https://www.ica.art/live/tygapaw",
+      "type": "event",
+      "category": "art-events",
+      "startDate": "2026-12-05",
       "endDate": null,
-      "firstSeen": "2026-11-02",
-      "image": "https://www.ica.art/media/14239.png"
-    },
-    {
-      "id": "ica:exhibitions-artists-film-picks-persepolis",
-      "venueId": "ica",
-      "sourceId": "ica",
-      "title": "Artist’s Film Picks: Persepolis",
-      "url": "https://www.ica.art/exhibitions/artists-film-picks-persepolis",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-11-11",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "image": "https://www.ica.art/media/14068.png"
-    },
-    {
-      "id": "ica:exhibitions-autumn-knight-pity-party",
-      "venueId": "ica",
-      "sourceId": "ica",
-      "title": "pity party: Performance by Michelangelo Miccolis and nick von kleist",
-      "url": "https://www.ica.art/exhibitions/autumn-knight-pity-party",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-11-20",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "image": "https://www.ica.art/media/13994.png"
+      "firstSeen": "2026-12-02",
+      "image": "https://www.ica.art/media/13717.jpeg",
+      "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
     }
   ]
 }
