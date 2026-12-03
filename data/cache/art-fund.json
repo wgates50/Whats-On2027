@@ -415,7 +415,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-23"
+   "at": "2026-12-03"
   },
   "https://www.artfund.org/explore/exhibitions/2025/11/01/beyond-the-visual-blindness-and-expanded-sculpture": {
    "raw": {
@@ -3199,7 +3199,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-22"
+   "at": "2026-12-03"
   },
   "https://www.artfund.org/explore/exhibitions/2026/10/17/dressed-for-duty-fashion-function-and-the-british-army-1800-2026": {
    "raw": {
@@ -4527,7 +4527,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-20"
+   "at": "2026-12-03"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/28/gifting": {
    "raw": {
@@ -4960,6 +4960,22 @@
    },
    "at": "2026-11-26"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/01/30/mary-anning-fossil-hunter": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/01/30/mary-anning-fossil-hunter",
+    "title": "Mary Anning: Fossil Hunter",
+    "dates": {
+     "startDate": "2027-01-30",
+     "endDate": "2027-05-02"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/4FD44CAE-0373-400F-804E3EBEC46EBB29/1b33bc66b30cabb635434cda7c98bdad-md.jpg",
+    "description": "Unearth the story of the pioneering fossil hunter who transformed our understanding of prehistoric life.",
+    "venueName": "Dorset Museum & Art Gallery, Dorchester",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/01/30/rebecca-moss-dream-machines": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/01/30/rebecca-moss-dream-machines",
@@ -4975,6 +4991,22 @@
     "cancelled": false
    },
    "at": "2026-11-26"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/01/30/william-de-morgan-and-his-fantastical-creatures": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/01/30/william-de-morgan-and-his-fantastical-creatures",
+    "title": "William De Morgan and His Fantastical Creatures",
+    "dates": {
+     "startDate": "2027-01-30",
+     "endDate": "2027-05-09"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/DEBFF2E5-BFE9-422D-9985C9F91855857A/e99586ba9fa0d793aa6a8f662850141e-md.jpg",
+    "description": "Discover an enchanting menagerie of real and imagined creatures in richly decorated ceramic works.",
+    "venueName": "The Holburne Museum, Bath",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
   },
   "https://www.artfund.org/explore/exhibitions/2027/02/01/100-years-of-the-st-ives-society-of-artists": {
    "raw": {
@@ -5008,6 +5040,22 @@
    },
    "at": "2026-11-28"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/02/04/wonder-why-we-believe-in-magic": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/02/04/wonder-why-we-believe-in-magic",
+    "title": "WONDER: Why We Believe in Magic",
+    "dates": {
+     "startDate": "2027-02-04",
+     "endDate": "2027-04-18"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/88BED6AC-4856-4D4D-80B6FA8171E8625A/bdcd06ccb5dba68d0219efe28e0008ce-md.jpg",
+    "description": "From ancient rituals to modern technology, investigate humanity’s enduring fascination with magic and belief.",
+    "venueName": "Somerset House, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/02/06/enzo-camacho-ami-lien": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/02/06/enzo-camacho-ami-lien",
@@ -5040,6 +5088,22 @@
    },
    "at": "2026-12-02"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/02/11/peter-blake-pop-art-life": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/02/11/peter-blake-pop-art-life",
+    "title": "Peter Blake: Pop Art Life",
+    "dates": {
+     "startDate": "2027-02-11",
+     "endDate": "2027-05-23"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/EC41756F-5811-4A3F-B31F006DB0F24E88/6dd86c598044c5b4d34d31f02269dddf-md.jpg",
+    "description": "Experience the first major institutional exhibition dedicated to the portraits by pioneering British Pop artist Peter Blake over eight decades.",
+    "venueName": "National Portrait Gallery, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/02/24/habitats-international-quilt-contest-finalists-from-carrefour-the-european-quilt": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/02/24/habitats-international-quilt-contest-finalists-from-carrefour-the-european-quilt",
@@ -5055,6 +5119,38 @@
     "cancelled": false
    },
    "at": "2026-11-29"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/02/25/monet-painting-time": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/02/25/monet-painting-time",
+    "title": "Monet: Painting Time",
+    "dates": {
+     "startDate": "2027-02-25",
+     "endDate": "2027-06-27"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/2398C76D-5791-4289-8A6FAE7F2F2A1236/d0c15897d704bc218426fe2c8e94a5f2-md.jpg",
+    "description": "Tate Modern’s first-ever solo exhibition dedicated to Claude Monet, centring on the artist’s profound and evolving relationship with time.",
+    "venueName": "Tate Modern, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/03/11/mary-cassatt-radical-impressionist": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/03/11/mary-cassatt-radical-impressionist",
+    "title": "Mary Cassatt: Radical Impressionist",
+    "dates": {
+     "startDate": "2027-03-11",
+     "endDate": "2027-06-13"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/FBEA420C-1E57-4846-99DA78872E34DFA2/81ba645bd9a0292a7d915da607cf1823-md.jpg",
+    "description": "Discover the pioneering American Impressionist who brought fresh artistic perspectives on the lives of women.",
+    "venueName": "National Portrait Gallery, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
   },
   "https://www.artfund.org/explore/exhibitions/2027/03/13/draw-with-rob-packedlunchpostit-6aff006743a71": {
    "raw": {
@@ -5391,6 +5487,22 @@
     "cancelled": false
    },
    "at": "2026-11-29"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/10/14/frank-auerbach": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/10/14/frank-auerbach",
+    "title": "Frank Auerbach",
+    "dates": {
+     "startDate": "2027-10-14",
+     "endDate": "2028-01-09"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/0F00A0D8-6FE6-4F43-A307E36AA81AE9F9/837d33b3330c92988c4f796a3195bc91-md.jpg",
+    "description": "The first major posthumous exhibition dedicated to Frank Auerbach, exploring his distinctive relationship with portraiture across a seven-decade career.",
+    "venueName": "National Portrait Gallery, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-03"
   },
   "https://www.artfund.org/explore/exhibitions/2027/10/23/david-bowie-on-tour": {
    "raw": {
