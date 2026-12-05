@@ -941,7 +941,7 @@
   {
     "id": "alison-jacques",
     "name": "Alison Jacques",
-    "enabled": true,
+    "enabled": false,
     "venueId": "alison-jacques",
     "adapter": {
       "type": "pages",
@@ -953,7 +953,7 @@
         "dates": "div.card__data"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "Disabled 2026-12-05: the homepage cards are news posts about the gallery’s artists showing elsewhere (Tate Modern, Leeds, Milan, Switzerland), which were being listed as Alison Jacques events. Its own /exhibitions listing and pages give dates without a year (\"9 OCTOBER – 14 NOVEMBER\"), so past shows would be misread as next year. Needs a source that gives years; /exhibitions/forthcoming is empty at the moment."
   },
   {
     "id": "timothy-taylor",
