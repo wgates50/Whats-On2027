@@ -2010,7 +2010,7 @@
   {
     "id": "japan-house-london",
     "name": "Japan House London",
-    "enabled": true,
+    "enabled": false,
     "venueId": "japan-house-london",
     "adapter": {
       "type": "pages",
@@ -2020,7 +2020,7 @@
       "linkPattern": "^https://www\\.japanhouselondon\\.uk/whats-on/[^/?#]+/?$",
       "maxLinks": 40
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "Disabled 2026-12-06: the site answers HTTP 403 to automated requests (from GitHub and elsewhere), so per rule 3 we stop scraping it. Nothing else covers the venue; it is manualOnly."
   },
   {
     "id": "180-studios",
