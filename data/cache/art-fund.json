@@ -799,7 +799,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-25"
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2026/04/03/catwalk-the-art-of-the-fashion-show": {
    "raw": {
@@ -3999,7 +3999,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-11-25"
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/14/lace-and-legacy-fashion-treasures-from-the-blackborne-collection": {
    "raw": {
@@ -5120,6 +5120,22 @@
    },
    "at": "2026-12-02"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/02/06/mary-magdalene-woman-and-myth": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/02/06/mary-magdalene-woman-and-myth",
+    "title": "Mary Magdalene: Woman and Myth",
+    "dates": {
+     "startDate": "2027-02-06",
+     "endDate": "2027-05-23"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/AA382D52-B283-4372-AFA624322E0B71FE/4217456713f9d09442487264e8a61f06-md.jpg",
+    "description": "An exhibition exploring the centuries-long depiction of Mary Magdalene as saint, sinner and icon, reflecting shifting cultural ideas about women.",
+    "venueName": "Walker Art Gallery, Liverpool",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/02/11/peter-blake-pop-art-life": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/02/11/peter-blake-pop-art-life",
@@ -5135,6 +5151,22 @@
     "cancelled": false
    },
    "at": "2026-12-03"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/02/13/natural-magic-women-art-spirit-worlds": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/02/13/natural-magic-women-art-spirit-worlds",
+    "title": "Natural Magic: Women, Art, Spirit Worlds",
+    "dates": {
+     "startDate": "2027-02-13",
+     "endDate": "2027-06-06"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/8B929F85-86C5-4800-8591BCD9F41767DD/fb749e85cc27c27379028fc80827c125-md.jpg",
+    "description": "An exhibition exploring esotericism, spiritualism and feminism through the work of over 30 women artists from the 19th century to the present day.",
+    "venueName": "Turner Contemporary, Margate",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2027/02/24/habitats-international-quilt-contest-finalists-from-carrefour-the-european-quilt": {
    "raw": {
@@ -5216,6 +5248,22 @@
    },
    "at": "2026-12-04"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/03/13/eve-arnold-the-world-through-her-lens": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/03/13/eve-arnold-the-world-through-her-lens",
+    "title": "Eve Arnold: The World Through Her Lens",
+    "dates": {
+     "startDate": "2027-03-13",
+     "endDate": "2027-09-05"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/C92E09BB-DD81-4BAD-85DD551211A0C6FB/9f4a2acaddad3780038fb566e76e13c3-md.jpg",
+    "description": "Beyond the Hollywood portraits, experience the remarkable breadth of Eve Arnold’s photographic practice.",
+    "venueName": "Compton Verney, Compton Verney",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/03/13/punk-to-pop": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/03/13/punk-to-pop",
@@ -5231,6 +5279,22 @@
     "cancelled": false
    },
    "at": "2026-12-04"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/03/18/german-expressionism-modern-painting-1900-1918": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/03/18/german-expressionism-modern-painting-1900-1918",
+    "title": "German Expressionism: Modern Painting 1900–1918",
+    "dates": {
+     "startDate": "2027-03-18",
+     "endDate": "2027-08-01"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/5C035D53-024D-4256-874CEDDEF4D1BAEE/bcb7cb7b9b05b0244d5f1272891a833c-md.jpg",
+    "description": "Intense colours and expressive brushwork capture the rebellious spirit of Germany’s pioneering Expressionist painters.",
+    "venueName": "National Gallery, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2027/03/20/tulip-fever-art-culture-and-a-global-obsession": {
    "raw": {
@@ -5263,6 +5327,38 @@
     "cancelled": false
    },
    "at": "2026-11-26"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/03/26/sonia-boyce": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/03/26/sonia-boyce",
+    "title": "Sonia Boyce",
+    "dates": {
+     "startDate": "2027-03-26",
+     "endDate": "2027-08-22"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/C5ACB603-035E-4BCB-A6FA36C68A8701DE/ce0080f2af29516ec32714cbd64451ae-md.jpg",
+    "description": "Four decades of inventive, collaborative art making by one of Britain’s most influential contemporary artists.",
+    "venueName": "Tate Britain, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/03/26/vivienne-westwood-and-jewellery": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/03/26/vivienne-westwood-and-jewellery",
+    "title": "Vivienne Westwood & Jewellery",
+    "dates": {
+     "startDate": "2027-03-26",
+     "endDate": "2028-01-01"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/75F10D8D-449E-4E77-953A72F0363DDB41/12c3b0525dd704a4c20591ad61b709f1-md.jpg",
+    "description": "Four decades of inventive jewellery design illuminate the rebellious spirit of an iconic fashion house.",
+    "venueName": "V&A Dundee, Dundee",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2027/03/27/prehistoric-planet-discovering-dinosaurs": {
    "raw": {
@@ -5328,6 +5424,38 @@
    },
    "at": "2026-12-01"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/04/22/ink": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/04/22/ink",
+    "title": "Ink",
+    "dates": {
+     "startDate": "2027-04-22",
+     "endDate": "2027-08-30"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/A9AA9A44-2742-46F3-AB30A35492D0E0AE/ee12c3b153414c165816f8f822096ec9-md.jpg",
+    "description": "Tate’s first-ever exhibition dedicated to the enduring practice of ink painting, exploring its historical continuity and deep relationship with the natural world.",
+    "venueName": "Tate Modern, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/04/24/south-asia-now-fashion-art-design": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/04/24/south-asia-now-fashion-art-design",
+    "title": "South Asia Now: Fashion. Art. Design.",
+    "dates": {
+     "startDate": "2027-04-24",
+     "endDate": "2028-01-23"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/9223D91B-170D-4D81-A9AFD36E1051B9DF/37e76d5917381d48a57d78382be408e3-md.jpg",
+    "description": "Explore the creativity, innovation and global influence of contemporary South Asia through more than 200 works across art, film, fashion, architecture and design.",
+    "venueName": "V&A East, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/04/28/lasting-threads-stories-woven-for-a-sustainable-world-farfield-mill-textile-comp": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/04/28/lasting-threads-stories-woven-for-a-sustainable-world-farfield-mill-textile-comp",
@@ -5343,6 +5471,22 @@
     "cancelled": false
    },
    "at": "2026-11-29"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/04/30/golden-glory-the-egg-tempera-revival": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/04/30/golden-glory-the-egg-tempera-revival",
+    "title": "Golden Glory: The Egg Tempera Revival",
+    "dates": {
+     "startDate": "2027-04-30",
+     "endDate": "2027-10-03"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/04F65E1E-EC5E-408E-89C0BF103907EFE9/52431a718b966eb10f039a30cc88c8ba-md.jpg",
+    "description": "An in-depth survey tracing the history, technical intricacies and enduring relevance of egg tempera painting from the Renaissance to the modern era.",
+    "venueName": "Russell-Cotes Art Gallery & Museum, Bournemouth",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2027/05/01/unquiet-earth-labour-and-landscapes": {
    "raw": {
@@ -5424,6 +5568,22 @@
    },
    "at": "2026-11-29"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/05/20/thomas-gainsborough": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/05/20/thomas-gainsborough",
+    "title": "Thomas Gainsborough",
+    "dates": {
+     "startDate": "2027-05-20",
+     "endDate": "2027-10-10"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/EA893788-075E-4C31-9FFE17695DEDAA7D/1dfa7818d79a471880f2d1b3d0686118-md.jpg",
+    "description": "Marking the 300th anniversary of his birth, Tate Britain’s first major survey of Thomas Gainsborough in over 20 years brings together 120 paintings and drawings to celebrate the quintessentially Georgian artist.",
+    "venueName": "Tate Britain, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/05/22/carla-van-de-puttelaar-facing-the-law-portraits-past-present": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/05/22/carla-van-de-puttelaar-facing-the-law-portraits-past-present",
@@ -5439,6 +5599,22 @@
     "cancelled": false
    },
    "at": "2026-11-28"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/05/22/the-hodge-podge-jarvis-cocker-kim-sion": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/05/22/the-hodge-podge-jarvis-cocker-kim-sion",
+    "title": "The Hodge Podge: Jarvis Cocker & Kim Sion curate The Hepworth Wakefield",
+    "dates": {
+     "startDate": "2027-05-22",
+     "endDate": "2027-10-31"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/12B9ED47-ED1D-4EA6-823E87FB8B9C230F/37df34f3b7909c6de2da1c57200fdbe9-md.jpg",
+    "description": "Meet the rebellious artists who aren't afraid to challenge our understanding of art.",
+    "venueName": "The Hepworth Wakefield, Wakefield",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
   },
   "https://www.artfund.org/explore/exhibitions/2027/05/29/first-steps-in-fashion-childrens-clothes-through-history-6adf29e641e5e": {
    "raw": {
@@ -5520,6 +5696,38 @@
    },
    "at": "2026-12-02"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/07/01/nalini-malani": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/07/01/nalini-malani",
+    "title": "Nalini Malani",
+    "dates": {
+     "startDate": "2027-07-01",
+     "endDate": "2028-01-09"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/4E90C2A1-52CD-42BD-88193E36227480F4/647bcd4a2e8cf9560d37d89f43b5b89d-md.jpg",
+    "description": "History, mythology and imagination converge in the immersive work of pioneering contemporary Indian artist Nalini Malani.",
+    "venueName": "Tate Modern, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/07/03/the-mystical-world-of-joan-miro": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/07/03/the-mystical-world-of-joan-miro",
+    "title": "The Mystical World of Joan Miró",
+    "dates": {
+     "startDate": "2027-07-03",
+     "endDate": "2028-01-09"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/7D9165A5-03FB-4D5E-B6C31D9BD5291568/25be0eb6508d5d03d68e24c26ca13074-md.jpg",
+    "description": "Explore Joan Miró’s imaginative universe, where everyday objects and the natural world acquire mystical significance.",
+    "venueName": "Compton Verney, Compton Verney",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/07/05/camouflage-craftsmanship-military-uniforms-through-time": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/07/05/camouflage-craftsmanship-military-uniforms-through-time",
@@ -5568,6 +5776,70 @@
    },
    "at": "2026-11-29"
   },
+  "https://www.artfund.org/explore/exhibitions/2027/09/18/chintz": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/09/18/chintz",
+    "title": "Chintz",
+    "dates": {
+     "startDate": "2027-09-18",
+     "endDate": "2028-06-04"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/37D0E1CB-8334-4DE2-9AFE484654975A52/0ae9eb4a361b419995384f41ce69f144-md.jpg",
+    "description": "The remarkable craftsmanship and global influence of South India’s beautifully patterned chintz textiles take centre stage.",
+    "venueName": "V&A South Kensington, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/09/25/canalettos-pleasure-gardens-polite-society-hidden-scandal": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/09/25/canalettos-pleasure-gardens-polite-society-hidden-scandal",
+    "title": "Canaletto’s Pleasure Gardens: Polite Society, Hidden Scandal",
+    "dates": {
+     "startDate": "2027-09-25",
+     "endDate": "2028-02-20"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/D5E6352F-323C-4ED2-86B8E9FFC3F23A0F/dedf93508735fc71f5a9c41161b9c51b-md.jpg",
+    "description": "Step into Georgian London’s pleasure gardens, where fashionable society mingled and scandal lurked.",
+    "venueName": "Compton Verney, Compton Verney",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/09/30/lynda-benglis": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/09/30/lynda-benglis",
+    "title": "Lynda Benglis",
+    "dates": {
+     "startDate": "2027-09-30",
+     "endDate": "2028-03-05"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/B27AA1C5-83A5-48FF-9AA259E04628F9A9/7dd4df33314a9fe76282809f72756896-md.jpg",
+    "description": "Fluid forms, vivid colours and surprising textures define the captivating artistic world of Lynda Benglis.",
+    "venueName": "Tate Modern, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/10/07/david-hockney": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/10/07/david-hockney",
+    "title": "David Hockney",
+    "dates": {
+     "startDate": "2027-10-07",
+     "endDate": "2028-02-20"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/6CC7E96B-83A1-409C-B1262FE487EB76DF/638f9b8c4a8d061e4692fdd15617d9fa-md.jpg",
+    "description": "Seven decades of David Hockney’s art illuminate the personal relationships that helped shape his creativity.",
+    "venueName": "Tate Britain, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
   "https://www.artfund.org/explore/exhibitions/2027/10/08/rembrandt-and-titus-father-and-son": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2027/10/08/rembrandt-and-titus-father-and-son",
@@ -5615,6 +5887,54 @@
     "cancelled": false
    },
    "at": "2026-11-26"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/11/01/chila-kumari-singh-burman": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/11/01/chila-kumari-singh-burman",
+    "title": "Chila Kumari Singh Burman: Demolish Serious Culture",
+    "dates": {
+     "startDate": "2027-11-01",
+     "endDate": null
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/2DC2CC27-1649-4718-8CAAF4D4BBEAB78C/ea12733a7b1dcc349409f844efa1597b-md.jpg",
+    "description": "Marvel at dazzling works by a bold contemporary artist",
+    "venueName": "Tate Liverpool + RIBA North, Liverpool",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/11/11/edvard-munch": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/11/11/edvard-munch",
+    "title": "Edvard Munch",
+    "dates": {
+     "startDate": "2027-11-11",
+     "endDate": "2028-04-16"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/85116755-71A9-4165-830E287002D8DA20/5610a1147b75de89d49d4e0b6b9b06ef-md.jpg",
+    "description": "A fresh look at Edvard Munch’s emotionally charged paintings through the lens of cinema.",
+    "venueName": "Tate Modern, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
+  },
+  "https://www.artfund.org/explore/exhibitions/2027/11/18/the-tudors": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2027/11/18/the-tudors",
+    "title": "The Tudors",
+    "dates": {
+     "startDate": "2027-11-18",
+     "endDate": "2028-04-23"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/B8B71C44-0C7C-491E-9AD7DA027D4BE053/a83d5c878dc069303af66c8e0274b9c9-md.jpg",
+    "description": "Immerse yourself in the grandeur of Tudor England",
+    "venueName": "Tate Britain, London",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-06"
   }
  }
 }
