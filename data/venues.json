@@ -590,7 +590,9 @@
     "area": "Kensington",
     "website": "https://www.japanhouselondon.uk",
     "lat": 51.50135,
-    "lng": -0.19168
+    "lng": -0.19168,
+    "manualOnly": true,
+    "notes": "manualOnly since 2026-12-06: the website blocks automated requests (403). Add events by hand via the Add-an-event form."
   },
   {
     "id": "two-temple-place",
