@@ -724,14 +724,14 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
-        "https://chisenhale.org.uk/whats-on/panel-discussion-with-dr-iain-robert-smith-nadia-denton-and-dr-samantha-iwowo-chaired-by-d/"
+        "https://chisenhale.org.uk/whats-on/"
       ],
       "cards": {
-        "item": "a.card",
+        "item": "a.list-item-wrapper.event-header",
         "dates": "span.date"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "What’s-on listing (exhibitions and events). Fixed 2026-12-08: the probe had pointed at a single old event page."
   },
   {
     "id": "south-london-gallery",
