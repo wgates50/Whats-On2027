@@ -103,10 +103,6 @@
     "i": "https://brixtonhouse.co.uk/wp-content/uploads/2026/06/SANTA_1920x1080_CLEAN-1.png",
     "at": "2026-11-06"
   },
-  "https://cadoganhall.com/whats-on/academy-of-st-martin-in-the-fields-and-joshua-bell-perform-dvorak-and-mendelssohn/": {
-    "d": "Joshua Bell joins the Academy of St Martin in the Fields for Dvoř&aacute;k and Mendelssohn at Cadogan Hall on 17 January 2027.",
-    "at": "2026-11-06"
-  },
   "https://cadoganhall.com/whats-on/beethoven-200-i-with-the-royal-philharmonic-orchestra/": {
     "d": "The RPO begins its Beethoven 200 series with the Emperor Concerto, Elizabeth Sombart and Symphony No. 8 on 9 February 2027.",
     "at": "2026-11-24"
@@ -114,6 +110,10 @@
   "https://cadoganhall.com/whats-on/odyssey-festival-orchestra-riot-at-the-theatre/": {
     "d": "Odyssey Festival Orchestra recreates the riotous premiere of Stravinsky's The Rite of Spring on 25 January 2027 at Cadogan Hall, London.",
     "at": "2026-11-09"
+  },
+  "https://cadoganhall.com/whats-on/young-musicians-symphony-orchestra-with-maxim-calver/": {
+    "d": "Maxim Calver joins YMSO for Elgar's Cello Concerto and Strauss's Alpine Symphony on 17 February 2027 at Cadogan Hall, London.",
+    "at": "2026-12-10"
   },
   "https://cadoganhall.com/whats-on/zios-2026-27-czech-national-symphony-orchestra/": {
     "d": "Alon Kariv joins the Czech National Symphony Orchestra for Tchaikovsky, Smetana, Piazzolla and Dvorak on 26 May 2027.",
@@ -193,6 +193,11 @@
     "i": "https://claphamgrand.com/wp-content/uploads/2026/10/Sq-logo-text-only-300x300_xmas24.jpg",
     "at": "2026-12-06"
   },
+  "https://claphamgrand.com/event/bongos-bingo-dec26-3/": {
+    "d": "Bongo's Bingo takes over The Clapham Grand every weekend for the most wild night out of your life!",
+    "i": "https://claphamgrand.com/wp-content/uploads/2026/08/Clapham-Junction-1080x1080px.png",
+    "at": "2026-12-10"
+  },
   "https://claphamgrand.com/event/clapham-and-croydon-choirs-grand-christmas/": {
     "d": "Clapham Community Choir and Croydon Voices present an unforgettable festive concert, with special guests, and a live band.",
     "i": "https://claphamgrand.com/wp-content/uploads/2026/11/image.webp",
@@ -202,11 +207,6 @@
     "d": "CLUB, ACTUALLY 🪩🎄 SATURDAY 12TH DECEMBER / 10PM–2.30AM / LAST ENTRY 12:30AM / 18+ It seems to us that love, drinking and dancing to 00s...",
     "i": "https://claphamgrand.com/wp-content/uploads/2026/11/Club-Actually-Square_.png",
     "at": "2026-12-05"
-  },
-  "https://claphamgrand.com/event/humbug-a-muppets-christmas-carol-cabaret/": {
-    "d": "WEDNESDAY 9TH DECEMBER / DOORS & BARS OPEN APPROX. 6:30PM / SHOW STARTS APPROX 1 HOUR AFTER DOORS This is an 18+ event HUMBUG! When...",
-    "i": "https://claphamgrand.com/wp-content/uploads/2026/09/HUMBUG-A-Muppets-Christmas-Carol-Cabaret-1300x1300.jpg",
-    "at": "2026-11-30"
   },
   "https://claphamgrand.com/event/love-actually-drink-along-movie-night-xmas-disco/": {
     "d": "SATURDAY 12TH DECEMBER / DOORS & BARS OPEN 6.30PM / LIVE SHOW & MOVIE FROM 7.30PM / CLUB, ACTUALLY AFTER PARTY TIL LATE / 18+...",
@@ -274,10 +274,10 @@
   "https://earthackney.co.uk/events/arisezon-presents-aba-shanti-i-19th-dec-earth-london-tickets-pyxkbp/": {
     "at": "2026-12-07"
   },
-  "https://earthackney.co.uk/events/arthi-earth-dalston-20th-mar-earth-london-tickets-pgyywy/": {
-    "d": "This event will take place in EartH Hall. The first days of spring see London’s cherished selector, dancer, model and producer Arthi headline the historic Dalst",
+  "https://earthackney.co.uk/events/arthi-20th-mar-earth-london-tickets-pgyywy/": {
+    "d": "This event will take place in EartH Hall. The first days of spring see London’s cherished selector, dancer and producer Arthi headline the historic Dalston club",
     "i": "https://earthackney.co.uk/wp-content/uploads/2026/12/arthi-earth-dalston-20th-mar-earth-london-tickets-pgyywy.jpg",
-    "at": "2026-12-02"
+    "at": "2026-12-10"
   },
   "https://earthackney.co.uk/events/avalon-emerson-all-night-long-24th-apr-earth-london-tickets-99ekgo/": {
     "d": "This event will take place in EartH Hall. Avalon Emerson’s ‘9000 Dreams’ returns to London, taking over at EartH on April 24th. Known for her emotional, genre-b",
@@ -321,6 +321,11 @@
   },
   "https://earthackney.co.uk/events/east-forest-6th-feb-earth-london-tickets-3o79rp/": {
     "at": "2026-12-07"
+  },
+  "https://earthackney.co.uk/events/elisa-25th-mar-earth-london-tickets-g75p8b/": {
+    "d": "This event will take place in EartH Theatre. Elisa is one of Italy’s most acclaimed and influential musical artists. A singer-songwriter, multi-instrumentalist",
+    "i": "https://earthackney.co.uk/wp-content/uploads/2026/12/elisa-25th-mar-earth-london-tickets-g75p8b.jpg",
+    "at": "2026-12-10"
   },
   "https://earthackney.co.uk/events/exre-23rd-mar-earth-london-tickets-bvloxo/": {
     "d": "This event will take place in EartH Theatre. Elena Tonra didn’t intend to write a second Ex:Re album. The lead singer of Daughter released a solo record in 2018",
@@ -400,6 +405,11 @@
     "d": "NTS & FORM Presents Merzbow, Klein (NTS London) Ticket price includes a £2 venue restoration levy Presented by EartH. This is a 16+ event. Each under 18 must be",
     "i": "https://earthackney.co.uk/wp-content/uploads/2026/12/merzbow-klein-nts-london-16th-apr-earth-london-tickets-5w3wpk.jpg",
     "at": "2026-12-08"
+  },
+  "https://earthackney.co.uk/events/micky-dont-threaten-me-with-a-good-time-9th-oct-earth-london-tickets-mxnd8v/": {
+    "d": "This event will take place in EartH Theatre. **MICKY** Following a hugely successful international tour, culminating in a sold-out Royal Theater Carré in Amster",
+    "i": "https://earthackney.co.uk/wp-content/uploads/2026/09/micky-dont-threaten-me-with-a-good-time-9th-oct-earth-london-tickets-mxnd8v.jpg",
+    "at": "2026-12-10"
   },
   "https://earthackney.co.uk/events/mph-london-forever-5th-feb-earth-london-tickets-53kpy8/": {
     "at": "2026-12-07"
@@ -508,10 +518,10 @@
     "i": "https://british-library.transforms.svdcdn.com/production/BIPC-event-images/business-centre-bipc-bristol-2022.jpg?w=1200&h=600&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.4847&fp-y=0.5328&dm=1769613742&s=de6c84a9f147713b3b2fd32184561c2c",
     "at": "2026-12-09"
   },
-  "https://events.bl.uk/events/how-do-i-research-my-market": {
-    "d": "A guide to using published market research sources and field research, to find the information you need on your business sector.Every business needs to understand their market. This workshop will include market size, trends, competitors, and customer attitudes. This workshop…",
-    "i": "https://british-library.transforms.svdcdn.com/production/BIPC-event-images/BIPC-March-2026_358.jpg?w=1200&h=600&q=100&auto=format&fit=crop&dm=1793713766&s=bfe2d9617227387988d3f61a4b519292",
-    "at": "2026-12-09"
+  "https://events.bl.uk/events/introduction-to-copyright-for-business": {
+    "d": "Almost every organisation has intellectual property of some sort – this workshop helps businesses to understand and protect it.Copyright protects a variety of types of work – from music to marketing materials.This webinar will explain the basics behind copyright, including…",
+    "i": "https://british-library.transforms.svdcdn.com/production/BIPC-event-images/BIPC-March-2026_179.jpg?w=1200&h=600&q=100&auto=format&fit=crop&dm=1791474085&s=4946181e9c5fe48ae85c8a7b184f3cfe",
+    "at": "2026-12-10"
   },
   "https://events.bl.uk/exhibitions/agathachristie": {
     "d": "Discover the extraordinary life of the Queen of Crime.From crossing continents by train to navigating archaeological digs, explore how Christie’s adventure",
@@ -587,11 +597,6 @@
     "d": "Discover London-based artist Lily Bunney at Gazelli Art House, exploring celebrity, voyeurism and public memory through paintings inspired by found photography and early internet culture.",
     "i": "https://gazelliarthouse.com/custom_images/1200x630c/usr/images/news/main_image/1494/2000-s-butterfly.jpg",
     "at": "2026-11-13"
-  },
-  "https://gazelliarthouse.com/exhibitions/223-jasia-reichardt-ai-then-now-group-show/": {
-    "d": "Explore \"AI Then & Now\" at Gazelli Art House in London, open from January 15 to February 27, 2027. Conceived by Jasia Reichardt, this landmark exhibition explores the 80-year history of artificial intelligence and its profound relationship with human creativity, featuring…",
-    "i": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite3047/usr/images/exhibitions/main_image_override/223/261030-ai-web-logo-png2-2-.png",
-    "at": "2026-11-24"
   },
   "https://goldsmithscca.art/event-category/family-workshop/": {
     "d": "Goldsmiths Centre for Contemporary Art builds upon the university’s world-renowned reputation for art practice, providing an inspiring source of creativity and debate for artists, students and the public.",
@@ -690,11 +695,6 @@
     "i": "https://comedy-store.transforms.svdcdn.com/production/images/2022/03/BEGINNNERS-copy.jpg?w=728&amp;h=291&amp;q=90&amp;auto=format&amp;fit=crop&amp;dm=1757022307&amp;s=90d8ee9818acaa48df24ab1a4feef208",
     "at": "2026-11-30"
   },
-  "https://london.thecomedystore.co.uk/event/christmas-best-in-stand-up/2026-12-10_19-30": {
-    "d": "The finest Comedy club in the land delivers world-class comedians. Avoid tears on arrival by booking in advance for these sell-out shows! Running time: 2 hours approx (with interval) — THURSDAY – 7.30PM Bar and Diner open from 6.30pm FRIDAY – 7.30PM Bar and Diner open from…",
-    "i": "https://comedy-store.transforms.svdcdn.com/production/images/2025/Headers/Universe-Event-Cover-Photos-Christmas.jpg?w=728&amp;h=291&amp;q=90&amp;auto=format&amp;fit=crop&amp;dm=1758997036&amp;s=c9458410de75936ad2baad14faaffe3a",
-    "at": "2026-12-06"
-  },
   "https://london.thecomedystore.co.uk/event/cray-cray-cabaret/2026-12-15_19-30": {
     "d": "TOP 4 MUSIC & COMEDY SHOWS AT THE FRINGE – TIME OUTFrom the Edinburgh Comedy Award-winning star of Catastrophe (Channel 4), and Everybody’s Talking About Jamie (West End), and the producers of Edinburgh Comedy Award-winning megashow The Wrestling, comes the wildly classy…",
     "i": "https://comedy-store.transforms.svdcdn.com/production/images/2026/headers/CS-Header-Cray-Cray-Cabaret.jpg?w=728&amp;h=291&amp;q=90&amp;auto=format&amp;fit=crop&amp;dm=1773229778&amp;s=7cc77bfcf3bc8d3f50002b672106b8ea",
@@ -757,6 +757,11 @@
     "d": "Old Rope is the legendary new material night, which has a monthly residency at The Comedy Store!Hosted by Tiff Stevenson and featuring cameos from some amazing comedians and a host of familiar faces. Recent guests have included:Stephen Merchant, Roisin Conaty, Brett Goldstein,…",
     "i": "https://comedy-store.transforms.svdcdn.com/production/images/2026/headers/CS-Header-Old-Rope.jpg?w=728&amp;h=291&amp;q=90&amp;auto=format&amp;fit=crop&amp;dm=1773229695&amp;s=af389c2edbce3093d19b9364e1a113e9",
     "at": "2026-11-10"
+  },
+  "https://london.thecomedystore.co.uk/event/paul-merton-suki-websters-improv-show/2026-12-16_19-30": {
+    "d": "Strictly limited season!“Paul Merton and Suki Webster’s Improv Show” is a night of fast, and fabulously funny improvised games, scenes, stories, songs and laugh out loud surrealism. All deftly conjured up on the spot and based on suggestions by you: The Audience! These two…",
+    "i": "https://comedy-store.transforms.svdcdn.com/production/images/2026/headers/2026-12-16.png?w=728&amp;h=291&amp;q=90&amp;auto=format&amp;fit=crop&amp;dm=1792505548&amp;s=4e26736eb77c9788ce393d1b4c105730",
+    "at": "2026-12-10"
   },
   "https://london.thecomedystore.co.uk/event/scott-bennett-stuff-2027-02": {
     "d": "As heard on BBC Radio 4!As a society we love stuff, it’s a statement about who we are and who we want to be. But apparently, this message is at odds with the looming environmental crisis. We’re now struggling to balance these worlds, to focus on the things that bring us real…",
@@ -1277,6 +1282,11 @@
     "i": "https://shoreditchtownhall.com/wp-content/uploads/2026/10/STH640-x-658.jpg",
     "at": "2026-11-06"
   },
+  "https://shoreditchtownhall.com/whats-on/taster-menu-jan2027": {
+    "d": "A free evening of playful games, chats and heists at Shoreditch Town Hall hosted by activists and game-theatre makers, Mod Collective.",
+    "i": "https://shoreditchtownhall.com/wp-content/uploads/2026/08/MOD-Taster-landscape-scaled.jpg",
+    "at": "2026-12-10"
+  },
   "https://sohoplace.org/shows/rachel-zegler-live-in-london/": {
     "d": "Tickets are limited, but please check the website daily for returned tickets. She’s back! Due to phenomenal demand, Rachel Zegler is returning to London for 2 weeks only for a concert residency unlike anything she’s done before. Don’t miss this international superstar whilst…",
     "i": "https://sohoplace.org/app/uploads/2026/09/RZ_Residency_2026_Nliven_1600x900.jpg",
@@ -1428,6 +1438,10 @@
     "i": "https://theshowroom.org/media/pages/events/bahar-noorizadeh-reuter-in-tehran/97ee858d5c-1791212431/20260410__reuter-in-tehran_coopergallery__rfm-studiororo_b_0037-enhanced-nr-1000x1000-crop.png",
     "at": "2026-11-06"
   },
+  "https://theshowroom.org/exhibitions/collective-nowness": {
+    "i": "https://theshowroom.org/media/pages/exhibitions/collective-nowness/bbdf0dc3cd-1796829609/cn-minus-text-1000x1000-crop.png",
+    "at": "2026-12-10"
+  },
   "https://twotempleplace.org/events/gathering-rest/": {
     "d": "Two Temple Place, one of London’s hidden architectural gems, hosts exhibitions and events and is owned by the charity The Bulldog Trust.",
     "i": "https://twotempleplace.org/wp-content/uploads/2017/12/TTP-logo.png",
@@ -1437,11 +1451,6 @@
     "d": "Two Temple Place, one of London’s hidden architectural gems, hosts exhibitions and events and is owned by the charity The Bulldog Trust.",
     "i": "https://twotempleplace.org/wp-content/uploads/2017/12/TTP-logo.png",
     "at": "2026-11-13"
-  },
-  "https://unionchapel.org.uk/whats-on/a-christmas-organ-recital-with-wayne-marshall": {
-    "d": "British conductor, organist and pianist, Wayne Marshall, is world-renowned for his musicianship and versatility on the podium and at the keyboard. He has served as Chief Conductor of WDR Funkhausorchester, Cologne (2014-20) and Principal Guest Conductor of Orchestra Sinfonica di Milano Giuseppe Verdi (2007-13.)",
-    "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
-    "at": "2026-11-07"
   },
   "https://unionchapel.org.uk/whats-on/albert-lee-band": {
     "d": "\"A musical genius.\" Ralph McTell \"A brilliant guitar player. His sound is unmistakable - often emulated, never equalled.\" Emmylou Harris \"Great musicians make you want to dance, make you cry and make you fall in love, and Albert does that with his playing.\" Jools Holland One of the most respected and renowned guitarists in music history, Albert Lee has worked with The Everly Brothers, Eric Clapton, Emmylou Harris, and The Crickets over his long and illustrious career.",
@@ -1558,6 +1567,16 @@
     "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
     "at": "2026-11-10"
   },
+  "https://unionchapel.org.uk/whats-on/brighde-chaimbeul": {
+    "d": "Brìghde Chaimbeul (Breech-uh Campbell) is a leading purveyor of celtic experimentalism and a master of the Scottish smallpipes; a bellows-blown, mellower cousin to the famous Highland bagpipes. A native Gaelic speaker, Brìghde roots her music in her language and culture. She rose to prominence as a prodigy of traditional music, but has since begun a journey to take the smallpipes into unchartered territory. She has devised a unique way or arranging for pipe music that emphasises the rich textural drones of the instrument; the constancy of sound that creates a trance-like atmosphere, played with enticing virtuosic liquidity. She draws inspiration from the world of interconnected piping traditions, but her most recent album brings in influence from ambient, avant garde and electronic music.",
+    "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
+    "at": "2026-12-10"
+  },
+  "https://unionchapel.org.uk/whats-on/britten-sinfonia": {
+    "d": "The elite strings of chamber orchestra Britten Sinfonia present Max Richter's Vivaldi Recomposed: The New Four Seasons: a thrilling and hypnotic way to hear Vivaldi's legendary music with a fresh sound, seemingly taking us up into the cosmos to look down on the piece and the world from above. The orchestra has a special relationship with the piece, having given its first ever concert performance in 2012 and more recently performed it to a sold-out crowd of 5,000 people at the Royal Albert Hall as part of the 2023 BBC Proms.",
+    "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
+    "at": "2026-12-10"
+  },
   "https://unionchapel.org.uk/whats-on/caf-del-mundo": {
     "d": "Tens of thousands of visitors every year, standing ovations, and a fan culture worthy of rock stars: the duo Café del Mundo is Germany’s most successful guitar export. With their unique blend of flamenco, classical music, jazz, pop, and rock, Jan Pascal and Alexander Kilian are completely redefining the classical instrument that is the guitar.",
     "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
@@ -1612,6 +1631,11 @@
     "d": "Five fathers, five exceptional voices and a worldwide audience: Dad Harmony has grown from a Swedish singing group into an international sensation. With more than eight million followers across social media, the group has the third-largest following of any a cappella group in the world, behind Pentatonix and Maytree.",
     "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
     "at": "2026-12-09"
+  },
+  "https://unionchapel.org.uk/whats-on/damien-jurado-alela-diane": {
+    "d": "Damien Jurado and Alela Diane, longtime voices of the Pacific Northwest’s quiet corners, share a stage for the first time across Europe this spring. From the mossy hills of Washington and the open stretches of Oregon, the two songwriters carry the region’s particular hush—rain-softened streets, low clouds, and the patient turn of seasons— across the water.",
+    "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
+    "at": "2026-12-10"
   },
   "https://unionchapel.org.uk/whats-on/darius-brubeck": {
     "d": "Darius Brubeck celebrates his 80th birthday at the ethereal Union Chapel as he plays through the decades. Playing with his quartet of 21 years, the programme will range through all the phases of his varied performance career and namely Dave Brubeck hits, alongside special guests. After experimenting with new music in his early 20s and 30s and gaining some prominence with Gathering Forces, a jazz fusion band, he joined his father and brothers in Two Generations of Brubeck and subsequently The New Brubeck Quartet which toured the world in the 70s. In 1983, Darius introduced the first ever degree in Jazz at an African University alongside a documentary.",
@@ -1767,6 +1791,11 @@
     "d": "There's nothing quite like Kate Rusby at Christmas. For more than two decades, Kate has enchanted audiences with her sparkling Christmas concerts - nights filled with warmth, wonder, laughter and that unmistakable Rusby magic. Returning in December 2026, marking a remarkable 21 years of her annual Christmas outing, each performance will be filled with warmth, wit, and her unmistakable Yorkshire charm. Blending traditional carols, sparkling originals and joyful festive favourites, she creates a magical, cozy atmosphere that audiences adore. With her acclaimed band and 'Brass Boys' captivating vocals, and a holiday spirit like no other, Kate Rusby at Christmas is the perfect seasonal celebration for music lovers of all ages.",
     "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
     "at": "2026-11-07"
+  },
+  "https://unionchapel.org.uk/whats-on/live-at-the-chapel-with-david-odoherty": {
+    "d": "The monthly spectacle at the stunning Union Chapel returns with another almighty line up; DAVID O’DOHERTY JEN NOLAN HELEN BAUER JEN BRISTER King of the tiny keyboards, Ryanair Enya and star of 8 Out Of 10 Cats plus his very own Channel 4 show Along For The Ride, Chapel fave David O’Doherty returns to headline a blazing show! Joining David is comedy powerhouse Helen Bauer, Fringe stormer Jen Nolan, and Live At The Apollo’s impeccable Jen Brister as host.",
+    "i": "https://s3.eu-west-2.amazonaws.com/cdn.unionchapel.org.uk/images/KE9F92~1.JPG",
+    "at": "2026-12-10"
   },
   "https://unionchapel.org.uk/whats-on/live-at-the-chapel-with-joe-lycett": {
     "d": "The monthly spectacle at the stunning Union Chapel returns with another almighty line up; JOE LYCETT EVALDAS KAROSAS DEE ALLUM CELYA AB JOHN ROBINS Joe Lycett headlines the Chapel! Double BAFTA winner, Celebrity traitors icon, and star of his very own The Lycett Arms, Joe now brings his trademark mischief to the Union Chapel. Joining Joe is a huge bill with award-winning Evaldas Karosas, fast-rising Dee Allum, Live At The Apollo treasure Celya AB, plus the return of Chapel fave and all round vibe-magnet John Robins as host.",
@@ -2306,11 +2335,6 @@
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2857%29.jpg.avif?itok=WywbnGY_",
     "at": "2026-12-04"
   },
-  "https://www.barbican.org.uk/whats-on/2026/event/london-symphony-orchestrahalf-six-fix-prokofiev": {
-    "d": "Kick-start your evening with a 60-minute Half Six Fix concert, featuring the music of Prokofiev. Introduced by the performers, with screens in the hall to bring you closer to the action.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/classical_2026_gianandreanoseda_image.jpg.avif?itok=sB9hzFYt",
-    "at": "2026-11-28"
-  },
   "https://www.barbican.org.uk/whats-on/2026/event/messiah-re-imagined": {
     "d": "Rejoice in a stunning reimagining of the Messiah shaped by hundreds of years of Black musical excellence combining Handel's masterpiece with Quincy Jones' reinterpretation.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-08/Gospel%20Rising%202.jpg.avif?itok=AXEq7nVK",
@@ -2341,6 +2365,11 @@
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-06/Spiritualized%20v3.jpg.avif?itok=kAgyKvEx",
     "at": "2026-11-25"
   },
+  "https://www.barbican.org.uk/whats-on/2026/event/the-best-of-john-williams": {
+    "d": "Experience the power and magic of the movies with a thrilling concert event and an epic night of iconic film music.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/BAR25%201500x800_JW.jpg.avif?itok=WwthnXLT",
+    "at": "2026-12-10"
+  },
   "https://www.barbican.org.uk/whats-on/2026/event/yuko-mohri-in-concert": {
     "d": "Japanese artist Yuko Mohri transforms The Curve with a new site-responsive commission exploring states of flux and acts of repair via light, sound and kinetic sculpture featuring Barbican objects.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-10/14..jpg.avif?itok=7cRqKZJl",
@@ -2360,6 +2389,11 @@
     "d": "Poignant, inventive and profoundly affecting, this multimedia performance is a timeless meditation on loss, memory and the enduring presence of those we love.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/A%26P%20hand%20shadow%20%281%29.jpg.avif?itok=-Z1fJjsM",
     "at": "2026-11-09"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/architecture-on-stage-onkruid": {
+    "d": "The team behind Belgium’s Horst Arts & Music festival – celebrated for its experimental stages and pavilions – discuss how they transformed a former military base into a thriving public space.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Ring%20by%20Pioveni%20Fabi_Photo%20credit%20Illias%20Teirlinck.jpg.avif?itok=u3xowABy",
+    "at": "2026-12-10"
   },
   "https://www.barbican.org.uk/whats-on/2027/event/architecture-on-stage-peter-apps": {
     "d": "Journalist and author Peter Apps discusses his book, Homesick: How Housing Broke London and How to Fix It.",
@@ -2400,11 +2434,6 @@
     "d": "Obsession, in all its enveloping and all-encompassing forms, is explored by La Tempête in this towering performance of light, music and movement.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/OBSESSION_%28c%29%20Fran%C3%A7ois%20le%20Guen%204.jpg.avif?itok=63s5nVqy",
     "at": "2026-11-08"
-  },
-  "https://www.barbican.org.uk/whats-on/2027/event/dayanita-singh": {
-    "d": "The photographer transforms The Curve into a shifting landscape of images, reflecting the impact of Indian classical music on her pioneering artistic practice.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ustad%20Museum.jpg.avif?itok=FjBvGXdn",
-    "at": "2026-12-05"
   },
   "https://www.barbican.org.uk/whats-on/2027/event/guildhall-school-lisola-disabitata-by-joseph-haydn": {
     "d": "What happens when a life is entirely shaped by a belief that turns out to be false? Delve into Joseph Haydn’s immensely expressive, four-hander dramatic opera.",
@@ -2531,11 +2560,6 @@
     "i": "https://www.bloomsburytheatre.com/sites/default/files/2026-09/1610%20ratio%20v2.jpg",
     "at": "2026-12-06"
   },
-  "https://www.bloomsburytheatre.com/event/2026/12/resofit-fundraiser": {
-    "d": "Resofit returns to Bloomsbury Theatre for a special comedy fundraiser in support of Resonance FM, hosted by Daniel Kitson",
-    "i": "https://www.bloomsburytheatre.com/sites/default/files/2026-11/1610%20ratio%20%282%29.jpg",
-    "at": "2026-12-06"
-  },
   "https://www.bloomsburytheatre.com/event/2026/12/stick-man": {
     "d": "Stick Man is back in town! What starts off as a morning jog becomes quite the misadventure for Stick Man. Encountering dogs, swans and fire, how will Stick Man ever get back to the family tree?",
     "i": "https://system.spektrix.com/bloomsburytheatre/files/c92387f1-5edc-4f68-803b-4c2019952292.jpg",
@@ -2588,25 +2612,30 @@
     "i": "w",
     "at": "2026-11-10"
   },
-  "https://www.conwayhall.org.uk/whats-on/event/a-history-of-black-people-and-alternative-music/": {
-    "d": "There would be no alternative music without Black artists. Journalist and feminist punk musician Stephanie Phillips reclaims the past and future of rock ’n’ roll for the Black artists who tore up and re-wrote its rules.",
-    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/07/A-History-of-Black-People-and-Alternative-Music-400x400.jpg",
-    "at": "2026-12-07"
+  "https://www.conwayhall.org.uk/whats-on/event/how-to-live-with-each-other/": {
+    "d": "Increasingly, we are coming to see difference, whether in conflicting values or growing ethnic diversity, as an existential threat. So, how did we get here, and what can we do about it? Anthropologist Farhan Samanani digs into the roots of our present tensions and asks how we…",
+    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/How-to-Live-With-Each-Other-400x400.jpg",
+    "at": "2026-12-10"
   },
-  "https://www.conwayhall.org.uk/whats-on/event/neurodiversity-and-performance/": {
-    "d": "Neurodivergent people create and perform. It could be our over-active minds, a need to carve out our own niche in the world, or a need to express ourselves in a world that doesn’t get us. Join multidisciplinary artist The Mollusc Dimension discussing his creative practice.",
-    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/07/UnMasked-Neurodiversity-and-Performance-400x400.jpg",
-    "at": "2026-12-01"
-  },
-  "https://www.conwayhall.org.uk/whats-on/event/rutger-bregman-on-why-we-need-a-moral-revolution/": {
-    "d": "Rutger Bregman joins 5x15 at Conway Hall, a historic home of free thought and ethical debate, to explore his vision of a moral revolution.",
-    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/5x15-Rutger-Bregman-850x500-1-400x400.jpg",
-    "at": "2026-12-02"
+  "https://www.conwayhall.org.uk/whats-on/event/pam-kijoran/": {
+    "d": "Thai pianist Pam Kijoran presents a recital of quiet intimacy and startling force for an evening of Beethoven, Brahms, Amy Beach and Scriabin.",
+    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Pam-Kijoran-WEB-400x400.jpg",
+    "at": "2026-12-10"
   },
   "https://www.conwayhall.org.uk/whats-on/event/ryelandt-trio/": {
     "d": "The Ryelandt Trio close our Autumn Season in a programme which will blend Belgian rarities with beloved classics.",
     "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/07/Ryelandt-Trio-WEB-400x400.jpg",
     "at": "2026-11-24"
+  },
+  "https://www.conwayhall.org.uk/whats-on/event/solem-quartet-antonio-oyarzabal-pre-concert-talk/": {
+    "d": "Solem Quartet & Antonio Oyarzábal open our Spring Season with a performance of two lavish Romantic piano quintets.",
+    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Solem-Quartet-c-Rachel-Adams-26-400x400.jpg",
+    "at": "2026-12-10"
+  },
+  "https://www.conwayhall.org.uk/whats-on/event/spring-season-ticket-2027/": {
+    "d": "Enjoy a 15% discount off admission to all Sunday Concerts in the Spring Season when you buy a Season Ticket.",
+    "i": "https://www.conwayhall.org.uk/wp-content/uploads/2025/11/SEASON-TICKET-IMG-400x400.jpg",
+    "at": "2026-12-10"
   },
   "https://www.conwayhall.org.uk/whats-on/event/winter-carols-by-candlelight-2/": {
     "d": "Join us for a festive feast of carols new and old in the candlelit chambers of historic Conway Hall. Raise your voices with the splendid singers of Electric Voice Theatre , and discover a rich history of secular hymns from composers such as Emily Josephine Troup and Eliza…",
@@ -2636,11 +2665,14 @@
   "https://www.estorickcollection.com/events/family-art-day-31-jan": {
     "at": "2026-12-09"
   },
-  "https://www.estorickcollection.com/events/life-drawing-at-the-museum-9-december": {
-    "at": "2026-11-19"
+  "https://www.estorickcollection.com/events/life-drawing-at-the-museum-20-jan": {
+    "at": "2026-12-10"
   },
-  "https://www.estorickcollection.com/events/mini-marvels-early-years-sensory-play-9-december": {
-    "at": "2026-11-12"
+  "https://www.estorickcollection.com/events/mini-marvels-early-years-sensory-play-13-jan": {
+    "at": "2026-12-10"
+  },
+  "https://www.eventim.co.uk/": {
+    "at": "2026-12-10"
   },
   "https://www.eventim.co.uk/artist/aneveningwithbenidormthereunion/an-evening-with-benidorm-the-reunion-4270571/?affiliate=HAL": {
     "at": "2026-12-01"
@@ -2671,6 +2703,9 @@
   },
   "https://www.eventim.co.uk/artist/joe/?affiliate=HAL": {
     "at": "2026-11-25"
+  },
+  "https://www.eventim.co.uk/artist/nierorchestra-concert/nierorchestra-concert-12026-yorha-4245191/?affiliate=HAL": {
+    "at": "2026-12-10"
   },
   "https://www.eventim.co.uk/artist/shen-yun/shen-yun-2027-4209958/?affiliate=HAL": {
     "at": "2026-11-19"
@@ -2780,9 +2815,6 @@
   "https://www.eventim.co.uk/event/spider-man-across-the-spider-verse-eventim-apollo-21864337/?affiliate=HAL": {
     "at": "2026-11-18"
   },
-  "https://www.eventim.co.uk/event/streets-of-londons-starry-night-eventim-apollo-22276002/?affiliate=HAL": {
-    "at": "2026-11-15"
-  },
   "https://www.eventim.co.uk/event/the-fratellis-eventim-apollo-20138811/?affiliate=HAL": {
     "at": "2026-11-30"
   },
@@ -2858,6 +2890,11 @@
     "i": "https://www.gresham.ac.uk/sites/default/files/styles/meta_facebook/public/teaser-override/2026-06-24_1800_May_Durham_390X230.jpg?itok=u4ILVDfm",
     "at": "2026-11-25"
   },
+  "https://www.gresham.ac.uk/whats-on/internet-fight": {
+    "d": "New technologies have always tested copyright, from the printing press to the photocopier. But the Internet posed a more profound test: dramatically reducing the cost of producing and sharing ideas, weakening copyright enforcement.This lecture reveals how a fight began between…",
+    "i": "https://www.gresham.ac.uk/sites/default/files/styles/meta_facebook/public/teaser-override/2027-01-26_1800_Susskind_Orig_390x230.jpg?itok=uNJDFJaZ",
+    "at": "2026-12-10"
+  },
   "https://www.gresham.ac.uk/whats-on/machines-music": {
     "d": "From ninth-century Arabic musical automata to the vast, electricity-driven synthesizer of 1896, the idea of machines making music is far older than we might imagine. Digital technologies continue this trajectory in astonishing ways, giving millions the musical powers…",
     "i": "https://www.gresham.ac.uk/sites/default/files/styles/meta_facebook/public/teaser-override/2027-01-20_1800_Mermikides_Orig_390x230.jpg?itok=pU_9ca82",
@@ -2877,11 +2914,6 @@
     "d": "Today, a copyright fight is underway: between big technology companies that need lots of data to train their AI models and creators who do not want to give that data up for free. But the concept of ‘copyright’ is an old one.This lecture explores the surprisingly long history of…",
     "i": "https://www.gresham.ac.uk/sites/default/files/styles/meta_facebook/public/teaser-override/2026-11-17_1800_Susskind_Orig_390x230.jpg?itok=MI2w7Hd1",
     "at": "2026-11-27"
-  },
-  "https://www.gresham.ac.uk/whats-on/see-world": {
-    "d": "Since 2013, artists Andy Field and Beckie Darlington have collaborated with children from across the world to create artworks that enable adults to see things through those young people’s eyes. In this lecture they discuss three of their projects, to explore both their unusual…",
-    "i": "https://www.gresham.ac.uk/sites/default/files/styles/meta_facebook/public/teaser-override/2026-12-09_1800_FieldDarlington_Orig_390x230.jpg?itok=FJa0V558",
-    "at": "2026-11-21"
   },
   "https://www.gresham.ac.uk/whats-on/weight-loss-medicines": {
     "d": "How about enrolling on the latest diet plan? How about hiring a personal trainer? Or can you get thin just through a weekly injection? Weight-loss for many has been transformed by development of new medicines which can deliver dramatic benefits for people fighting obesity.How do…",
@@ -2903,10 +2935,18 @@
     "i": "https://hackney-empire.transforms.svdcdn.com/production/Show-images/2027/The-Wardrobe-Dance-Hackney-Empire.jpg?w=1200&h=628&q=100&auto=format&fit=crop&dm=1786532234&s=24d11be1dc1bddb2df2dbcc19b926c47",
     "at": "2026-11-12"
   },
+  "https://www.heraldst.com/joan-nelson-2026": {
+    "at": "2026-12-10"
+  },
   "https://www.horniman.ac.uk/event/aquarium/": {
     "d": "Take a magical journey through rivers, seas and oceans in the Horniman’s highly acclaimed Aquarium, from fish to frogs, coral to jellyfish.",
     "i": "https://www.horniman.ac.uk/wp-content/uploads/2020/02/WhiteSpottedJellyfish_04.jpg",
     "at": "2026-11-06"
+  },
+  "https://www.horniman.ac.uk/event/brick-animals/": {
+    "d": "Explore the wonderful world of animals and the places they live, in this family-friendly exhibition - all made of bricks!",
+    "i": "https://www.horniman.ac.uk/wp-content/uploads/2026/12/98A9775-Edit-1.jpg",
+    "at": "2026-12-10"
   },
   "https://www.horniman.ac.uk/event/british-wildlife-photography-awards/": {
     "d": "This free exhibition showcases the best in British wildlife photography, celebrating the beauty and wonder of the natural world.",
@@ -2927,6 +2967,11 @@
     "d": "Come and join us for a day of workshops and activities for home learners. Meet the fish, learn about the Animal Walk, or do a craft activity.",
     "i": "https://www.horniman.ac.uk/wp-content/uploads/2022/05/Home-Learning-Day-Sept-2019-88.jpg",
     "at": "2026-12-04"
+  },
+  "https://www.horniman.ac.uk/event/home-education-workshops/": {
+    "d": "Join us for exciting, interactive object handling workshops for home educated children this autumn.",
+    "i": "https://www.horniman.ac.uk/wp-content/uploads/2021/08/Home-ed-banner-v1.jpg",
+    "at": "2026-12-10"
   },
   "https://www.horniman.ac.uk/event/nature-gallery-opening-celebration/": {
     "i": "https://www.horniman.ac.uk/wp-content/uploads/2026/09/Nature-Gallery-June-2025-NEW-small.jpg",
@@ -3657,25 +3702,25 @@
     "i": "https://www.rmg.co.uk/sites/default/files/styles/large/public/2026-08/Queens%20House%20Santas%20Grotto%202026%20hero%201920x1080.jpg.webp?itok=cED-Zyv3",
     "at": "2026-11-06"
   },
+  "https://www.roundhouse.org.uk/whats-on/ash/": {
+    "d": "Ash brings their '1977' 30th Anniversary Tour sound to Roundhouse, Camden on Thurs 17th Dec. Secure tickets now for an unforgettable London show.",
+    "i": "https://assets.roundhouse.org.uk/app/uploads/2026/05/Ash-1.png",
+    "at": "2026-12-10"
+  },
   "https://www.roundhouse.org.uk/whats-on/blondshell/": {
     "d": "Don't miss Blondshell live in concert at Roundhouse London on 15th December 2026. Buy official 2026 UK tour tickets direct from the venue. Book now.",
     "i": "https://assets.roundhouse.org.uk/app/uploads/2026/05/34.png",
     "at": "2026-12-08"
   },
-  "https://www.roundhouse.org.uk/whats-on/drop-in-circus-and-aerial-au26/": {
-    "d": "Take to the air and learn dynamic new skills. Try hoop, silks, acrobatics, and more at our inclusive Circus and Aerial Drop-In. All abilities welcome.",
-    "i": "https://assets.roundhouse.org.uk/app/uploads/2026/06/Circus-and-Aerial-Skills-Drop-In.png",
-    "at": "2026-12-05"
+  "https://www.roundhouse.org.uk/whats-on/drop-in-whats-in-common-au26/": {
+    "d": "Join our creative community and connect with like-minded people at the What’s in Common Drop-In. Explore new ideas in an open, welcoming space.",
+    "i": "https://assets.roundhouse.org.uk/app/uploads/2026/06/Whats-In-Common.png",
+    "at": "2026-12-10"
   },
-  "https://www.roundhouse.org.uk/whats-on/drop-in-theatre-18-25-au26/": {
-    "d": "Develop your acting, try creative improv, and meet fellow performers at our Theatre Drop-In for ages 18–25. No booking required – just come along.",
-    "i": "https://assets.roundhouse.org.uk/app/uploads/2026/06/Theatre-Drop-In-2.png",
-    "at": "2026-12-06"
-  },
-  "https://www.roundhouse.org.uk/whats-on/getdown-services/": {
-    "d": "Buy official Getdown Services concert tickets for their Roundhouse London show on 8th & 9th December 2026. Secure your spot for an unmissable 2026 UK tour date.",
-    "i": "https://assets.roundhouse.org.uk/app/uploads/2026/05/Featured-Image.png",
-    "at": "2026-12-03"
+  "https://www.roundhouse.org.uk/whats-on/financial-literacy-drop-in-au26/": {
+    "d": "Got questions about managing your money? Ask them in our free 1-1 sessions at roundhouse, for ages 11-25. No need to book, just drop in!",
+    "i": "https://assets.roundhouse.org.uk/app/uploads/2026/06/Financial-Literacy.png",
+    "at": "2026-12-10"
   },
   "https://www.roundhouse.org.uk/whats-on/green-lung/": {
     "d": "Buy official Green Lung concert tickets for their Roundhouse London show on 16th December 2026. Secure your spot for an unmissable 2026 UK tour date.",
@@ -3955,6 +4000,11 @@
     "i": "https://images.sadlerswells.com/uploads/2021/09/SWSecondaryLogo_red.jpg?fit=1024%2C1024",
     "at": "2026-11-07"
   },
+  "https://www.shakespearesglobe.com/whats-on/collective-resilience/": {
+    "d": "A one-day forum co-hosted by Shakespeare's Globe and Achates exploring collective resilience and how we can test this against the real conditions cultural organisations and artists are facing today.",
+    "i": "https://images.shakespearesglobe.com/uploads/2026/10/CR_1600x1000.jpg?fit=1024%2C1024",
+    "at": "2026-12-10"
+  },
   "https://www.shakespearesglobe.com/whats-on/family-workshop-9-11-hamlet/": {
     "d": "A fun, practical workshop on Shakespeare's tragedy Hamlet, for children aged 9-11 and their grown-ups.",
     "i": "https://images.shakespearesglobe.com/uploads/2025/10/Website_1600x1000_1.jpg?fit=1024%2C1024",
@@ -4110,11 +4160,6 @@
     "d": "In 2027, a landmark collaboration between Sir John Soane’s Museum and Yale School of Architecture will bring Sir John Soane: The Poetry of Architecture to the United States - the first monographic exhibition devoted to the visionary British architect Sir John Soane ever…",
     "i": "https://www.soane.org/sites/default/files/styles/meta_facebook/public/banners/Yale_Exhibition_2027_banner.png?itok=NPVhfHyx",
     "at": "2026-12-09"
-  },
-  "https://www.soane.org/whats-on/artist-conversation-michael-landy": {
-    "d": "Join us for a unique opportunity to hear artist Michael Landy discuss his exhibition Michael Landy: Future Ruins, and the powerful new work he has made in response to Sir John Soane’s Museum. This will be an illuminating evening of discussion celebrating Landy’s new exhibition,…",
-    "i": "https://www.soane.org/sites/default/files/styles/meta_facebook/public/banners/Landy_In_Conversation_December_2026_Banner2.png?itok=51ru5Z5Z",
-    "at": "2026-11-26"
   },
   "https://www.soane.org/whats-on/bsl-tour-michael-landy-future-ruins": {
     "d": "Please note, this event has now sold out. British Sign Language users are invited to Sir John Soane’s Museum for a specially designed after-hours tour led by Deaf guide John Wilson, to explore the Museum’s latest exhibition, Michael Landy: Future Ruins. Led by expert BSL guide…",
@@ -4406,10 +4451,10 @@
     "i": "https://cdn.sanity.io/images/vs3yf10f/production/f93e567735c26d706168fa6ab3bc0671bf6d6082-2160x1440.jpg?rect=0,156,2160,1129&w=1200&h=627&fm=webp&q=50&fit=crop&auto=format",
     "at": "2026-11-06"
   },
-  "https://www.timothytaylor.com/news/507-sahara-longe-dulwich-picture-gallery-london-uk/": {
+  "https://www.timothytaylor.com/news/507-sahara-longe-on-love-and-grief-dulwich-picture-gallery-london-uk/": {
     "d": "Responding to the Gallery’s historic Collection, Sahara Longe (b.1994) will present a new body of work in a solo one-room display. Inspired by Anthony van Dyck’s dreamlike portrait of Venetia, Lady Digby, on her Deathbed (1633), a tender snapshot of a beloved wife who hovers…",
     "i": "https://www.timothytaylor.com/custom_images/1200x630c/usr/images/news/main_image/507/longs16690-image.jpg",
-    "at": "2026-12-08"
+    "at": "2026-12-10"
   },
   "https://www.timothytaylor.com/news/515-hayal-pozanti-the-world-sang-through-me-brattleboro-museum-art-center-vt/": {
     "d": "The World Sang Through Me presents a new series of vibrant paintings by Hayal Pozanti that explore sensation, intuition and the natural world. Created through a tactile process of blending oilstick directly onto the canvas with her fingertips, the works transform colour and…",
@@ -4596,11 +4641,6 @@
     "i": "https://vanda-production-assets.s3.amazonaws.com/2026/05/13/16/40/14/372ede35-3ae6-4a08-b9ce-ff00e0f715e7/sun-artists-a-serial-of-artistic-photography_960.jpg",
     "at": "2026-11-06"
   },
-  "https://www.vam.ac.uk/event/lGAq6GNxll/yohji-yamamoto-drawings": {
-    "d": "Author Alexandre Samson discusses a stunning collection of never-before published drawings from the legendary designer.",
-    "i": "https://vanda-production-assets.s3.amazonaws.com/2026/09/18/14/27/24/862d2901-4936-4b61-ac49-8879d762e81a/yohji-yamamoto-drawings_960.jpg",
-    "at": "2026-12-02"
-  },
   "https://www.vam.ac.uk/event/LPpg2WzoY7/poster-for-peace-dec-2026": {
     "i": "https://vanda-production-assets.s3.amazonaws.com/2026/11/10/11/52/41/024050f2-cd8d-42f4-88c2-e11bf7a1ac78/poster-for-peace_960.jpg",
     "at": "2026-12-05"
@@ -4738,6 +4778,11 @@
     "i": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-victoriamiro3/usr/images/exhibitions/main_image_override/684/alchemies_stitch_2026.jpg",
     "at": "2026-11-06"
   },
+  "https://www.victoria-miro.com/exhibitions/688/": {
+    "d": "Created for the spaces of the gallery, this new body of work sets up a series of relationships, conversations, echoes and reflections over two floors, even encompassing the waterside garden as subject matter.",
+    "i": "https://www.victoria-miro.com/custom_images/1200x630c/usr/images/news/main_image/2511/the-overlook-h-50-cm-x-70-cm-scaled.jpg",
+    "at": "2026-12-10"
+  },
   "https://www.wallacecollection.org/whats-on/events/a-tour-of-metamorphoses-rachel-kneebone-in-conversation/": {
     "d": "Explore our current display with its artist, Rachel Kneebone.",
     "i": "https://www.wallacecollection.org/media/images/image-0179e2c8-3088-46c2-aaec-230e.2e16d0ba.fill-720x720.jpg",
@@ -4751,11 +4796,6 @@
   "https://www.wallacecollection.org/whats-on/events/a-wallace-collection-christmas-a-winter-scene/": {
     "d": "This December, celebrate the festive season with a special series of 15-minute talks led by members of our Gallery Team.",
     "i": "https://www.wallacecollection.org/media/images/image-5d95a05e-6b85-4369-8f24-33ef.2e16d0ba.fill-720x720.jpg",
-    "at": "2026-11-28"
-  },
-  "https://www.wallacecollection.org/whats-on/events/a-wallace-collection-christmas-the-adoration-of-the-shepherds/": {
-    "d": "This December, celebrate the festive season with a special series of 15-minute talks led by members of our Gallery Team.",
-    "i": "https://www.wallacecollection.org/media/images/image-9a57e14c-38ad-4184-8698-0911.2e16d0ba.fill-720x720.jpg",
     "at": "2026-11-28"
   },
   "https://www.wallacecollection.org/whats-on/events/audio-described-life-drawing-eleonora-of-toledo/": {
@@ -4807,6 +4847,11 @@
     "d": "Join Dr Sarah Pearson to uncover two centuries of ambition, intrigue, and unmatched artistic excellence.",
     "i": "https://www.wallacecollection.org/media/images/image-e4d22ff8-21e8-4840-9669-85d5.2e16d0ba.fill-720x720.jpg",
     "at": "2026-12-08"
+  },
+  "https://www.wallacecollection.org/whats-on/events/echoes-and-encounters-rachel-kneebone-and-the-wallace-collection/": {
+    "d": "Join Clare Ford-Wille to uncover connections between Rachel Kneebone’s porcelain sculptures and the Wallace Collection.",
+    "i": "https://www.wallacecollection.org/media/images/image-249c0fc5-eaad-4e5a-9cc5-a471.2e16d0ba.fill-720x720.jpg",
+    "at": "2026-12-10"
   },
   "https://www.wallacecollection.org/whats-on/events/going-dutch-secrets-and-stories-in-art-from-the-dutch-golden-age/": {
     "d": "Sea battles, feasts and tavern tales from 17th-century Dutch art, then make a collage landscape of your own.",
