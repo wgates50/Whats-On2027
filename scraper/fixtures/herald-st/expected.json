@@ -1,0 +1,36 @@
+{
+  "sourceId": "herald-st",
+  "recordedAt": "2026-12-10",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.heraldst.com/exhibitions"
+    ],
+    "linkPattern": "^https://www\\.heraldst\\.com/[a-z0-9-]+-20\\d\\d$",
+    "maxLinks": 20,
+    "cacheDays": 7,
+    "detail": {
+      "title": "div.sqs-html-content h1 strong, div.sqs-html-content h2 strong, div.sqs-html-content h3 strong",
+      "dates": "div.sqs-html-content > p"
+    }
+  },
+  "rawCount": 3,
+  "events": [
+    {
+      "id": "herald-st:joan-nelson-2026",
+      "venueId": "herald-st",
+      "sourceId": "herald-st",
+      "title": "Joan Nelson",
+      "url": "https://www.heraldst.com/joan-nelson-2026",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-25",
+      "endDate": "2027-02-13",
+      "firstSeen": "2026-12-10"
+    }
+  ]
+}

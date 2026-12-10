@@ -966,7 +966,8 @@
     "name": "Pilar Corrias",
     "kind": "commercial-gallery",
     "area": "Mayfair",
-    "website": "https://www.pilarcorrias.com"
+    "website": "https://www.pilarcorrias.com",
+    "notes": "Probed 2026-12-10: /exhibitions/ HTML has no listings (script-built) and the probe found none; no config source yet."
   },
   {
     "id": "herald-st",

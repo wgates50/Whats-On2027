@@ -58,6 +58,26 @@
     "notes": "Exhibitions listing (Artlogic cards). venueFilter keeps the Golden Square space; pop-ups abroad have no location and drop out. Added 2026-12-01."
   },
   {
+    "id": "herald-st",
+    "name": "Herald St",
+    "enabled": true,
+    "venueId": "herald-st",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.heraldst.com/exhibitions"
+      ],
+      "linkPattern": "^https://www\\.heraldst\\.com/[a-z0-9-]+-20\\d\\d$",
+      "maxLinks": 20,
+      "cacheDays": 7,
+      "detail": {
+        "title": "div.sqs-html-content h1 strong, div.sqs-html-content h2 strong, div.sqs-html-content h3 strong",
+        "dates": "div.sqs-html-content > p"
+      }
+    },
+    "notes": "Exhibitions from the year page (/exhibitions redirects to it), dates from each exhibition page. Added 2026-12-10."
+  },
+  {
     "id": "maureen-paley",
     "name": "Maureen Paley",
     "enabled": true,
