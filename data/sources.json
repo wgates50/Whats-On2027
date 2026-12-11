@@ -340,9 +340,9 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
-        "https://designmuseum.org/exhibitions"
+        "https://designmuseum.org/exhibitions-and-displays"
       ],
-      "linkPattern": "^https://designmuseum\\.org/exhibitions/(?!future-exhibitions|touring-exhibitions|past-exhibitions)[^/?#]+$",
+      "linkPattern": "^https://designmuseum\\.org/exhibitions-and-displays/(?!future-exhibitions|touring-exhibitions|past-exhibitions)[^/?#]+$",
       "detail": {
         "dates": "time.date.icon-date"
       }
