@@ -1,0 +1,48 @@
+{
+  "sourceId": "hollybush-gardens",
+  "recordedAt": "2026-12-11",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://hollybushgardens.co.uk/"
+    ],
+    "linkPattern": "^https://hollybushgardens\\.co\\.uk/exhibitions/[a-z0-9-]+/$",
+    "maxLinks": 10,
+    "cacheDays": 7,
+    "detail": {
+      "title": "section.entry-content h2, h2",
+      "dates": "section.entry-content > p"
+    }
+  },
+  "rawCount": 2,
+  "events": [
+    {
+      "id": "hollybush-gardens:exhibitions-anne-tallentire-begin-beginning-2026-more",
+      "venueId": "hollybush-gardens",
+      "sourceId": "hollybush-gardens",
+      "title": "Anne Tallentire: Begin beginning",
+      "url": "https://hollybushgardens.co.uk/exhibitions/anne-tallentire-begin-beginning-2026-more/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-19",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "hollybush-gardens:exhibitions-in-relation-invited-by-anne-tallentire-2026-more",
+      "venueId": "hollybush-gardens",
+      "sourceId": "hollybush-gardens",
+      "title": "In Relation..., Invited by Anne Tallentire Motunrayo Akinola, George Bularca Negru, A.Mac Giolla Bhríde, Eva Richardson McCrea, and Luke Samuel",
+      "url": "https://hollybushgardens.co.uk/exhibitions/in-relation-invited-by-anne-tallentire-2026-more/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-19",
+      "firstSeen": "2026-12-11"
+    }
+  ]
+}
