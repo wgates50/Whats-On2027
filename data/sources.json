@@ -78,6 +78,29 @@
     "notes": "Exhibitions from the year page (/exhibitions redirects to it), dates from each exhibition page. Added 2026-12-10."
   },
   {
+    "id": "hollybush-gardens",
+    "name": "Hollybush Gardens",
+    "enabled": true,
+    "venueId": "hollybush-gardens",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://hollybushgardens.co.uk/"
+      ],
+      "linkPattern": "^https://hollybushgardens\\.co\\.uk/exhibitions/[a-z0-9-]+/$",
+      "maxLinks": 10,
+      "cacheDays": 7,
+      "detail": {
+        "title": "section.entry-content h2, h2",
+        "dates": "section.entry-content > p"
+      }
+    },
+    "defaults": {
+      "type": "exhibition"
+    },
+    "notes": "Current shows linked from the homepage (/exhibitions/ redirects there), title and dates from each exhibition page. Added 2026-12-11."
+  },
+  {
     "id": "maureen-paley",
     "name": "Maureen Paley",
     "enabled": true,
@@ -340,9 +363,9 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
-        "https://designmuseum.org/exhibitions"
+        "https://designmuseum.org/exhibitions-and-displays"
       ],
-      "linkPattern": "^https://designmuseum\\.org/exhibitions/(?!future-exhibitions|touring-exhibitions|past-exhibitions)[^/?#]+$",
+      "linkPattern": "^https://designmuseum\\.org/exhibitions-and-displays/(?!future-exhibitions|touring-exhibitions|past-exhibitions)[^/?#]+$",
       "detail": {
         "dates": "time.date.icon-date"
       }

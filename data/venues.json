@@ -703,7 +703,8 @@
     "area": "Vauxhall",
     "website": "https://newportstreetgallery.com",
     "lat": 51.4933,
-    "lng": -0.11706
+    "lng": -0.11706,
+    "notes": "Probed 2026-12-11: no exhibitions listing (/exhibitions 404s); the homepage dates only a past show and its /exhibition/<slug>/ pages return HTTP 500. Retry later."
   },
   {
     "id": "180-studios",
