@@ -1,0 +1,35 @@
+{
+  "sourceId": "kate-macgarry",
+  "recordedAt": "2026-12-12",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.katemacgarry.com/exhibitions/current-future/"
+    ],
+    "cards": {
+      "item": "li a:has(> div.content > span.date)",
+      "dates": "span.date",
+      "title": "h2"
+    }
+  },
+  "rawCount": 1,
+  "events": [
+    {
+      "id": "kate-macgarry:152-condo-hosting-galeria-stereo-warsaw-press-release-text",
+      "venueId": "kate-macgarry",
+      "sourceId": "kate-macgarry",
+      "title": "CONDO hosting Galeria Stereo, Warsaw",
+      "url": "https://www.katemacgarry.com/exhibitions/152-condo-hosting-galeria-stereo-warsaw/press_release_text/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-20",
+      "firstSeen": "2026-12-12",
+      "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-katemacgarry/usr/images/exhibitions/main_image_override/152/fm_6796.jpg"
+    }
+  ]
+}

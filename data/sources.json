@@ -58,6 +58,27 @@
     "notes": "Exhibitions listing (Artlogic cards). venueFilter keeps the Golden Square space; pop-ups abroad have no location and drop out. Added 2026-12-01."
   },
   {
+    "id": "kate-macgarry",
+    "name": "Kate MacGarry",
+    "enabled": true,
+    "venueId": "kate-macgarry",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.katemacgarry.com/exhibitions/current-future/"
+      ],
+      "cards": {
+        "item": "li a:has(> div.content > span.date)",
+        "dates": "span.date",
+        "title": "h2"
+      }
+    },
+    "defaults": {
+      "type": "exhibition"
+    },
+    "notes": "Current and future exhibitions (Artlogic cards, same template as Frith Street). Added 2026-12-12."
+  },
+  {
     "id": "herald-st",
     "name": "Herald St",
     "enabled": true,

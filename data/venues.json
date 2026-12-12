@@ -1009,7 +1009,8 @@
     "area": "Bethnal Green",
     "website": "https://theapproach.co.uk",
     "lat": 51.51633,
-    "lng": -0.25788
+    "lng": -0.25788,
+    "notes": "Probed 2026-12-12: the site is a Nuxt script app (/exhibitions/ HTML has no listings or dates; data only in a JS state file), so no config works yet."
   },
   {
     "id": "carlos-ishikawa",
