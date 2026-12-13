@@ -1026,7 +1026,8 @@
     "area": "Mayfair",
     "website": "https://unitlondon.com",
     "lat": 51.51361,
-    "lng": -0.14294
+    "lng": -0.14294,
+    "notes": "Probed 2026-12-13: /exhibitions/ cards work (item \"a.border-t.block\", dates \"p.date-font\", title \"h3\") but nothing is current (latest show ended 15 Nov 2026), so no source yet — add it when a new show is listed."
   },
   {
     "id": "flowers-gallery",
@@ -1064,7 +1065,8 @@
     "area": "Mayfair",
     "website": "https://www.simonleegallery.com",
     "lat": 51.50817,
-    "lng": -0.14305
+    "lng": -0.14305,
+    "notes": "Probed 2026-12-13: simonleegallery.com now serves an unrelated lottery/gambling site (domain appears to have lapsed); no sign of a current programme. Owner to decide: new website link, or retire the venue."
   },
   {
     "id": "cristea-roberts-gallery",
