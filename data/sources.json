@@ -79,6 +79,29 @@
     "notes": "Current and future exhibitions (Artlogic cards, same template as Frith Street). Added 2026-12-12."
   },
   {
+    "id": "ben-brown-fine-arts",
+    "name": "Ben Brown Fine Arts",
+    "enabled": true,
+    "venueId": "ben-brown-fine-arts",
+    "venueFilter": "London",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.benbrownfinearts.com/exhibitions/location/2/"
+      ],
+      "cards": {
+        "item": "li a:has(> div.content > span.date)",
+        "dates": "span.date",
+        "title": "h2",
+        "venue": "span.location"
+      }
+    },
+    "defaults": {
+      "type": "exhibition"
+    },
+    "notes": "London exhibitions (Artlogic location page 2; location 1 is Hong Kong). venueFilter keeps London only. Added 2026-12-14."
+  },
+  {
     "id": "herald-st",
     "name": "Herald St",
     "enabled": true,

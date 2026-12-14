@@ -1119,7 +1119,8 @@
     "name": "Tiwani Contemporary",
     "kind": "commercial-gallery",
     "area": "Fitzrovia",
-    "website": "https://www.tiwani.co.uk"
+    "website": "https://www.tiwani.co.uk",
+    "notes": "Probed 2026-12-14: Artlogic London page /exhibitions/location/1/ works with the Ben Brown cards config (item \"li a:has(> div.content > span.date)\", dates \"span.date\", title \"h2\", venueFilter \"London\") but nothing is current (latest London show ended 8 Aug 2026) — add the source when a new show is listed."
   },
   {
     "id": "goodman-gallery-london",
