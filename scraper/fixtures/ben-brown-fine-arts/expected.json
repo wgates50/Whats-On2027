@@ -1,0 +1,36 @@
+{
+  "sourceId": "ben-brown-fine-arts",
+  "recordedAt": "2026-12-14",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.benbrownfinearts.com/exhibitions/location/2/"
+    ],
+    "cards": {
+      "item": "li a:has(> div.content > span.date)",
+      "dates": "span.date",
+      "title": "h2",
+      "venue": "span.location"
+    }
+  },
+  "rawCount": 81,
+  "events": [
+    {
+      "id": "ben-brown-fine-arts:exhibitions-237-thearchitectureofseeing-photographyandthedusseldorfschool",
+      "venueId": "ben-brown-fine-arts",
+      "sourceId": "ben-brown-fine-arts",
+      "title": "The Architecture of Seeing",
+      "url": "https://www.benbrownfinearts.com/exhibitions/237-thearchitectureofseeing-photographyandthedusseldorfschool/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-25",
+      "endDate": "2027-01-30",
+      "firstSeen": "2026-12-14",
+      "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-benbrownfinearts/usr/images/exhibitions/main_image_override/237/gursky-pyongyang-iii-2007-gur00017-_scale_1.jpg"
+    }
+  ]
+}
