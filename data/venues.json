@@ -1136,7 +1136,8 @@
     "area": "Mayfair",
     "website": "https://mazzoleniart.com",
     "lat": 51.50958,
-    "lng": -0.14265
+    "lng": -0.14265,
+    "notes": "Probed 2026-12-15: /espositori/exhibitions-current/ lists London and Turin shows together and the cards carry no city, so a config would need each show's page to tell them apart (not tried yet)."
   },
   {
     "id": "grimm-london",

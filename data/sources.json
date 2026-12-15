@@ -102,6 +102,27 @@
     "notes": "London exhibitions (Artlogic location page 2; location 1 is Hong Kong). venueFilter keeps London only. Added 2026-12-14."
   },
   {
+    "id": "arcadia-missa",
+    "name": "Arcadia Missa",
+    "enabled": true,
+    "venueId": "arcadia-missa",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://arcadiamissa.com/category/exhibition/"
+      ],
+      "cards": {
+        "item": "article:has(> h1 a):has(> p):not(:has(a[href$='/reddekks-x/'])):not(:has(a[href$='/s/']))",
+        "dates": "p",
+        "title": "h1"
+      }
+    },
+    "defaults": {
+      "type": "exhibition"
+    },
+    "notes": "Exhibition category page (cards: h1 title, h2 artist, p dates). The item selector skips two past shows whose real titles are one letter (\"X\", \"S\"), which fail title validation. Added 2026-12-15."
+  },
+  {
     "id": "herald-st",
     "name": "Herald St",
     "enabled": true,
