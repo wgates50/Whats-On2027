@@ -1,0 +1,46 @@
+{
+  "sourceId": "arcadia-missa",
+  "recordedAt": "2026-12-15",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://arcadiamissa.com/category/exhibition/"
+    ],
+    "cards": {
+      "item": "article:has(> h1 a):has(> p):not(:has(a[href$='/reddekks-x/'])):not(:has(a[href$='/s/']))",
+      "dates": "p",
+      "title": "h1"
+    }
+  },
+  "rawCount": 81,
+  "events": [
+    {
+      "id": "arcadia-missa:coumba-samba-big-nation",
+      "venueId": "arcadia-missa",
+      "sourceId": "arcadia-missa",
+      "title": "Big Nation",
+      "url": "https://arcadiamissa.com/coumba-samba-big-nation/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-19",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "arcadia-missa:artists-support-asking-for-a-friend",
+      "venueId": "arcadia-missa",
+      "sourceId": "arcadia-missa",
+      "title": "Asking for a Friend",
+      "url": "https://arcadiamissa.com/artists-support-asking-for-a-friend/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-19",
+      "firstSeen": "2026-12-15"
+    }
+  ]
+}
