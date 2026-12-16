@@ -2386,5 +2386,22 @@
     },
     "unmatchedReport": "theat|hall|museum|galler|playhouse|opera|apollo|palladium|empire|centre|center|studio|chapel|coliseum|house|place|arts|wigmore|barbican|southbank|works|church|cathedral",
     "notes": "Official Skiddle events API (free key). Needs the SKIDDLE_API_KEY Actions secret; 'skipped' without it."
+  },
+  {
+    "id": "hampstead-theatre",
+    "name": "Hampstead Theatre",
+    "enabled": true,
+    "venueId": "hampstead-theatre",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.hampsteadtheatre.com/whats-on/"
+      ],
+      "cards": {
+        "item": "div.card__content.stack",
+        "dates": "p.card__dates.type-body"
+      }
+    },
+    "notes": "What's On cards (main house and Michael Frayn Space). Added 2026-12-16 via npm run probe."
   }
 ]
