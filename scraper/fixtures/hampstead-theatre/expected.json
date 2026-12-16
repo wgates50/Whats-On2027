@@ -1,0 +1,105 @@
+{
+  "sourceId": "hampstead-theatre",
+  "recordedAt": "2026-12-16",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.hampsteadtheatre.com/whats-on/"
+    ],
+    "cards": {
+      "item": "div.card__content.stack",
+      "dates": "p.card__dates.type-body"
+    }
+  },
+  "rawCount": 7,
+  "events": [
+    {
+      "id": "hampstead-theatre:production-jumpers",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "Jumpers",
+      "url": "https://www.hampsteadtheatre.com/production/jumpers/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-11-25",
+      "endDate": "2027-01-23",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "hampstead-theatre:production-mother-russia",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "Mother Russia",
+      "url": "https://www.hampsteadtheatre.com/production/mother-russia/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-11",
+      "endDate": "2027-02-06",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "hampstead-theatre:production-portrait-of-a-man",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "Portrait of a Man",
+      "url": "https://www.hampsteadtheatre.com/production/portrait-of-a-man/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-11",
+      "endDate": "2027-03-20",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "hampstead-theatre:production-the-rabbi-the-wife-and-the-prick",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "The Rabbi, The Wife & The Prick",
+      "url": "https://www.hampsteadtheatre.com/production/the-rabbi-the-wife-and-the-prick/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-26",
+      "endDate": "2027-04-03",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "hampstead-theatre:production-democracy",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "Democracy",
+      "url": "https://www.hampsteadtheatre.com/production/democracy/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-03-26",
+      "endDate": "2027-05-01",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "hampstead-theatre:production-it-never-rains-in-kennebunkport",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "It Never Rains In Kennebunkport",
+      "url": "https://www.hampsteadtheatre.com/production/it-never-rains-in-kennebunkport/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-04-09",
+      "endDate": "2027-05-15",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "hampstead-theatre:production-driftweed",
+      "venueId": "hampstead-theatre",
+      "sourceId": "hampstead-theatre",
+      "title": "Driftweed",
+      "url": "https://www.hampsteadtheatre.com/production/driftweed/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-06-04",
+      "endDate": "2027-07-10",
+      "firstSeen": "2026-12-16"
+    }
+  ]
+}
