@@ -993,7 +993,8 @@
     "name": "Modern Art",
     "kind": "commercial-gallery",
     "area": "Clerkenwell",
-    "website": "https://www.modernart.net"
+    "website": "https://www.modernart.net",
+    "notes": "Probed 2026-12-16: /en/exhibitions is a Nuxt script app (\"JavaScript is required\"; listings only in the embedded Nuxt data), so no config works yet."
   },
   {
     "id": "kate-macgarry",
