@@ -12,11 +12,37 @@
     "image": "https://www.ica.art/media/14433.jpeg",
     "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
    },
-   "at": "2026-12-14"
+   "at": "2026-12-17"
   },
   "https://www.ica.art/exhibitions/emerging-london": {
    "raw": null,
-   "at": "2026-12-14"
+   "at": "2026-12-17"
+  },
+  "https://www.ica.art/live/jgrrey": {
+   "raw": {
+    "url": "https://www.ica.art/live/jgrrey",
+    "title": "JGrrey",
+    "dates": {
+     "startDate": "2027-01-15",
+     "endDate": null
+    },
+    "image": "https://www.ica.art/media/14343.jpeg",
+    "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
+   },
+   "at": "2026-12-17"
+  },
+  "https://www.ica.art/talks/visible-justice-1948-the-colonial-present": {
+   "raw": {
+    "url": "https://www.ica.art/talks/visible-justice-1948-the-colonial-present",
+    "title": "Visible Justice 1948: The Colonial Present",
+    "dates": {
+     "startDate": "2027-01-12",
+     "endDate": null
+    },
+    "image": "https://www.ica.art/media/14730.png",
+    "description": "The Institute of Contemporary Arts (ICA) is London’s leading space for contemporary culture. We commission, produce and present new work in film, music, performance and the visual arts by today’s most progressive artists. In our landmark home on The Mall in central London, we…"
+   },
+   "at": "2026-12-17"
   }
  }
 }
