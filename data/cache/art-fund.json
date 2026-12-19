@@ -737,6 +737,22 @@
    },
    "at": "2026-12-12"
   },
+  "https://www.artfund.org/explore/exhibitions/2026/03/28/the-saxons": {
+   "raw": {
+    "url": "https://www.artfund.org/explore/exhibitions/2026/03/28/the-saxons",
+    "title": "The Saxons",
+    "dates": {
+     "startDate": "2026-03-28",
+     "endDate": "2027-02-21"
+    },
+    "image": "https://d3ir5jsauc24hh.cloudfront.net/dfec3f83-d4b0-4357-9a14-aec47b14d5c0/836763a6ec9832335b82d790bf985279-md.jpg",
+    "description": "Three lives. Three burial sites. Three extraordinary stories.",
+    "venueName": "Discover Bucks Museum, Aylesbury",
+    "schemaType": "Event",
+    "cancelled": false
+   },
+   "at": "2026-12-19"
+  },
   "https://www.artfund.org/explore/exhibitions/2026/03/31/a-sense-of-colour": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2026/03/31/a-sense-of-colour",
@@ -2833,22 +2849,6 @@
    },
    "at": "2026-12-16"
   },
-  "https://www.artfund.org/explore/exhibitions/2026/10/13/misery-and-beauty-harry-beckers-portrait-of-east-anglian-farm-labour": {
-   "raw": {
-    "url": "https://www.artfund.org/explore/exhibitions/2026/10/13/misery-and-beauty-harry-beckers-portrait-of-east-anglian-farm-labour",
-    "title": "Misery and Beauty: Harry Becker's Portrait of East Anglian Farm Labour around the Great War",
-    "dates": {
-     "startDate": "2026-10-13",
-     "endDate": "2026-12-17"
-    },
-    "image": "https://d3ir5jsauc24hh.cloudfront.net/58deb954-5a74-472f-a2ed-bd0cdab4b11f/fa1ad17651760a4fa7d087bd2880c2c5-md.jpg",
-    "description": "An exhibition focusing on haunting portrayals of East Anglian farm labour around the First World War by artist Harry Becker.",
-    "venueName": "Robert Cripps Gallery, Cambridge",
-    "schemaType": "Event",
-    "cancelled": false
-   },
-   "at": "2026-12-14"
-  },
   "https://www.artfund.org/explore/exhibitions/2026/10/14/larger-than-life-starring-wallace-gromit-shaun-and-more": {
    "raw": {
     "url": "https://www.artfund.org/explore/exhibitions/2026/10/14/larger-than-life-starring-wallace-gromit-shaun-and-more",
@@ -3599,7 +3599,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-10"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/07/peter-beard-a-walk-on-the-wild-side": {
    "raw": {
@@ -3999,7 +3999,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-10"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/21/alfred-wallis-an-artists-artist": {
    "raw": {
@@ -4127,7 +4127,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-05"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/21/mmm-gotta-try-a-little-harder-it-could-be-sweet": {
    "raw": {
@@ -4303,7 +4303,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-09"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2026/11/27/lys-hansen-a-retrospective": {
    "raw": {
@@ -4543,7 +4543,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-09"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2027/01/09/joan-miro-painting-and-poetry": {
    "raw": {
@@ -4623,7 +4623,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-09"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2027/01/13/the-living-landscape-lynn-ward-and-jo-garlick": {
    "raw": {
@@ -4750,7 +4750,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-10"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2027/01/23/carla-accardi-abstraction-and-activism-6b0805b949649": {
    "raw": {
@@ -4974,7 +4974,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-10"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2027/02/06/francisco-tun": {
    "raw": {
@@ -5438,7 +5438,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-08"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2027/04/22/ink": {
    "raw": {
@@ -5950,7 +5950,7 @@
     "schemaType": "Event",
     "cancelled": false
    },
-   "at": "2026-12-06"
+   "at": "2026-12-19"
   },
   "https://www.artfund.org/explore/exhibitions/2027/09/30/lynda-benglis": {
    "raw": {
