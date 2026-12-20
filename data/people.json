@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-19T00:27:55.908Z",
+  "generatedAt": "2026-12-19T23:51:34.848Z",
   "people": [
+    {
+      "id": "0-800-disco",
+      "name": "0-800 Disco",
+      "kind": "music",
+      "tm": [
+        "K8vZ917N7z7"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Club Dance"
+      ]
+    },
     {
       "id": "16-horsepower",
       "name": "16 Horsepower",
@@ -4858,14 +4869,6 @@
       ]
     },
     {
-      "id": "carlos-de-matos",
-      "name": "Carlos de Matos",
-      "kind": "music",
-      "genres": [
-        "Music/Trance"
-      ]
-    },
-    {
       "id": "carlton-livingston",
       "name": "Carlton Livingston",
       "kind": "music",
@@ -8022,6 +8025,17 @@
       ]
     },
     {
+      "id": "different-face",
+      "name": "Different Face",
+      "kind": "music",
+      "tm": [
+        "K8vZ917N7MV"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative"
+      ]
+    },
+    {
       "id": "digable-planets",
       "name": "Digable Planets",
       "kind": "music",
@@ -10367,6 +10381,17 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Comedy"
+      ]
+    },
+    {
+      "id": "fawkes-and-maher",
+      "name": "Fawkes & Maher",
+      "kind": "music",
+      "tm": [
+        "K8vZ917N7Mf"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
       ]
     },
     {
@@ -14107,6 +14132,17 @@
       ],
       "genres": [
         "Music/Alternative/Alternative"
+      ]
+    },
+    {
+      "id": "inner-terrestrials",
+      "name": "Inner Terrestrials",
+      "kind": "music",
+      "tm": [
+        "K8vZ91723v0"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
       ]
     },
     {
@@ -18125,17 +18161,6 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Musical"
-      ]
-    },
-    {
-      "id": "little-miss-nasty",
-      "name": "Little Miss Nasty",
-      "kind": "theatre",
-      "tm": [
-        "K8vZ9174WaV"
-      ],
-      "genres": [
-        "Arts & Theatre/Variety/Cabaret"
       ]
     },
     {
@@ -22212,6 +22237,17 @@
       ]
     },
     {
+      "id": "not-another-indie-disco",
+      "name": "Not Another Indie Disco",
+      "kind": "music",
+      "tm": [
+        "K8vZ917KRu7"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
+      ]
+    },
+    {
       "id": "nothing",
       "name": "Nothing",
       "kind": "music",
@@ -23999,6 +24035,31 @@
       ]
     },
     {
+      "id": "pizzatramp",
+      "name": "Pizzatramp",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.pizzatramp.com/"
+      },
+      "tm": [
+        "K8vZ917rNT0"
+      ],
+      "genres": [
+        "Music/Rock/Thrash & Speed Metal"
+      ]
+    },
+    {
+      "id": "pjolterguys",
+      "name": "Pjolterguys",
+      "kind": "music",
+      "tm": [
+        "K8vZ917N7M7"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
+      ]
+    },
+    {
       "id": "point-north",
       "name": "Point North",
       "kind": "music",
@@ -24619,6 +24680,20 @@
       ],
       "genres": [
         "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "raz-and-afla",
+      "name": "Raz & Afla",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/7uwNJmOY95AjAi9kPgfpyt"
+      },
+      "tm": [
+        "K8vZ917OiTf"
+      ],
+      "genres": [
+        "Music/World/Afro-Beat"
       ]
     },
     {
@@ -26166,6 +26241,17 @@
       ]
     },
     {
+      "id": "sant",
+      "name": "SANT",
+      "kind": "music",
+      "tm": [
+        "K8vZ917NAxV"
+      ],
+      "genres": [
+        "Music/Folk/Folk"
+      ]
+    },
+    {
       "id": "santana",
       "name": "Santana",
       "kind": "music",
@@ -26452,6 +26538,17 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "scratch",
+      "name": "Scratch",
+      "kind": "music",
+      "tm": [
+        "K8vZ917_qD7"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
       ]
     },
     {
@@ -29603,11 +29700,6 @@
       "genres": [
         "Music/Rock/Ska Revival"
       ]
-    },
-    {
-      "id": "the-beat-featuring-ranking-jnr",
-      "name": "The Beat featuring Ranking Jnr",
-      "kind": "music"
     },
     {
       "id": "the-best-in-stand-up",
@@ -35204,8 +35296,7 @@
       "people": [
         "steve-cradock",
         "the-beat",
-        "the-velvet-hands",
-        "the-beat-featuring-ranking-jnr"
+        "the-velvet-hands"
       ],
       "venueName": "229"
     },
@@ -35346,28 +35437,6 @@
         "the-saturday-brunch-club"
       ],
       "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~bricks:uk-trance-society-christmas-party-2026-42795170",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "UK Trance Society Christmas Party 2026",
-      "url": "https://www.skiddle.com/whats-on/London/Bricks/UK-Trance-Society-Christmas-Party-2026/42795170/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-19",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "13:30",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/e/c/a/2349020_6fbdf79c_uk-trance-society-christmas-party-2026.jpg",
-      "description": "UK Trance Society Christmas Party with Carlos De Matos for a 2 hour headliner set plus UKTS support.",
-      "genres": [
-        "Music/Trance"
-      ],
-      "people": [
-        "carlos-de-matos"
-      ],
-      "venueName": "Bricks"
     },
     {
       "id": "~comedy-carnival-covent-garden:events-international-stand-up-comedy-covent-garden-tickets-6sqnpd-ref-ticketmast",
@@ -35727,27 +35796,6 @@
         "joshua-gilbart-smith"
       ],
       "venueName": "The Troubadour"
-    },
-    {
-      "id": "~underworld:events-little-miss-nasty-tickets-dk86zf-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Little Miss Nasty",
-      "url": "https://www.universe.com/events/little-miss-nasty-tickets-DK86ZF?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-19",
-      "endDate": null,
-      "firstSeen": "2026-12-07",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/486/0f871c48-4538-4fa2-ae17-158bdf8ae486_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Variety/Cabaret"
-      ],
-      "people": [
-        "little-miss-nasty"
-      ],
-      "venueName": "Underworld"
     },
     {
       "id": "~basing-house:absolute-amy-amy-winehouse-tribute-42498392",
@@ -42031,6 +42079,27 @@
       "venueName": "The Lower Third"
     },
     {
+      "id": "~the-phoenix:events-not-another-indie-disco-fri-29-january-8-30pm-1-30am-18-tickets-c6yh8m-re",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Not Another Indie Disco - Fri 29 January, 8:30pm-1:30am (18+)",
+      "url": "https://www.universe.com/events/not-another-indie-disco-fri-29-january-8-30pm-1-30am-18-tickets-C6YH8M?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-29",
+      "endDate": null,
+      "firstSeen": "2026-12-19",
+      "startTime": "20:30",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "not-another-indie-disco"
+      ],
+      "venueName": "The Phoenix"
+    },
+    {
       "id": "~the-troubadour:events-headliner-tbc-bluebelle-quelli-emanuela-tickets-fp0rvz-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -43343,6 +43412,27 @@
         "alexander-stewart"
       ],
       "venueName": "Folklore"
+    },
+    {
+      "id": "~fox-and-firkin:events-wah-wah-live-raz-afla-forest-law-tickets-kxt1d8-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Wah Wah Live: Raz & Afla + Forest Law",
+      "url": "https://www.universe.com/events/wah-wah-live-raz-afla-forest-law-tickets-KXT1D8?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-05",
+      "endDate": null,
+      "firstSeen": "2026-12-19",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/World/Afro-Beat"
+      ],
+      "people": [
+        "raz-and-afla"
+      ],
+      "venueName": "Fox and Firkin"
     },
     {
       "id": "~hampstead-jazz-club:mario-bakuna-julian-nicholas-a-tribute-to-getzgilberto-43276945",
@@ -45548,7 +45638,9 @@
         "Music/Alternative/Alternative"
       ],
       "people": [
-        "animal-nitrate"
+        "animal-nitrate",
+        "scratch",
+        "different-face"
       ],
       "venueName": "New Cross Inn"
     },
@@ -48044,6 +48136,27 @@
       "venueName": "Electric Brixton"
     },
     {
+      "id": "~fox-and-firkin:events-0-800-disco-tickets-x9m231-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "0-800 Disco",
+      "url": "https://www.universe.com/events/0-800-disco-tickets-X9M231?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-27",
+      "endDate": null,
+      "firstSeen": "2026-12-19",
+      "startTime": "22:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Dance/Electronic/Club Dance"
+      ],
+      "people": [
+        "0-800-disco"
+      ],
+      "venueName": "Fox and Firkin"
+    },
+    {
       "id": "~heaven:event-1f006532383c8a9f",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -48384,6 +48497,30 @@
         "mimi-kobayashi"
       ],
       "venueName": "Jazz Cafe"
+    },
+    {
+      "id": "~london-barfly:events-sant-tickets-nz38db-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "SANT",
+      "url": "https://www.universe.com/events/sant-tickets-NZ38DB?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-01",
+      "endDate": null,
+      "firstSeen": "2026-12-19",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/779/d4bc7e11-1b50-4aa4-a2be-0a21569f5779_106531_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2027-03-01T10:00:00Z"
+      },
+      "genres": [
+        "Music/Folk/Folk"
+      ],
+      "people": [
+        "sant"
+      ],
+      "venueName": "London Barfly"
     },
     {
       "id": "~village-underground:events-boa-tickets-bndj38-ref-ticketmaster",
@@ -53691,15 +53828,6 @@
       "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
-      "onSale": {
-        "start": "2026-12-19T10:00:00Z",
-        "presales": [
-          {
-            "name": "Priority from O2",
-            "start": "2026-12-17T10:00:00Z"
-          }
-        ]
-      },
       "genres": [
         "Music/Metal/Nu-Metal"
       ],
@@ -55154,6 +55282,30 @@
         "jaz-karis"
       ],
       "venueName": "Blue Note London"
+    },
+    {
+      "id": "~signature-brew-blackhorse-road:events-inner-terrestrials-pizzatramp-pjolterguys-fawkes-maher-tickets-jhnt82-ref",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Inner Terrestrials/Pizzatramp/Pjolterguys/Fawkes & Maher",
+      "url": "https://www.universe.com/events/inner-terrestrials-pizzatramp-pjolterguys-fawkes-maher-tickets-JHNT82?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-18",
+      "endDate": null,
+      "firstSeen": "2026-12-19",
+      "startTime": "14:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "inner-terrestrials",
+        "pizzatramp",
+        "fawkes-and-maher",
+        "pjolterguys"
+      ],
+      "venueName": "Signature Brew Blackhorse Road"
     },
     {
       "id": "~blue-note-london:event-2300656bf3571c1e",
