@@ -1,14 +1,8 @@
 {
-  "https://www.tate.org.uk/whats-on?date_range=from_now&gallery_group=tate-modern&page=1": {
-    "file": "967e0580b7a8.html.gz",
+  "https://www.tate.org.uk/whats-on?view=everything&date_range=from_now&gallery_group=tate-modern&more=tate-modern.6": {
+    "file": "49e8b14262cf.html.gz",
     "status": 200,
-    "finalUrl": "https://www.tate.org.uk/whats-on?date_range=from_now&gallery_group=tate-modern&page=1",
-    "contentType": "text/html; charset=utf-8"
-  },
-  "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon": {
-    "file": "26ada079ba18.html.gz",
-    "status": 200,
-    "finalUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
+    "finalUrl": "https://www.tate.org.uk/whats-on?view=everything&date_range=from_now&gallery_group=tate-modern&more=tate-modern.6",
     "contentType": "text/html; charset=utf-8"
   },
   "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc": {
@@ -17,16 +11,22 @@
     "finalUrl": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
     "contentType": "text/html; charset=utf-8"
   },
+  "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon": {
+    "file": "26ada079ba18.html.gz",
+    "status": 200,
+    "finalUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
+    "contentType": "text/html; charset=utf-8"
+  },
   "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta": {
     "file": "2ee7949bdee0.html.gz",
     "status": 200,
     "finalUrl": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
     "contentType": "text/html; charset=utf-8"
   },
-  "https://www.tate.org.uk/whats-on/tate-modern/tate-modern-lates": {
-    "file": "b257bffa67be.html.gz",
+  "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic": {
+    "file": "65d9f4f46b87.html.gz",
     "status": 200,
-    "finalUrl": "https://www.tate.org.uk/whats-on/tate-modern/tate-modern-lates",
+    "finalUrl": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
     "contentType": "text/html; charset=utf-8"
   }
 }
