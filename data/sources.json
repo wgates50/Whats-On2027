@@ -245,15 +245,15 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
-        "https://www.tate.org.uk/whats-on?date_range=from_now&gallery_group=tate-britain&page={page}"
+        "https://www.tate.org.uk/whats-on?view=everything&date_range=from_now&gallery_group=tate-britain&more=tate-britain.6"
       ],
-      "maxPages": 4,
       "linkPattern": "^https://www\\.tate\\.org\\.uk/whats-on/tate-britain/[^/?#]+/?$",
       "maxLinks": 60,
       "detail": {
         "dates": "p.content-block--dates__item, span.splash-header__dates"
       }
-    }
+    },
+    "notes": "The what's-on page ignores gallery_group in its default view (Dec 2026); view=everything filters by gallery, and more=tate-britain.N is cumulative (about 6 more each step), so one fixed page covers it. Members' hours/private views (two-segment URLs) are left out by linkPattern."
   },
   {
     "id": "vam",
