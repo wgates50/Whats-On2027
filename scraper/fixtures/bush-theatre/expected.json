@@ -1,0 +1,81 @@
+{
+  "sourceId": "bush-theatre",
+  "recordedAt": "2026-12-22",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.bushtheatre.co.uk/whats-on/"
+    ],
+    "cards": {
+      "item": "div.events_item__content",
+      "dates": "p"
+    }
+  },
+  "rawCount": 5,
+  "events": [
+    {
+      "id": "bush-theatre:event-global-majority",
+      "venueId": "bush-theatre",
+      "sourceId": "bush-theatre",
+      "title": "Global Majority",
+      "url": "https://www.bushtheatre.co.uk/event/global-majority/",
+      "type": "show",
+      "category": "shows",
+      "startDate": null,
+      "endDate": "2027-01-16",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bush-theatre:event-attention",
+      "venueId": "bush-theatre",
+      "sourceId": "bush-theatre",
+      "title": "ATTENTION",
+      "url": "https://www.bushtheatre.co.uk/event/attention/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-23",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bush-theatre:event-ripples",
+      "venueId": "bush-theatre",
+      "sourceId": "bush-theatre",
+      "title": "Ripples",
+      "url": "https://www.bushtheatre.co.uk/event/ripples/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-21",
+      "endDate": "2027-02-27",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bush-theatre:event-insane-asylum-seekers-2026",
+      "venueId": "bush-theatre",
+      "sourceId": "bush-theatre",
+      "title": "Insane Asylum Seekers",
+      "url": "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-12",
+      "endDate": "2027-03-20",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bush-theatre:event-until-i-find-you",
+      "venueId": "bush-theatre",
+      "sourceId": "bush-theatre",
+      "title": "Until I Find You",
+      "url": "https://www.bushtheatre.co.uk/event/until-i-find-you/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-03-05",
+      "endDate": "2027-04-03",
+      "firstSeen": "2026-12-22"
+    }
+  ]
+}
