@@ -2403,5 +2403,22 @@
       }
     },
     "notes": "What's On cards (main house and Michael Frayn Space). Added 2026-12-16 via npm run probe."
+  },
+  {
+    "id": "bush-theatre",
+    "name": "Bush Theatre",
+    "enabled": true,
+    "venueId": "bush-theatre",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.bushtheatre.co.uk/whats-on/"
+      ],
+      "cards": {
+        "item": "div.events_item__content",
+        "dates": "p"
+      }
+    },
+    "notes": "What's On cards. Added 2026-12-22 via npm run probe."
   }
 ]
