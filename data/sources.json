@@ -2420,5 +2420,25 @@
       }
     },
     "notes": "What's On cards. Added 2026-12-22 via npm run probe."
+  },
+  {
+    "id": "bridge-theatre",
+    "name": "Bridge Theatre",
+    "enabled": true,
+    "venueId": "bridge-theatre",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
+        "https://www.bridgetheatre.co.uk/en-GB/whats-on"
+      ],
+      "cards": {
+        "item": "a.group.gap-sm",
+        "dates": "div.font-metropolis.text-secondary > span"
+      }
+    },
+    "defaults": {
+      "type": "show"
+    },
+    "notes": "What's On cards (one production at a time; date range in the card's span). Added 2026-12-22."
   }
 ]

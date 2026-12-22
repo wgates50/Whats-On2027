@@ -1,0 +1,34 @@
+{
+  "sourceId": "bridge-theatre",
+  "recordedAt": "2026-12-22",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.bridgetheatre.co.uk/en-GB/whats-on"
+    ],
+    "cards": {
+      "item": "a.group.gap-sm",
+      "dates": "div.font-metropolis.text-secondary > span"
+    }
+  },
+  "rawCount": 1,
+  "events": [
+    {
+      "id": "bridge-theatre:musical-pride-tickets",
+      "venueId": "bridge-theatre",
+      "sourceId": "bridge-theatre",
+      "title": "Pride The Musical",
+      "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-22",
+      "endDate": "2027-05-08",
+      "firstSeen": "2026-12-22",
+      "image": "https://images.ctfassets.net/le9bkneeoxws/2uMixMk8D9evb2EhTl4fnW/1acca5e02bfe7382bac86d451a1c7bd5/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1080x1080__1_.jpg?w=2048&fm=webp&q=75"
+    }
+  ]
+}
