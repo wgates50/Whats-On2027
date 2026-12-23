@@ -1,0 +1,61 @@
+{
+  "sourceId": "marylebone-theatre",
+  "recordedAt": "2026-12-23",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://www.marylebonetheatre.com/"
+    ],
+    "linkPattern": "^https://www\\.marylebonetheatre\\.com/productions/[^/?#]+/?$",
+    "maxLinks": 40
+  },
+  "rawCount": 8,
+  "events": [
+    {
+      "id": "marylebone-theatre:productions-speculations",
+      "venueId": "marylebone-theatre",
+      "sourceId": "marylebone-theatre",
+      "title": "Speculations",
+      "url": "https://www.marylebonetheatre.com/productions/speculations",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-10-30",
+      "endDate": "2027-01-17",
+      "firstSeen": "2026-12-23",
+      "image": "https://cdn.prod.website-files.com/6256ca4b521da506ba506d64/6ace1e5498ba9bda860f9a8b_SPECULATIONS_CAST_digital_1000%20x%20670.jpg",
+      "description": "Theatre"
+    },
+    {
+      "id": "marylebone-theatre:productions-the-matchgirl-passion",
+      "venueId": "marylebone-theatre",
+      "sourceId": "marylebone-theatre",
+      "title": "The Matchgirl Passion",
+      "url": "https://www.marylebonetheatre.com/productions/the-matchgirl-passion",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-06",
+      "firstSeen": "2026-12-23",
+      "image": "https://cdn.prod.website-files.com/6256ca4b521da506ba506d64/6afad309c973a4a3e67d2200_1400%20x%20680%2C%20with%20text.jpg",
+      "description": "The Matchgirl Passion at Marylebone Theatre from Feb 04, 2027 to Feb 06, 2027."
+    },
+    {
+      "id": "marylebone-theatre:productions-the-white-factory",
+      "venueId": "marylebone-theatre",
+      "sourceId": "marylebone-theatre",
+      "title": "The White Factory",
+      "url": "https://www.marylebonetheatre.com/productions/the-white-factory",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-18",
+      "endDate": "2027-05-02",
+      "firstSeen": "2026-12-23",
+      "image": "https://cdn.prod.website-files.com/6256ca4b521da506ba506d64/6b08697f7e5d41cd9283365f_MT%20Assets1800%20x%20900.jpg",
+      "description": "The White Factory at Marylebone Theatre from Feb 18, 2027 to May 02, 2027."
+    }
+  ]
+}
