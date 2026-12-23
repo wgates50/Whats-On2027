@@ -1960,7 +1960,8 @@
     "area": "Charing Cross",
     "website": "https://charingcrosstheatre.co.uk",
     "lat": 51.50766,
-    "lng": -0.12437
+    "lng": -0.12437,
+    "notes": "Probed 2026-12-23: /whats-on serves a bot-check page (\"One moment, please...\"), so no source (rule 3: don't work around it). Its shows still arrive via the ticketing aggregators."
   },
   {
     "id": "regents-park-open-air-theatre",
