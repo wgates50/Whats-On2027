@@ -58,6 +58,44 @@ test("gig billing means a concert where the listing doesn't say; a label or 'sta
   assert.equal(at("Banff Mountain Film Festival World Tour - Red Film Programme - 9 March 27", "live-venue"), "screening");
 });
 
+test("a generic 'Art & design' label means an exhibition only for a run, not a one-off", () => {
+  const barbican = (title: string, spanDays?: number) => ({
+    url: "https://www.barbican.org.uk/whats-on/2027/event/x",
+    title,
+    typeLabel: "Art & design",
+    venueKind: "arts-centre" as const,
+    spanDays,
+    oneOff: spanDays === undefined || spanDays <= 3, // as normalize works it out
+  });
+  // Real exhibitions on the same listing. The short one is an exhibition by its label alone.
+  for (const [t, days] of [["Robert Ryman: The Real Thing", 142], ["Uprising in the Wake", 98], ["Yuko Mohri: In Concert", 115], ["A Week in the Curve", 7]] as const) {
+    assert.equal(classifyType(barbican(t, days)), "exhibition", t);
+    assert.equal(typeEvidence(barbican(t, days)), "exhibition", t);
+  }
+  // One night only: no evidence, so it gets the default, which a ticketing API may correct (absorb in dedupe.ts).
+  for (const t of ["RRyman, today", "Ryman in Rhythm: Soweto Kinch"]) {
+    assert.equal(classifyType(barbican(t)), "event", t);
+    assert.equal(typeEvidence(barbican(t)), undefined, t);
+    assert.equal(classifyType({ ...barbican(t), sourceDefault: "show" }), "show", t);
+  }
+  assert.equal(classifyType(barbican("A Weekend in the Curve", 2)), "event");
+  // Titles that say what they are still do.
+  assert.equal(classifyType(barbican("Robert Ryman: Exhibition Tour with Curatorial Assistant")), "tour");
+  assert.equal(classifyType(barbican("Robert Ryman: Keynote Lecture: Suzanne Hudson")), "talk");
+});
+
+test("the Barbican's talk series are talks, though neither their titles nor their label say so", () => {
+  const listed = { url: "https://www.barbican.org.uk/whats-on/2027/event/x", typeLabel: "Art & design", venueKind: "arts-centre" as const, oneOff: true };
+  for (const title of ["Architecture on Stage: Peter Apps", "Architecture on Stage: Onkruid", "Talking Fashion: Robert Wun"]) {
+    assert.equal(classifyType({ ...listed, title }), "talk", title);
+    assert.equal(typeEvidence({ ...listed, title }), "talk", title); // a ticketing API doesn't re-type them
+  }
+  assert.equal(at("Architecture on Stage: Model-Making", "arts-centre", "Workshop"), "workshop"); // a label that says wins
+  // The same words elsewhere don't make a talk.
+  for (const t of ["Dirty Dancing - The Classic Story On Stage", "The Hunger Games - On Stage", "Nigel Havers - Talking B*ll*cks", "Speaking in Tongues - Talking Heads: 1977-2027"])
+    assert.equal(at(t, "theatre"), "show", t);
+});
+
 test("a type is the listing's evidence only when the listing shows it, not a default", () => {
   const base = { url: "https://example.org/whats-on/x", venueKind: "live-venue" as const, oneOff: true };
   assert.equal(classifyType({ ...base, title: "Matt Mathews", sourceDefault: "concert" }), "concert");

@@ -4,7 +4,7 @@
 //   1. URL path words            (/exhibitions/…, /talks/…)
 //   2. specific schema.org type  (TheaterEvent, MusicEvent… — not ExhibitionEvent, which sites over-use)
 //   3. strong title words        ("Exhibition Tour", "Friday Late", "In Conversation", "Workshop")
-//   4. the site's own type label ("Display", "Talk"; then generic ones like "Art & design")
+//   4. the site's own type label ("Display", "Talk"; then, for a run, generic ones like "Art & design")
 //   5. ExhibitionEvent schema type, weak title words ("concert", "exhibition")
 //   6. source default, then venue kind — with long runs at museums/galleries treated as exhibitions
 
@@ -68,10 +68,18 @@ const LABEL_RULES: Rules = [
   [/\b(study days?|conferences?)\b/i, "talk"],
   // Recurring activities across a season, not exhibitions (the V&A's "Drop-in", "Open studio").
   [/\b(drop[- ]ins?|open studios?|special events?)\b/i, "event"],
-  [/\b(art|design|visual arts?)\b/i, "exhibition"], // generic section labels like "Art & design"
 ];
 
+/**
+ * A generic section label like "Art & design" means an exhibition when the event runs for a while. On a
+ * one-off it says nothing: the Barbican files its one-night talks and gallery gigs there too.
+ */
+const ART_SECTION = /\b(art|design|visual arts?)\b/i;
+
 const TITLE_WEAK: Rules = [
+  // The Barbican's talk series, which don't say they're talks. Named in full, because "talking" and
+  // "on stage" turn up in shows and gigs too ("Dirty Dancing - The Classic Story On Stage").
+  [/\b(architecture on stage|talking fashion)\b/i, "talk"],
   [/\b(concert|orchestra|symphony|recital|string quartet|choir)\b/i, "concert"],
   // Gig billing, for venues whose listings don't say gig or comedy: "+ support", "with special guests",
   // "all night long", "DJ set". Weak, so a label still wins (a comedian's "+ special guests", the V&A's
@@ -127,6 +135,7 @@ export function typeEvidence(opts: TypeInput): EventType | undefined {
     schema ??
     first(touring ? TITLE_STRONG.filter(([, type]) => type !== "tour") : TITLE_STRONG, opts.title) ??
     first(LABEL_RULES, opts.typeLabel) ??
+    (!opts.oneOff && ART_SECTION.test(opts.typeLabel ?? "") ? "exhibition" : undefined) ??
     (opts.schemaType === "ExhibitionEvent" || opts.schemaType === "VisualArtsEvent" ? "exhibition" : undefined) ??
     first(TITLE_WEAK, opts.title)
   );
