@@ -1445,16 +1445,18 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
-        "https://unionchapel.org.uk/whats-on"
+        "https://unionchapel.org.uk/venue/whats-on"
       ],
       "cards": {
-        "item": "div.card",
-        "dates": "p.small.text-uppercase"
+        "item": "div.p-4.flex:has(> h2)",
+        "dates": "p.text-xs.uppercase",
+        "title": "h2",
+        "link": "a[href^='/venue/whats-on/']"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02. Mostly gigs (also some comedy, talks and film): listings default to concert; Ticketmaster's classification corrects the rest when it lists them too.",
+    "notes": "What's On cards (site redesigned Dec 2026: listing moved to /venue/whats-on; card link = the venue's own 'Read More' page, not the external 'Book Now'). Mostly gigs (also some comedy, talks and film): listings default to concert; Ticketmaster's classification corrects the rest when it lists them too.",
     "enrich": {
-      "description": ".pt-4 > p"
+      "description": "#info .grid > div:first-child .prose-content > p"
     },
     "defaults": {
       "type": "concert"
