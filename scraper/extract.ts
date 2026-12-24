@@ -25,6 +25,7 @@ export interface RawEvent {
   venueName?: string; // aggregators
   schemaType?: string; // e.g. "ExhibitionEvent", "TheaterEvent"
   typeLabel?: string; // a type tag shown on the site, e.g. "Display", "Talk"
+  otherLabels?: string[]; // any further tags on the same card, in order
   cancelled?: boolean;
   schedule?: Schedule;
   onSale?: OnSale;

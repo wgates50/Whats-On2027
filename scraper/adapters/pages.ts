@@ -61,6 +61,15 @@ export function firstText($: CheerioAPI, sel: string, scope?: ReturnType<Cheerio
   return "";
 }
 
+/** Every match's text, for the first selector of a comma list that finds any. */
+function allTexts($: CheerioAPI, sel: string, scope: ReturnType<CheerioAPI>): string[] {
+  for (const part of selectorList(sel)) {
+    const texts = scope.find(part).toArray().map((el) => textOf($(el))).filter(Boolean);
+    if (texts.length) return texts;
+  }
+  return [];
+}
+
 const daysSince = (from: string, to: string) => (Date.parse(to) - Date.parse(from)) / 864e5;
 
 /** Per-URL cache lifetime between days/2 and days, so refreshes are spread out rather than all at once. */
@@ -174,6 +183,7 @@ export async function runPages(cfg: PagesAdapterConfig, ctx: AdapterContext): Pr
             return;
           }
           const key = normUrl(url);
+          const [typeLabel, ...otherLabels] = c.typeLabel ? allTexts($, c.typeLabel, card) : [];
           const ev: RawEvent = {
             url,
             title,
@@ -181,7 +191,8 @@ export async function runPages(cfg: PagesAdapterConfig, ctx: AdapterContext): Pr
             image: imageIn($, c.image ? card.find(c.image).first() : card, res.url),
             description: c.description ? firstText($, c.description, card) || undefined : undefined,
             venueName: c.venue ? firstText($, c.venue, card) || undefined : undefined,
-            typeLabel: c.typeLabel ? firstText($, c.typeLabel, card) || undefined : undefined,
+            typeLabel,
+            otherLabels: otherLabels.length ? otherLabels : undefined,
           };
           const prev = listingEvents.get(key);
           if (prev) {
@@ -192,6 +203,7 @@ export async function runPages(cfg: PagesAdapterConfig, ctx: AdapterContext): Pr
               description: prev.description ?? ev.description,
               venueName: prev.venueName ?? ev.venueName,
               typeLabel: prev.typeLabel ?? ev.typeLabel,
+              otherLabels: prev.otherLabels ?? ev.otherLabels,
             });
             return;
           }
@@ -305,6 +317,7 @@ export async function runPages(cfg: PagesAdapterConfig, ctx: AdapterContext): Pr
         description: raw.description ?? fromListing?.description ?? pageDescription($),
         venueName: raw.venueName ?? (d.venue ? firstText($, d.venue) || undefined : undefined) ?? fromListing?.venueName,
         typeLabel: fromListing?.typeLabel,
+        otherLabels: fromListing?.otherLabels,
       };
     } else {
       const d = cfg.detail ?? {};
@@ -333,6 +346,7 @@ export async function runPages(cfg: PagesAdapterConfig, ctx: AdapterContext): Pr
         price: d.price ? textToPrice(firstText($, d.price)) : undefined,
         venueName: (d.venue ? firstText($, d.venue) || undefined : undefined) ?? fromListing?.venueName,
         typeLabel: fromListing?.typeLabel,
+        otherLabels: fromListing?.otherLabels,
       };
     }
     return raw.title ? raw : undefined;

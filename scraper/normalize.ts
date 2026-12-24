@@ -138,6 +138,7 @@ export function normalize(raws: RawEvent[], source: SourceConfig, venues: VenueI
       url: r.url,
       title: r.title,
       typeLabel: r.typeLabel,
+      otherLabels: r.otherLabels,
       schemaType: r.schemaType,
       sourceDefault: source.defaults?.type,
       venueKind,
