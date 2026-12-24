@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:22:28.430Z",
+  "generatedAt": "2026-12-24T01:26:37.874Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -3489,15 +3489,6 @@
       ]
     },
     {
-      "id": "blinked-182",
-      "name": "Blinked 182",
-      "kind": "music",
-      "genres": [
-        "Music/Punk",
-        "Music/Pop Punk"
-      ]
-    },
-    {
       "id": "blinked-182-blink-182-tribute-band",
       "name": "Blinked 182 - Blink 182 Tribute Band",
       "kind": "music",
@@ -6147,6 +6138,17 @@
       ]
     },
     {
+      "id": "comic-pride-well-have-a-gay-old-time",
+      "name": "Comic Pride - We'll Have a Gay Old Time",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ9175s5f"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "conan",
       "name": "Conan",
       "kind": "music",
@@ -6472,6 +6474,20 @@
       ],
       "genres": [
         "Music/Metal/Metal"
+      ]
+    },
+    {
+      "id": "cruel-mother",
+      "name": "Cruel Mother",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/cruel_mother/"
+      },
+      "tm": [
+        "K8vZ917qBPV"
+      ],
+      "genres": [
+        "Music/Metal/Doom Metal"
       ]
     },
     {
@@ -7327,6 +7343,20 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Musical"
+      ]
+    },
+    {
+      "id": "death-of-youth",
+      "name": "Death of Youth",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/deathofyouthukhc/"
+      },
+      "tm": [
+        "K8vZ917rQ60"
+      ],
+      "genres": [
+        "Music/Rock/Emo"
       ]
     },
     {
@@ -8685,24 +8715,6 @@
       ]
     },
     {
-      "id": "dub-pistols",
-      "name": "Dub Pistols",
-      "kind": "music",
-      "links": {
-        "homepage": "https://dubpistolsmusic.co.uk/",
-        "spotify": "https://open.spotify.com/playlist/1x9VsLDhgvHqGXRMBd4i9T?si=oHkVv8tETSWwsbCBlNREkA&nd=1",
-        "instagram": "https://www.instagram.com/dubpistol/",
-        "wiki": "https://en.wikipedia.org/wiki/Dub_Pistols",
-        "youtube": "https://www.youtube.com/user/TheDubPistols"
-      },
-      "tm": [
-        "K8vZ9171VQ0"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Club Dance"
-      ]
-    },
-    {
       "id": "ductape",
       "name": "Ductape",
       "kind": "music",
@@ -9437,6 +9449,20 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "emergency-broadcast",
+      "name": "Emergency Broadcast",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/3pWsjFRb6mot6BNOfVQwkE"
+      },
+      "tm": [
+        "K8vZ917qBG0"
+      ],
+      "genres": [
+        "Music/Rock/Rock"
       ]
     },
     {
@@ -10736,6 +10762,20 @@
       ]
     },
     {
+      "id": "forced-to-run",
+      "name": "Forced To Run",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/forced_to_run/"
+      },
+      "tm": [
+        "K8vZ917LJv7"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
+      ]
+    },
+    {
       "id": "foreigner",
       "name": "Foreigner",
       "kind": "music",
@@ -11497,16 +11537,6 @@
       ],
       "genres": [
         "Music/Pop/Pop"
-      ]
-    },
-    {
-      "id": "ghost-uk",
-      "name": "Ghost UK",
-      "kind": "music",
-      "genres": [
-        "Music/Metal",
-        "Music/Covers Band/Tribute Act",
-        "Music/Nu Metal"
       ]
     },
     {
@@ -13018,6 +13048,17 @@
       ]
     },
     {
+      "id": "henry-v",
+      "name": "Henry V",
+      "kind": "theatre",
+      "tm": [
+        "K8vZ9175yNV"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ]
+    },
+    {
       "id": "henry-wagons",
       "name": "Henry Wagons",
       "kind": "music",
@@ -14068,15 +14109,6 @@
       ],
       "genres": [
         "Music/Metal/Heavy Metal"
-      ]
-    },
-    {
-      "id": "ion-maiden",
-      "name": "Ion Maiden",
-      "kind": "music",
-      "genres": [
-        "Music/Metal",
-        "Music/Covers Band/Tribute Act"
       ]
     },
     {
@@ -15290,17 +15322,6 @@
       ]
     },
     {
-      "id": "joel-culpepper",
-      "name": "Joel Culpepper",
-      "kind": "music",
-      "tm": [
-        "K8vZ9179yjf"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
-      ]
-    },
-    {
       "id": "joey-avery",
       "name": "Joey Avery",
       "kind": "comedy",
@@ -15876,23 +15897,6 @@
       ]
     },
     {
-      "id": "julian-siegel",
-      "name": "Julian Siegel",
-      "kind": "music",
-      "links": {
-        "homepage": "http://juliansiegel.com/",
-        "spotify": "https://open.spotify.com/artist/1XsV0xbb7Hqybn96QCdcKr",
-        "instagram": "https://www.instagram.com/juliansiegel/",
-        "youtube": "https://www.youtube.com/channel/UCrjlc7AtwTlNq8XEp20Q0vw"
-      },
-      "tm": [
-        "K8vZ917L6Of"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "juls",
       "name": "Juls",
       "kind": "music",
@@ -16327,11 +16331,6 @@
       ]
     },
     {
-      "id": "kat-boyce",
-      "name": "KAT Boyce",
-      "kind": "comedy"
-    },
-    {
       "id": "kataklysm",
       "name": "Kataklysm",
       "kind": "music",
@@ -16469,7 +16468,7 @@
     },
     {
       "id": "kelvin-momo",
-      "name": "kelvin momo",
+      "name": "Kelvin Momo",
       "kind": "music",
       "links": {
         "spotify": "https://open.spotify.com/artist/4VlxI0WKDh7HFgHjXcfj6v"
@@ -20879,7 +20878,7 @@
     },
     {
       "id": "motorwrecked",
-      "name": "Motörwrecked",
+      "name": "MÖTÖRWRECKED",
       "kind": "music",
       "links": {
         "homepage": "https://www.motorwrecked.com/",
@@ -20907,17 +20906,6 @@
       ],
       "genres": [
         "Music/R&B/Soul"
-      ]
-    },
-    {
-      "id": "motown-memoirs",
-      "name": "Motown Memoirs",
-      "kind": "music",
-      "tm": [
-        "K8vZ917rpc7"
-      ],
-      "genres": [
-        "Music/R&B/Motown"
       ]
     },
     {
@@ -21033,7 +21021,7 @@
     },
     {
       "id": "muhsin-yesilada",
-      "name": "muhsin yesilada",
+      "name": "Muhsin Yesilada",
       "kind": "comedy",
       "links": {
         "instagram": "https://www.instagram.com/muhsin_yesilada/"
@@ -21721,14 +21709,6 @@
       ]
     },
     {
-      "id": "nickelback-uk",
-      "name": "Nickelback UK",
-      "kind": "music",
-      "genres": [
-        "Music/Hard Rock"
-      ]
-    },
-    {
       "id": "nickelback-uk-tribute-to-nickelback",
       "name": "Nickelback UK - Tribute to Nickelback",
       "kind": "music",
@@ -22064,6 +22044,17 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "not-without-punishment",
+      "name": "Not Without Punishment",
+      "kind": "music",
+      "tm": [
+        "K8vZ917-Z7V"
+      ],
+      "genres": [
+        "Music"
       ]
     },
     {
@@ -22636,6 +22627,22 @@
       ]
     },
     {
+      "id": "one-step-closer",
+      "name": "One Step Closer",
+      "kind": "music",
+      "links": {
+        "homepage": "https://onestepcloserwb.com/",
+        "spotify": "https://open.spotify.com/artist/4yGs9CrVnCHJ96553ySxFb?si=pGhoc4yUSPmeUf-4Lz_vLA&dl_branch=1&nd=1",
+        "instagram": "https://www.instagram.com/onestepcloserwb/?hl=en"
+      },
+      "tm": [
+        "K8vZfZ7IIak"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
+      ]
+    },
+    {
       "id": "onoir",
       "name": "Onóir",
       "kind": "music",
@@ -22887,6 +22894,20 @@
       ],
       "genres": [
         "Music/Rock/Folk Rock"
+      ]
+    },
+    {
+      "id": "outta-pocket",
+      "name": "Outta Pocket",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/outtapocketca/"
+      },
+      "tm": [
+        "K8vZ917qvj7"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
       ]
     },
     {
@@ -24210,6 +24231,20 @@
       ]
     },
     {
+      "id": "push",
+      "name": "Push",
+      "kind": "music",
+      "links": {
+        "homepage": "https://www.push.se/"
+      },
+      "tm": [
+        "K8vZ917rsd7"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Club Dance"
+      ]
+    },
+    {
       "id": "qa-testing",
       "name": "QA Testing",
       "kind": "music",
@@ -24608,15 +24643,6 @@
       ]
     },
     {
-      "id": "red-hot-chili-peppers-uk-tribute-band",
-      "name": "Red Hot Chili peppers UK - Tribute Band",
-      "kind": "music",
-      "genres": [
-        "Music/Rock",
-        "Music/Covers Band/Tribute Act"
-      ]
-    },
-    {
       "id": "red-hot-chili-peppers-uk-tribute",
       "name": "Red Hot Chili Peppers Uk -Tribute",
       "kind": "music",
@@ -24880,7 +24906,7 @@
     {
       "id": "richard-blackwood",
       "name": "Richard Blackwood",
-      "kind": "comedy",
+      "kind": "music",
       "tm": [
         "K8vZ917ovK7"
       ],
@@ -26106,6 +26132,20 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Dance/Electronic"
+      ]
+    },
+    {
+      "id": "sanguine-rose",
+      "name": "Sanguine Rose",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/sanguinerose.sx/"
+      },
+      "tm": [
+        "K8vZ917rNCf"
+      ],
+      "genres": [
+        "Music/Metal/Metalcore"
       ]
     },
     {
@@ -27590,7 +27630,7 @@
     },
     {
       "id": "some-kind-of-metallica",
-      "name": "Some Kind Of Metallica",
+      "name": "Some Kind of Metallica",
       "kind": "music",
       "links": {
         "instagram": "https://www.instagram.com/somekindofmetallicauk/"
@@ -28160,6 +28200,20 @@
       ],
       "genres": [
         "Music/Rock/Rock"
+      ]
+    },
+    {
+      "id": "steatopygous",
+      "name": "steatopygous",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/steatopygous_band/"
+      },
+      "tm": [
+        "K8vZ917LF3f"
+      ],
+      "genres": [
+        "Music/Rock/Screamo"
       ]
     },
     {
@@ -29432,15 +29486,6 @@
       ]
     },
     {
-      "id": "the-animals",
-      "name": "The Animals",
-      "kind": "music",
-      "genres": [
-        "Music/Rock",
-        "Music/Blues"
-      ]
-    },
-    {
       "id": "the-animals-and-friends",
       "name": "The Animals and Friends",
       "kind": "music",
@@ -29692,17 +29737,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "the-brit-funk-assoication",
-      "name": "The Brit Funk Assoication",
-      "kind": "music",
-      "genres": [
-        "Music/R&B",
-        "Music/Jazz",
-        "Music/Soul",
-        "Music/Funk"
       ]
     },
     {
@@ -30093,6 +30127,17 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "the-drowns",
+      "name": "The Drowns",
+      "kind": "music",
+      "tm": [
+        "K8vZ9179zS0"
+      ],
+      "genres": [
+        "Music/Rock/Punk"
       ]
     },
     {
@@ -31074,17 +31119,6 @@
       ],
       "genres": [
         "Music/Jazz/Contemporary Jazz"
-      ]
-    },
-    {
-      "id": "the-nutcracker",
-      "name": "The Nutcracker",
-      "kind": "dance",
-      "tm": [
-        "K8vZ917138f"
-      ],
-      "genres": [
-        "Arts & Theatre/Dance/Dance"
       ]
     },
     {
@@ -33236,6 +33270,20 @@
       ]
     },
     {
+      "id": "turn-of-phrase",
+      "name": "Turn of Phrase",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/turnofphrasehc"
+      },
+      "tm": [
+        "K8vZ917OzF7"
+      ],
+      "genres": [
+        "Music/Rock/Emo"
+      ]
+    },
+    {
       "id": "turnover",
       "name": "Turnover",
       "kind": "music",
@@ -33756,17 +33804,6 @@
       ]
     },
     {
-      "id": "vibe-chemistry",
-      "name": "Vibe Chemistry",
-      "kind": "music",
-      "tm": [
-        "K8vZ917qU00"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Drum 'n' Bass"
-      ]
-    },
-    {
       "id": "victim-unit",
       "name": "Victim Unit",
       "kind": "music",
@@ -34085,6 +34122,20 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "warrington-runcorn-new-town-development-plan",
+      "name": "Warrington-Runcorn New Town Development Plan",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/0kYGmuTQJNE0BrbEx6lqXr"
+      },
+      "tm": [
+        "K8vZ917rxlf"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Dance/Electronic"
       ]
     },
     {
@@ -35058,210 +35109,6 @@
   ],
   "elsewhere": [
     {
-      "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-K8F&date=2026-12-23&time=7.45PM",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": "2027-08-30",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-23",
-        "times": [],
-        "days": "10001111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
-      },
-      "genres": [
-        "Music/Pop/Electro Pop"
-      ],
-      "people": [
-        "abba-voyage"
-      ],
-      "venueName": "ABBA Arena"
-    },
-    {
-      "id": "~blue-note-london:event-23006538d3540fae",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Joel Culpepper",
-      "url": "https://www.ticketmaster.co.uk/joel-culpepper-london-23-12-2026/event/23006538D3540FAE",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/e/82a/659a78f9-05f1-4d4d-8872-b9c0c123f82a_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/R&B"
-      ],
-      "people": [
-        "joel-culpepper"
-      ],
-      "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-boisdale-christmas-all-stars-lunch-tickets-72prsq-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Boisdale Christmas All Stars Lunch",
-      "url": "https://www.universe.com/events/boisdale-christmas-all-stars-lunch-tickets-72PRSQ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": null,
-      "firstSeen": "2026-12-23",
-      "startTime": "13:00",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "richard-hadfield"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-motown-memoirs-christmas-special-tickets-9bkhtx-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Motown Memoirs Christmas Special",
-      "url": "https://www.universe.com/events/motown-memoirs-christmas-special-tickets-9BKHTX?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": null,
-      "firstSeen": "2026-12-17",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Motown"
-      ],
-      "people": [
-        "motown-memoirs"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~jazz-cafe:events-dub-pistols-tickets-8brz9w-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Dub Pistols",
-      "url": "https://www.universe.com/events/dub-pistols-tickets-8BRZ9W?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/3f4/c0d2f4b1-6cb9-4bff-a2f2-fbdee82973f4_504841_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Club Dance"
-      ],
-      "people": [
-        "dub-pistols"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-elro-vibe-chemistry-tickets-q7ly2p-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Elro & Vibe Chemistry",
-      "url": "https://www.universe.com/events/elro-vibe-chemistry-tickets-Q7LY2P?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Drum 'n' Bass"
-      ],
-      "people": [
-        "vibe-chemistry"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-28&date=2026-12-23&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-23",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "31023333103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24A&date=2026-12-23&time=7.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": "2027-12-22",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-23",
-        "times": [],
-        "days": "100110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111001111100111110011111011"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
-    },
-    {
-      "id": "~vortex-jazz-club:events-julian-siegel-quartet-tickets-bk35rd-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Julian Siegel Quartet",
-      "url": "https://www.universe.com/events/julian-siegel-quartet-tickets-BK35RD?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-23",
-      "endDate": null,
-      "firstSeen": "2026-11-19",
-      "startTime": "19:45",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "julian-siegel"
-      ],
-      "venueName": "Vortex Jazz Club"
-    },
-    {
       "id": "~jazz-cafe:events-a-motown-christmas-tickets-0g8qx3-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35303,6 +35150,34 @@
         "don-e"
       ],
       "venueName": "Soul Mama Islington"
+    },
+    {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2A&date=2026-12-24&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-24",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-24",
+        "times": [
+          "12:45",
+          "18:45"
+        ],
+        "days": "1023333103"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
     },
     {
       "id": "~blue-note-london:event-23006542ae9e0fc2",
@@ -35366,6 +35241,56 @@
         "forever-teena-celebrating-the-music-of-teena-marie"
       ],
       "venueName": "Jazz Cafe"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24C&date=2026-12-26&time=7.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-26",
+      "endDate": "2027-12-23",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-26",
+        "times": [],
+        "days": "110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
+    },
+    {
+      "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "ABBA Voyage",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-K8T&date=2026-12-27&time=1.00PM",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-27",
+      "endDate": "2027-08-30",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-27",
+        "times": [],
+        "days": "1111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
+      },
+      "genres": [
+        "Music/Pop/Electro Pop"
+      ],
+      "people": [
+        "abba-voyage"
+      ],
+      "venueName": "ABBA Arena"
     },
     {
       "id": "~boisdale-canary-wharf:events-sunday-lunch-london-community-gospel-choir-tickets-pmq9ry-ref-ticketmaste",
@@ -35572,7 +35497,7 @@
       "id": "~blue-note-london:event-2300656e8d760abf",
       "venueId": "",
       "sourceId": "ticketmaster",
-      "title": "Jools Holland and His Rhythm and Blues Orchestra",
+      "title": "Jools Holland and His Rhythm & Blues Orchestra",
       "url": "https://www.ticketmaster.co.uk/jools-holland-and-his-rhythm-and-london-28-12-2026/event/2300656E8D760ABF",
       "type": "concert",
       "category": "shows",
@@ -35628,8 +35553,7 @@
       ],
       "people": [
         "blinked-182-blink-182-tribute-band",
-        "the-sum-is-41-the-uks-definitive-sum-41-tribute",
-        "blinked-182"
+        "the-sum-is-41-the-uks-definitive-sum-41-tribute"
       ],
       "venueName": "New Cross Inn"
     },
@@ -38078,8 +38002,7 @@
         "mr-cee",
         "kat-b",
         "sharifa-butterfly",
-        "diesel",
-        "kat-boyce"
+        "diesel"
       ],
       "venueName": "Top Secret Comedy Club"
     },
@@ -38124,8 +38047,7 @@
       ],
       "people": [
         "the-animals-and-friends",
-        "geno-washington",
-        "the-animals"
+        "geno-washington"
       ],
       "venueName": "229"
     },
@@ -38316,8 +38238,7 @@
         "Music/Rock/Rock"
       ],
       "people": [
-        "red-hot-chili-peppers-uk-tribute",
-        "red-hot-chili-peppers-uk-tribute-band"
+        "red-hot-chili-peppers-uk-tribute"
       ],
       "venueName": "New Cross Inn"
     },
@@ -42806,8 +42727,7 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ion-maiden-fully-charged-tribute-to-iron-maiden",
-        "ion-maiden"
+        "ion-maiden-fully-charged-tribute-to-iron-maiden"
       ],
       "venueName": "New Cross Inn"
     },
@@ -43539,6 +43459,29 @@
         "donovan-kingjay"
       ],
       "venueName": "Jazz Cafe"
+    },
+    {
+      "id": "~new-cross-inn:events-xdestroybabylonx-tickets-zsfm8q-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "xDESTROYBABYLONx",
+      "url": "https://www.universe.com/events/xdestroybabylonx-tickets-ZSFM8Q?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-09",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Rock"
+      ],
+      "people": [
+        "emergency-broadcast",
+        "sanguine-rose",
+        "not-without-punishment"
+      ],
+      "venueName": "New Cross Inn"
     },
     {
       "id": "~aces-and-eights:webber-43386996",
@@ -44275,6 +44218,27 @@
       "venueName": "Moth Club"
     },
     {
+      "id": "~new-cross-inn:events-cruel-mother-tickets-2rw40c-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Cruel Mother",
+      "url": "https://www.universe.com/events/cruel-mother-tickets-2RW40C?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-12",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Metal/Doom Metal"
+      ],
+      "people": [
+        "cruel-mother"
+      ],
+      "venueName": "New Cross Inn"
+    },
+    {
       "id": "~piano-bar-soho:events-love-letter-to-soho-grace-sheene-tickets-v5nmdw-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -44400,8 +44364,7 @@
       ],
       "people": [
         "tom-browne",
-        "brit-funk-association",
-        "the-brit-funk-assoication"
+        "brit-funk-association"
       ],
       "venueName": "229"
     },
@@ -44580,8 +44543,7 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ghost-uk-a-tribute-to-the-band-ghost",
-        "ghost-uk"
+        "ghost-uk-a-tribute-to-the-band-ghost"
       ],
       "venueName": "New Cross Inn"
     },
@@ -44797,6 +44759,28 @@
         "our-man-in-the-field"
       ],
       "venueName": "The Lexington"
+    },
+    {
+      "id": "~underworld:events-one-step-closer-tickets-3gx2ht-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "One Step Closer",
+      "url": "https://www.universe.com/events/one-step-closer-tickets-3GX2HT?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-13",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Emo"
+      ],
+      "people": [
+        "turn-of-phrase",
+        "one-step-closer"
+      ],
+      "venueName": "Underworld"
     },
     {
       "id": "~blue-note-london:event-2300655eb0b014c9",
@@ -45379,6 +45363,29 @@
         "the-buoys"
       ],
       "venueName": "Moth Club"
+    },
+    {
+      "id": "~new-cross-inn:events-push-tickets-mqdr25-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Push!",
+      "url": "https://www.universe.com/events/push-tickets-MQDR25?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-18",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Punk"
+      ],
+      "people": [
+        "forced-to-run",
+        "push",
+        "warrington-runcorn-new-town-development-plan"
+      ],
+      "venueName": "New Cross Inn"
     },
     {
       "id": "~o2-academy-brixton:event-3e006504ea652a78",
@@ -47584,8 +47591,7 @@
         "Music/Alternative/Alternative"
       ],
       "people": [
-        "nickelback-uk-tribute-to-nickelback",
-        "nickelback-uk"
+        "nickelback-uk-tribute-to-nickelback"
       ],
       "venueName": "New Cross Inn"
     },
@@ -48958,6 +48964,29 @@
       "venueName": "Jazz Cafe"
     },
     {
+      "id": "~new-cross-inn:events-steatopygous-tickets-5hv16q-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Steatopygous",
+      "url": "https://www.universe.com/events/steatopygous-tickets-5HV16Q?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-07",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Screamo"
+      ],
+      "people": [
+        "steatopygous",
+        "death-of-youth",
+        "comic-pride-well-have-a-gay-old-time"
+      ],
+      "venueName": "New Cross Inn"
+    },
+    {
       "id": "~o2-academy-brixton:event-3e0064c2cea252ac",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -49838,15 +49867,6 @@
       "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/e/f31/e1e52185-7c95-48ae-ae97-d1d3267d2f31_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must no",
-      "onSale": {
-        "start": "2026-12-23T10:00:00Z",
-        "presales": [
-          {
-            "name": "Priority from O2",
-            "start": "2026-12-21T10:00:00Z"
-          }
-        ]
-      },
       "genres": [
         "Music/Hip-Hop/Rap/Trap"
       ],
@@ -51369,6 +51389,27 @@
         "kevian-kraemer"
       ],
       "venueName": "London Barfly"
+    },
+    {
+      "id": "~new-cross-inn:events-outta-pocket-tickets-j2d6h7-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Outta Pocket",
+      "url": "https://www.universe.com/events/outta-pocket-tickets-J2D6H7?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-23",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "18:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Punk"
+      ],
+      "people": [
+        "outta-pocket"
+      ],
+      "venueName": "New Cross Inn"
     },
     {
       "id": "~o2-forum-kentish-town:event-3e00657ad83378b7",
@@ -56431,6 +56472,27 @@
         "joyce-wrice"
       ],
       "venueName": "KOKO"
+    },
+    {
+      "id": "~new-cross-inn:events-the-drowns-tickets-dw6f1q-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Drowns",
+      "url": "https://www.universe.com/events/the-drowns-tickets-DW6F1Q?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-05-05",
+      "endDate": null,
+      "firstSeen": "2026-12-24",
+      "startTime": "17:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Punk"
+      ],
+      "people": [
+        "the-drowns"
+      ],
+      "venueName": "New Cross Inn"
     },
     {
       "id": "~the-garage:events-rare-americans-tickets-yjkfmq-ref-ticketmaster",
