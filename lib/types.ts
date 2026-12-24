@@ -115,7 +115,11 @@ export interface PagesAdapterConfig {
     title?: string; // default: first h1–h4 / [class*=title] in the card
     link?: string; // default: the card itself if it is an <a>, else its first a[href]
     venue?: string; // multi-venue sites / aggregators
-    typeLabel?: string; // e.g. a "Exhibition" / "Talk" tag on the card
+    /**
+     * e.g. a "Exhibition" / "Talk" tag on the card. If it matches several, the first is the label; the
+     * others only decide a one-off whose first is a generic "Art & design".
+     */
+    typeLabel?: string;
     image?: string; // default: first img
     description?: string;
   };

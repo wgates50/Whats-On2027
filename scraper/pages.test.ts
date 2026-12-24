@@ -96,6 +96,30 @@ test("fetch budget and deadline stop detail fetching gracefully", async () => {
   assert.equal(g.requests, 1); // listing only
 });
 
+test("a card's first tag is its label, and any others are kept beside it", async () => {
+  const card = (slug: string, tags: string[], date = "4 December 2026") =>
+    `<div class="card"><a href="https://example.org/event/${slug}"><h2>${slug}</h2></a><p class="date">${date}</p>${tags.map((t) => `<span class="tag">${t}</span>`).join("")}<p class="kind">Event</p></div>`;
+  const cfg: PagesAdapterConfig = {
+    type: "pages",
+    listUrls: ["https://example.org/art"],
+    cards: { item: "div.card", dates: "p.date", typeLabel: "span.tag, p.kind" },
+    linkPattern: "/event/run$",
+    detail: { dates: "p.dates" },
+  };
+  const f = fakeFetcher({
+    "https://example.org/art":
+      card("gig", ["Art &amp; design", "Contemporary music"]) + card("evening", ["Art &amp; design"]) + card("untagged", []) + card("run", ["Art &amp; design", "Talks &amp; events"], "Until 14 February 2027"),
+    "https://example.org/event/run": detail("Run", ""), // read for its full dates; the card's tags still count
+  });
+  const res = await runPages(cfg, { fetcher: f, today: TODAY, log: () => {} });
+  assert.deepEqual(Object.fromEntries(res.events.map((e) => [e.title, [e.dates.startDate, e.typeLabel, e.otherLabels]])), {
+    gig: ["2026-12-04", "Art & design", ["Contemporary music"]],
+    evening: ["2026-12-04", "Art & design", undefined],
+    untagged: ["2026-12-04", "Event", undefined],
+    run: ["2026-10-08", "Art & design", ["Talks & events"]],
+  });
+});
+
 test("dateFromUrl reads dates and times encoded in links", () => {
   const re = "/whats-on/(?<y>\\d{4})(?<m>\\d{2})(?<d>\\d{2})(?<H>\\d{2})(?<M>\\d{2})$";
   assert.deepEqual(dateFromUrl("https://www.wigmore-hall.org.uk/whats-on/202611041930", re), {
