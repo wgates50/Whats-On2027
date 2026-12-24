@@ -1240,7 +1240,8 @@
     "area": "Hammersmith",
     "website": "https://riversidestudios.co.uk",
     "lat": 51.48879,
-    "lng": -0.22836
+    "lng": -0.22836,
+    "notes": "Probed 2026-12-24: /whats-on/ HTML has no listings (loaded by script) and the probe found no dated listing. Some shows arrive via the ticketing aggregators."
   },
   {
     "id": "royal-institution",
@@ -1997,7 +1998,8 @@
     "area": "Notting Hill",
     "website": "https://www.thecoronettheatre.com",
     "lat": 51.50854,
-    "lng": -0.19813
+    "lng": -0.19813,
+    "notes": "Probed 2026-12-24: thecoronettheatre.com did not respond (connection failed) from the maintenance session; retry later."
   },
   {
     "id": "omnibus-theatre",
