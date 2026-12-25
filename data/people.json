@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:26:37.874Z",
+  "generatedAt": "2026-12-25T01:18:18.831Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -329,6 +329,15 @@
       ]
     },
     {
+      "id": "absolute",
+      "name": "ABSOLUTE.",
+      "kind": "music",
+      "genres": [
+        "Music/Electro House",
+        "Music/Disco House"
+      ]
+    },
+    {
       "id": "absolutely",
       "name": "Absolutely",
       "kind": "music",
@@ -579,6 +588,21 @@
       ],
       "genres": [
         "Music/Folk/Folk"
+      ]
+    },
+    {
+      "id": "akin-soul",
+      "name": "Akin Soul",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/2tU7aVBZIXzsKTPhm56266",
+        "instagram": "https://www.instagram.com/akinsoul/"
+      },
+      "tm": [
+        "K8vZ917NAlf"
+      ],
+      "genres": [
+        "Music/Jazz/Soul Jazz"
       ]
     },
     {
@@ -3236,6 +3260,15 @@
       ]
     },
     {
+      "id": "bimini",
+      "name": "Bimini",
+      "kind": "music",
+      "genres": [
+        "Music/Electro House",
+        "Music/Disco House"
+      ]
+    },
+    {
       "id": "birth-of-the-cool-70th-anniversary",
       "name": "Birth of the Cool 70th Anniversary",
       "kind": "music",
@@ -3486,6 +3519,15 @@
       ],
       "genres": [
         "Music/Rock/Rock"
+      ]
+    },
+    {
+      "id": "blinked-182",
+      "name": "Blinked 182",
+      "kind": "music",
+      "genres": [
+        "Music/Punk",
+        "Music/Pop Punk"
       ]
     },
     {
@@ -6138,17 +6180,6 @@
       ]
     },
     {
-      "id": "comic-pride-well-have-a-gay-old-time",
-      "name": "Comic Pride - We'll Have a Gay Old Time",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ9175s5f"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "conan",
       "name": "Conan",
       "kind": "music",
@@ -6376,6 +6407,17 @@
       ]
     },
     {
+      "id": "craig-walker",
+      "name": "Craig Walker",
+      "kind": "music",
+      "tm": [
+        "K8vZ917GLi7"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
+      ]
+    },
+    {
       "id": "crazy-p",
       "name": "Crazy P",
       "kind": "music",
@@ -6585,6 +6627,20 @@
       ],
       "genres": [
         "Music/Reggae/Reggae"
+      ]
+    },
+    {
+      "id": "cursed-body",
+      "name": "Cursed Body",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/cursedbodyhc/"
+      },
+      "tm": [
+        "K8vZ917NA7f"
+      ],
+      "genres": [
+        "Music/Rock/Hard Rock"
       ]
     },
     {
@@ -6920,6 +6976,21 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Club Dance"
+      ]
+    },
+    {
+      "id": "dare-balogun",
+      "name": "Dare Balogun",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/47v4sSQNoea0zlgCA4fiLL",
+        "instagram": "https://www.instagram.com/darebalogun/"
+      },
+      "tm": [
+        "K8vZ917qJTf"
+      ],
+      "genres": [
+        "Music/World/African"
       ]
     },
     {
@@ -8487,24 +8558,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "don-e",
-      "name": "Don-E",
-      "kind": "music",
-      "links": {
-        "homepage": "http://www.don-emusic.com/",
-        "spotify": "https://open.spotify.com/artist/5oO8FWVbfY83dqWrVrbM6J?autoplay=true",
-        "instagram": "https://www.instagram.com/90z_don.e/?hl=en",
-        "wiki": "https://en.wikipedia.org/wiki/Don-E",
-        "youtube": "https://www.youtube.com/user/atomicdred"
-      },
-      "tm": [
-        "K8vZ917K3S7"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
       ]
     },
     {
@@ -10264,17 +10317,6 @@
       ]
     },
     {
-      "id": "father-christmas-needs-a-wee",
-      "name": "Father Christmas Needs a Wee",
-      "kind": "theatre",
-      "tm": [
-        "K8vZ917QsA0"
-      ],
-      "genres": [
-        "Arts & Theatre/Theatre/Miscellaneous"
-      ]
-    },
-    {
       "id": "fatiha-el-ghorri",
       "name": "Fatiha El-Ghorri",
       "kind": "comedy",
@@ -11537,6 +11579,16 @@
       ],
       "genres": [
         "Music/Pop/Pop"
+      ]
+    },
+    {
+      "id": "ghost-uk",
+      "name": "Ghost UK",
+      "kind": "music",
+      "genres": [
+        "Music/Metal",
+        "Music/Covers Band/Tribute Act",
+        "Music/Nu Metal"
       ]
     },
     {
@@ -13026,6 +13078,17 @@
       ]
     },
     {
+      "id": "hempolics",
+      "name": "Hempolics",
+      "kind": "music",
+      "tm": [
+        "K8vZ9174RFf"
+      ],
+      "genres": [
+        "Music/Reggae/Reggae"
+      ]
+    },
+    {
       "id": "henri-texier",
       "name": "Henri Texier",
       "kind": "music",
@@ -14112,6 +14175,15 @@
       ]
     },
     {
+      "id": "ion-maiden",
+      "name": "Ion Maiden",
+      "kind": "music",
+      "genres": [
+        "Music/Metal",
+        "Music/Covers Band/Tribute Act"
+      ]
+    },
+    {
       "id": "ion-maiden-fully-charged-tribute-to-iron-maiden",
       "name": "Ion Maiden - Fully Charged Tribute to Iron Maiden",
       "kind": "music",
@@ -15127,6 +15199,17 @@
       ]
     },
     {
+      "id": "jewelia",
+      "name": "Jewelia",
+      "kind": "music",
+      "genres": [
+        "Music/Rock",
+        "Music/Indie",
+        "Music/Alternative",
+        "Music/Indie Pop"
+      ]
+    },
+    {
       "id": "jgrrey",
       "name": "JGrrey",
       "kind": "music",
@@ -15736,6 +15819,17 @@
       ]
     },
     {
+      "id": "joshua-arnold-and-therine",
+      "name": "Joshua Arnold and Therine",
+      "kind": "music",
+      "tm": [
+        "K8vZ917rkqV"
+      ],
+      "genres": [
+        "Music/Folk/Alternative Folk"
+      ]
+    },
+    {
       "id": "joshua-burnside",
       "name": "Joshua Burnside",
       "kind": "music",
@@ -15894,6 +15988,20 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Dance/Electronic"
+      ]
+    },
+    {
+      "id": "julie",
+      "name": "Julie",
+      "kind": "theatre",
+      "links": {
+        "homepage": "https://www.oldvictheatre.com/stage/julie/"
+      },
+      "tm": [
+        "K8vZ917NAdf"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
       ]
     },
     {
@@ -16331,6 +16439,11 @@
       ]
     },
     {
+      "id": "kat-boyce",
+      "name": "KAT Boyce",
+      "kind": "comedy"
+    },
+    {
       "id": "kataklysm",
       "name": "Kataklysm",
       "kind": "music",
@@ -16468,7 +16581,7 @@
     },
     {
       "id": "kelvin-momo",
-      "name": "Kelvin Momo",
+      "name": "kelvin momo",
       "kind": "music",
       "links": {
         "spotify": "https://open.spotify.com/artist/4VlxI0WKDh7HFgHjXcfj6v"
@@ -18856,6 +18969,20 @@
       ]
     },
     {
+      "id": "malignant-methods",
+      "name": "Malignant Methods",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/malignantmethods/"
+      },
+      "tm": [
+        "K8vZ917NAiV"
+      ],
+      "genres": [
+        "Music/Rock/Hard Rock"
+      ]
+    },
+    {
       "id": "malte-marten",
       "name": "Malte Marten",
       "kind": "music",
@@ -20898,17 +21025,6 @@
       ]
     },
     {
-      "id": "motown-christmas",
-      "name": "Motown Christmas",
-      "kind": "music",
-      "tm": [
-        "K8vZ9175uH0"
-      ],
-      "genres": [
-        "Music/R&B/Soul"
-      ]
-    },
-    {
       "id": "moulin-rouge-the-musical-uk",
       "name": "Moulin Rouge! The Musical (UK)",
       "kind": "theatre",
@@ -21021,7 +21137,7 @@
     },
     {
       "id": "muhsin-yesilada",
-      "name": "Muhsin Yesilada",
+      "name": "muhsin yesilada",
       "kind": "comedy",
       "links": {
         "instagram": "https://www.instagram.com/muhsin_yesilada/"
@@ -21614,6 +21730,20 @@
       ]
     },
     {
+      "id": "new-town",
+      "name": "New Town",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/newtownhc/"
+      },
+      "tm": [
+        "K8vZ917NA77"
+      ],
+      "genres": [
+        "Music/Rock/Hard Rock"
+      ]
+    },
+    {
       "id": "new-years-eve-metal-heart-party",
       "name": "NEW YEAR’S EVE – METAL HEART PARTY",
       "kind": "music",
@@ -21706,6 +21836,14 @@
       ],
       "genres": [
         "Music/Rock/Alternative Rock"
+      ]
+    },
+    {
+      "id": "nickelback-uk",
+      "name": "Nickelback UK",
+      "kind": "music",
+      "genres": [
+        "Music/Hard Rock"
       ]
     },
     {
@@ -23920,6 +24058,21 @@
       ]
     },
     {
+      "id": "plumm",
+      "name": "Plumm",
+      "kind": "music",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/17goxueRDomjijRHKaaQpT",
+        "instagram": "https://www.instagram.com/plumm.sass/"
+      },
+      "tm": [
+        "K8vZ917NAvV"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Trip Hop"
+      ]
+    },
+    {
       "id": "point-north",
       "name": "Point North",
       "kind": "music",
@@ -24232,16 +24385,19 @@
     },
     {
       "id": "push",
-      "name": "Push",
+      "name": "PUSH!",
       "kind": "music",
       "links": {
-        "homepage": "https://www.push.se/"
+        "homepage": "https://www.push.se/",
+        "instagram": "https://www.instagram.com/pushhc/"
       },
       "tm": [
-        "K8vZ917rsd7"
+        "K8vZ917rsd7",
+        "K8vZ917NAdV"
       ],
       "genres": [
-        "Music/Dance/Electronic/Club Dance"
+        "Music/Dance/Electronic/Club Dance",
+        "Music/Rock/Hard Rock"
       ]
     },
     {
@@ -24643,6 +24799,15 @@
       ]
     },
     {
+      "id": "red-hot-chili-peppers-uk-tribute-band",
+      "name": "Red Hot Chili peppers UK - Tribute Band",
+      "kind": "music",
+      "genres": [
+        "Music/Rock",
+        "Music/Covers Band/Tribute Act"
+      ]
+    },
+    {
       "id": "red-hot-chili-peppers-uk-tribute",
       "name": "Red Hot Chili Peppers Uk -Tribute",
       "kind": "music",
@@ -24906,7 +25071,7 @@
     {
       "id": "richard-blackwood",
       "name": "Richard Blackwood",
-      "kind": "music",
+      "kind": "comedy",
       "tm": [
         "K8vZ917ovK7"
       ],
@@ -27630,7 +27795,7 @@
     },
     {
       "id": "some-kind-of-metallica",
-      "name": "Some Kind of Metallica",
+      "name": "Some Kind Of Metallica",
       "kind": "music",
       "links": {
         "instagram": "https://www.instagram.com/somekindofmetallicauk/"
@@ -29486,6 +29651,15 @@
       ]
     },
     {
+      "id": "the-animals",
+      "name": "The Animals",
+      "kind": "music",
+      "genres": [
+        "Music/Rock",
+        "Music/Blues"
+      ]
+    },
+    {
       "id": "the-animals-and-friends",
       "name": "The Animals and Friends",
       "kind": "music",
@@ -29737,6 +29911,17 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "the-brit-funk-assoication",
+      "name": "The Brit Funk Assoication",
+      "kind": "music",
+      "genres": [
+        "Music/R&B",
+        "Music/Jazz",
+        "Music/Soul",
+        "Music/Funk"
       ]
     },
     {
@@ -34125,20 +34310,6 @@
       ]
     },
     {
-      "id": "warrington-runcorn-new-town-development-plan",
-      "name": "Warrington-Runcorn New Town Development Plan",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/0kYGmuTQJNE0BrbEx6lqXr"
-      },
-      "tm": [
-        "K8vZ917rxlf"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ]
-    },
-    {
       "id": "waylon-wyatt",
       "name": "Waylon Wyatt",
       "kind": "music",
@@ -34762,6 +34933,20 @@
       ]
     },
     {
+      "id": "xdestroybabylonx",
+      "name": "xDESTROYBABYLONx",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/xxdestroybabylonxx/"
+      },
+      "tm": [
+        "K8vZ917NA70"
+      ],
+      "genres": [
+        "Music/Metal/Metal"
+      ]
+    },
+    {
       "id": "xile",
       "name": "Xile",
       "kind": "music",
@@ -35007,6 +35192,17 @@
       ]
     },
     {
+      "id": "zero-7",
+      "name": "Zero 7",
+      "kind": "music",
+      "tm": [
+        "K8vZ9171TG7"
+      ],
+      "genres": [
+        "Music/Dance/Electronic/Club Dance"
+      ]
+    },
+    {
       "id": "zeynep-bastik",
       "name": "Zeynep Bastik",
       "kind": "music",
@@ -35109,77 +35305,6 @@
   ],
   "elsewhere": [
     {
-      "id": "~jazz-cafe:events-a-motown-christmas-tickets-0g8qx3-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "A Motown Christmas",
-      "url": "https://www.universe.com/events/a-motown-christmas-tickets-0G8QX3?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-24",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "17:00",
-      "image": "https://s1.ticketm.net/dam/a/860/873a24d7-a90c-426d-978a-d1b14df98860_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "motown-christmas",
-        "the-big-easy"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~soul-mama-islington:events-don-e-tickets-xfs0lb-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Don-E",
-      "url": "https://www.universe.com/events/don-e-tickets-XFS0LB?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-24",
-      "endDate": null,
-      "firstSeen": "2026-12-11",
-      "startTime": "18:30",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/R&B"
-      ],
-      "people": [
-        "don-e"
-      ],
-      "venueName": "Soul Mama Islington"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2A&date=2026-12-24&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-24",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-24",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "1023333103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
       "id": "~blue-note-london:event-23006542ae9e0fc2",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35243,6 +35368,34 @@
       "venueName": "Jazz Cafe"
     },
     {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2B&date=2026-12-26&time=6.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-26",
+        "times": [
+          "12:45",
+          "18:45"
+        ],
+        "days": "23333103"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
+    },
+    {
       "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35251,13 +35404,13 @@
       "type": "show",
       "category": "shows",
       "startDate": "2026-12-26",
-      "endDate": "2027-12-23",
+      "endDate": "2027-12-24",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
         "from": "2026-12-26",
         "times": [],
-        "days": "110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111"
+        "days": "110111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111101111"
       },
       "genres": [
         "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
@@ -35553,7 +35706,8 @@
       ],
       "people": [
         "blinked-182-blink-182-tribute-band",
-        "the-sum-is-41-the-uks-definitive-sum-41-tribute"
+        "the-sum-is-41-the-uks-definitive-sum-41-tribute",
+        "blinked-182"
       ],
       "venueName": "New Cross Inn"
     },
@@ -35972,6 +36126,30 @@
         "horse-meat-disco"
       ],
       "venueName": "Outernet Live"
+    },
+    {
+      "id": "~seven-dials-42-earlham-street-london-wc2:nye-sofar-sounds-43191156",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "NYE Sofar Sounds",
+      "url": "https://www.skiddle.com/whats-on/London/Seven-Dials-42-Earlham-Street-London-WC2H-9LJ--And-573/NYE-Sofar-Sounds/43191156/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2026-12-31",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "20:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/d/5/a/2472751_7ffd791b_nye-sofar-sounds.jpg",
+      "description": "To end 2026, we're blowing the roof off Seven Dials Market (not literally). Join us for ate, loud live music in Covent Garden.",
+      "genres": [
+        "Music/Electro House",
+        "Music/Disco House"
+      ],
+      "people": [
+        "absolute",
+        "bimini"
+      ],
+      "venueName": "Seven Dials 42 Earlham Street London WC2H 9LJ And 573"
     },
     {
       "id": "~seven-dials-club:events-new-years-eve-comedy-covent-garden-tickets-vbcsmg-ref-ticketmaster",
@@ -38002,7 +38180,8 @@
         "mr-cee",
         "kat-b",
         "sharifa-butterfly",
-        "diesel"
+        "diesel",
+        "kat-boyce"
       ],
       "venueName": "Top Secret Comedy Club"
     },
@@ -38047,7 +38226,8 @@
       ],
       "people": [
         "the-animals-and-friends",
-        "geno-washington"
+        "geno-washington",
+        "the-animals"
       ],
       "venueName": "229"
     },
@@ -38180,6 +38360,27 @@
       "venueName": "Electric Ballroom"
     },
     {
+      "id": "~fox-and-firkin:events-dare-balogun-tryb-tickets-pgy4q1-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Dare Balogun + Tryb",
+      "url": "https://www.universe.com/events/dare-balogun-tryb-tickets-PGY4Q1?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-15",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/World/African"
+      ],
+      "people": [
+        "dare-balogun"
+      ],
+      "venueName": "Fox and Firkin"
+    },
+    {
       "id": "~jazz-cafe:events-dexter-wansel-s-soular-system-tickets-dm1pxg-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -38238,7 +38439,8 @@
         "Music/Rock/Rock"
       ],
       "people": [
-        "red-hot-chili-peppers-uk-tribute"
+        "red-hot-chili-peppers-uk-tribute",
+        "red-hot-chili-peppers-uk-tribute-band"
       ],
       "venueName": "New Cross Inn"
     },
@@ -42727,7 +42929,8 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ion-maiden-fully-charged-tribute-to-iron-maiden"
+        "ion-maiden-fully-charged-tribute-to-iron-maiden",
+        "ion-maiden"
       ],
       "venueName": "New Cross Inn"
     },
@@ -43479,7 +43682,8 @@
       "people": [
         "emergency-broadcast",
         "sanguine-rose",
-        "not-without-punishment"
+        "not-without-punishment",
+        "xdestroybabylonx"
       ],
       "venueName": "New Cross Inn"
     },
@@ -44234,7 +44438,8 @@
         "Music/Metal/Doom Metal"
       ],
       "people": [
-        "cruel-mother"
+        "cruel-mother",
+        "joshua-arnold-and-therine"
       ],
       "venueName": "New Cross Inn"
     },
@@ -44364,7 +44569,8 @@
       ],
       "people": [
         "tom-browne",
-        "brit-funk-association"
+        "brit-funk-association",
+        "the-brit-funk-assoication"
       ],
       "venueName": "229"
     },
@@ -44543,7 +44749,8 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ghost-uk-a-tribute-to-the-band-ghost"
+        "ghost-uk-a-tribute-to-the-band-ghost",
+        "ghost-uk"
       ],
       "venueName": "New Cross Inn"
     },
@@ -45382,8 +45589,9 @@
       ],
       "people": [
         "forced-to-run",
+        "cursed-body",
         "push",
-        "warrington-runcorn-new-town-development-plan"
+        "new-town"
       ],
       "venueName": "New Cross Inn"
     },
@@ -47591,7 +47799,8 @@
         "Music/Alternative/Alternative"
       ],
       "people": [
-        "nickelback-uk-tribute-to-nickelback"
+        "nickelback-uk-tribute-to-nickelback",
+        "nickelback-uk"
       ],
       "venueName": "New Cross Inn"
     },
@@ -48981,8 +49190,7 @@
       ],
       "people": [
         "steatopygous",
-        "death-of-youth",
-        "comic-pride-well-have-a-gay-old-time"
+        "death-of-youth"
       ],
       "venueName": "New Cross Inn"
     },
@@ -51243,6 +51451,31 @@
       "venueName": "Scala"
     },
     {
+      "id": "~the-hope-and-anchor:wyse-the-hope-and-anchor-london-43384850",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Wyse - The Hope and Anchor, London",
+      "url": "https://www.skiddle.com/whats-on/London/The-Hope-And-Anchor/Wyse---The-Hope-and-Anchor-London/43384850/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-20",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "19:30",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/5/a/9/2499018_8a06f9ef_wyse-the-hope-and-anchor-london.jpg",
+      "description": "Join Wyse in London for an intimate evening of emotion-packed alternative rock. For fans of The Cranberries, Portishead and Björk.",
+      "genres": [
+        "Music/Rock",
+        "Music/Indie",
+        "Music/Alternative",
+        "Music/Indie Pop"
+      ],
+      "people": [
+        "jewelia"
+      ],
+      "venueName": "The Hope And Anchor"
+    },
+    {
       "id": "~the-lower-third:event-35006570d53e574f",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -51407,7 +51640,8 @@
         "Music/Rock/Punk"
       ],
       "people": [
-        "outta-pocket"
+        "outta-pocket",
+        "malignant-methods"
       ],
       "venueName": "New Cross Inn"
     },
@@ -52468,6 +52702,27 @@
       "venueName": "O2 Academy Brixton"
     },
     {
+      "id": "~jazz-cafe:events-marvin-gayes-birthday-w-akin-soul-tickets-v8y3rp-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Marvin Gaye's Birthday w/ Akin Soul",
+      "url": "https://www.universe.com/events/marvin-gayes-birthday-w-akin-soul-tickets-V8Y3RP?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-31",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Jazz/Soul Jazz"
+      ],
+      "people": [
+        "akin-soul"
+      ],
+      "venueName": "Jazz Cafe"
+    },
+    {
       "id": "~o2-academy-brixton:event-3e006537b4ea31f2",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -53117,6 +53372,27 @@
       "venueName": "Kings Place (Hall One)"
     },
     {
+      "id": "~new-cross-inn:events-craig-walker-and-mark-hurtado-tickets-l1mt8j-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Craig Walker and Mark Hurtado",
+      "url": "https://www.universe.com/events/craig-walker-and-mark-hurtado-tickets-L1MT8J?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-04",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "17:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Pop"
+      ],
+      "people": [
+        "craig-walker"
+      ],
+      "venueName": "New Cross Inn"
+    },
+    {
       "id": "~outernet-live:event-37006588e7334f2b",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -53157,6 +53433,27 @@
         "jahmene-douglas"
       ],
       "venueName": "Soul Mama Islington"
+    },
+    {
+      "id": "~jazz-cafe:events-plumm-plays-portishead-tickets-kfq9yx-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Plumm plays Portishead",
+      "url": "https://www.universe.com/events/plumm-plays-portishead-tickets-KFQ9YX?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-05",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Dance/Electronic/Trip Hop"
+      ],
+      "people": [
+        "plumm"
+      ],
+      "venueName": "Jazz Cafe"
     },
     {
       "id": "~blue-note-london:event-2300656bf2cd1bcc",
@@ -54303,6 +54600,27 @@
       "venueName": "Electric Ballroom"
     },
     {
+      "id": "~fox-and-firkin:events-hempolics-tickets-g0jv1l-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Hempolics",
+      "url": "https://www.universe.com/events/hempolics-tickets-G0JV1L?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-15",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/c/27e/458d1b62-6e4f-4ffd-8941-9ed303d8e27e_106041_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Reggae/Reggae"
+      ],
+      "people": [
+        "hempolics"
+      ],
+      "venueName": "Fox and Firkin"
+    },
+    {
       "id": "~jazz-cafe:events-orchestre-poly-rythmo-de-cotonou-tickets-gbxcrm-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -55230,6 +55548,27 @@
         "mamas-gun"
       ],
       "venueName": "Blue Note London"
+    },
+    {
+      "id": "~fox-and-firkin:events-zero-7-dj-set-tickets-5yd81l-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Zero 7 (DJ set)",
+      "url": "https://www.universe.com/events/zero-7-dj-set-tickets-5YD81L?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-23",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Dance/Electronic/Club Dance"
+      ],
+      "people": [
+        "zero-7"
+      ],
+      "venueName": "Fox and Firkin"
     },
     {
       "id": "~jazz-cafe:events-francois-k-tickets-cwzjq8-ref-ticketmaster",
