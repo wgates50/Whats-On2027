@@ -1298,7 +1298,8 @@
     "area": "Westminster",
     "website": "https://www.emmanuelcentre.com",
     "lat": 51.49646,
-    "lng": -0.12884
+    "lng": -0.12884,
+    "notes": "Probed 2026-12-25: no dated public listing found (mainly a hire venue); shows held there arrive via the ticketing aggregators when listed."
   },
   {
     "id": "bishopsgate-institute",
@@ -1937,7 +1938,9 @@
     "id": "at-sohoplace",
     "name": "@sohoplace",
     "aliases": [
-      "sohoplace"
+      "sohoplace",
+      "Soho Place",
+      "Soho Place London W1D 3BG"
     ],
     "kind": "theatre",
     "area": "Soho",
@@ -1986,7 +1989,8 @@
     "area": "Waterloo",
     "website": "https://thevaults.london",
     "lat": 51.50103,
-    "lng": -0.1142
+    "lng": -0.1142,
+    "notes": "Probed 2026-12-25: /whats-on is a Wix page (generated class names, show titles appear only as images; only month-range text like 'NOV 2026 - JAN 2027'), so no stable config. Revisit if it moves to text listings."
   },
   {
     "id": "coronet-theatre",
