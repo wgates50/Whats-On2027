@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:18:18.831Z",
+  "generatedAt": "2026-12-26T01:09:13.947Z",
   "events": [
     {
       "id": "bush-theatre:event-global-majority",
@@ -3062,24 +3062,6 @@
       "description": "Weaving together BSL, creative captioning, and a sweeping original score, Private Jones is a thrilling new musical about the journeys that transform us."
     },
     {
-      "id": "riverside-studios:live-next-to-the-apollo-43199121",
-      "venueId": "riverside-studios",
-      "sourceId": "skiddle",
-      "title": "Live Next To The Apollo",
-      "url": "https://www.skiddle.com/whats-on/London/RIVERSIDE-STUDIOS/Live-Next-To-The-Apollo/43199121/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-25",
-      "endDate": null,
-      "firstSeen": "2026-12-06",
-      "startTime": "19:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/0/7/6/2474904_d78ec8be_live-next-to-the-apollo.jpg",
-      "description": "Live Next To The Apollo is the celebrated premier stand-up comedy club which resides at the iconic Riverside Studios in Hammersmith.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
       "id": "aldwych-theatre:book-1hu76-sinatra-the-musical",
       "venueId": "aldwych-theatre",
       "sourceId": "ticketmaster",
@@ -3708,7 +3690,7 @@
       "startDate": "2026-12-26",
       "endDate": "2027-01-17",
       "firstSeen": "2026-11-06",
-      "image": "https://images.sadlerswells.com/uploads/2026/06/8429_54_CIND_Sadlers_WebImage_2700x1080px_v1_opt1-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/06/8429_54_CIND_Sadlers_WebImage_2700x1080px_v1_opt1-scaled.jpg?resize=15%2C15&gravity",
       "schedule": {
         "from": "2026-12-26",
         "times": [
@@ -5151,9 +5133,6 @@
       "startDate": "2026-12-28",
       "endDate": "2027-01-24",
       "firstSeen": "2026-11-02",
-      "genres": [
-        "Theatre"
-      ],
       "description": "The world premiere of a bold new play from one of the UK's leading playwrights, Timberlake Wertenbaker, written for the candlelit Sam Wanamaker Playhouse.",
       "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_TheAnimals.jpg?fit=1024%2C1024"
     },
@@ -5569,9 +5548,6 @@
       "startDate": "2026-12-30",
       "endDate": "2027-02-14",
       "firstSeen": "2026-11-02",
-      "genres": [
-        "Theatre"
-      ],
       "description": "Experience Shakespeare's epic thriller Julius Caesar in the intimate candlelit setting of the Sam Wanamaker Playhouse, directed by Joe Hill-Gibbins.",
       "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_JuliusCaesar.jpg?fit=1024%2C1024"
     },
@@ -6246,7 +6222,7 @@
       "endDate": null,
       "firstSeen": "2026-11-22",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36169.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36190.png",
       "description": "\"Logan Murray's courses in stand-up do more than teach comedy - his students discover themselves.\"- NEW STATESMAN Logan has taught Greg Davies, Rhod Gilbert, Josh Widdicombe, Andi Osho, Luisa Omielan, Diane Morgan, Joe Wilkinson, Laura Smith, Kayvan Novak, Ed Petrie, Ed Aczel,…"
     },
     {
@@ -6489,14 +6465,15 @@
       "category": "shows",
       "startDate": "2027-01-06",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "Union Chapel has towered over Upper Street in Islington since the 1870s and today thrives as an award-winning venue, homelessness project and a working radical church. On the tour, led by an expert Islington Guided Walks guide, you’ll see this architectural gem up close and…"
     },
     {
       "id": "barbican:event-london-symphony-orchestrasir-simon-rattle-1",
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "London Symphony Orchestra/Sir Simon Rattle",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-07",
@@ -6564,7 +6541,7 @@
       "endDate": null,
       "firstSeen": "2026-12-24",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36176.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36197.jpg",
       "description": "Now in its 10th year, Sketch Off! Is the country’s biggest – and only - competition for sketch groups, character and alternative acts currently performing in the UK as we search for the country's most exciting sketch writers & performers. The top qualifiers from heats in the…"
     },
     {
@@ -6661,7 +6638,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Free Friday Lunchtime Concert",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/free-friday-lunchtime-concert",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/free-friday-lunchtime-concert",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-08",
@@ -6676,7 +6653,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "The National Youth Orchestra: Zimmer & Tchaikovsky",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/the-national-youth-orchestra-zimmer-tchaikovsky",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-08",
@@ -7338,7 +7315,7 @@
       "endDate": null,
       "firstSeen": "2026-12-02",
       "startTime": "11:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36162.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36183.jpg",
       "description": "From Dame Edna Everage to Philomena Cunk, Character Comedy is a colourful world. It can include elements of stand-up, sketch, clown, improv and everything in between. Charlie Vero-Martin’s renowned Character Comedy Course guides you through all of these forms to help you create…"
     },
     {
@@ -7435,7 +7412,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "London Schools Symphony Orchestra: Symphonic Fusion",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/london-schools-symphony-orchestra-symphonic-fusion",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/london-schools-symphony-orchestra-symphonic-fusion",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-11",
@@ -7880,7 +7857,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "London Symphony Orchestra/John Adams",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/london-symphony-orchestrajohn-adams",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-13",
@@ -8555,6 +8532,34 @@
       "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-grimm/usr/images/exhibitions/main_image_override/387/anthony-cudahy_marley-s-dream-enteroliths-2026_ac26007.jpg"
     },
     {
+      "id": "headstone-manor-and-museum:15-collection-curiosities",
+      "venueId": "headstone-manor-and-museum",
+      "sourceId": "art-fund",
+      "title": "Collection Curiosities",
+      "url": "https://www.artfund.org/explore/exhibitions/2027/01/15/collection-curiosities",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2027-01-15",
+      "endDate": "2027-04-25",
+      "firstSeen": "2026-12-26",
+      "image": "https://d3ir5jsauc24hh.cloudfront.net/88e1fdb5-3a34-4e99-a2cf-30820aaa22f7/aea6f5db185349d3c01c957299760fb6-md.jpg",
+      "description": "Our collection stores contain weird and wonderful objects, some with odd uses and others that time has forgotten."
+    },
+    {
+      "id": "headstone-manor-and-museum:15-harrow-through-the-lens-of-george-kerley",
+      "venueId": "headstone-manor-and-museum",
+      "sourceId": "art-fund",
+      "title": "Harrow through the Lens of George Kerley",
+      "url": "https://www.artfund.org/explore/exhibitions/2027/01/15/harrow-through-the-lens-of-george-kerley",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2027-01-15",
+      "endDate": "2027-04-25",
+      "firstSeen": "2026-12-26",
+      "image": "https://d3ir5jsauc24hh.cloudfront.net/9fb9390b-703a-4c33-9c63-bbd27937ed8a/32cd17c0ca0429de566978e0dd8db6cd-md.jpg",
+      "description": "Step back onto the platforms of the Metropolitan Line through the photographs of local railway enthusiast George Kerley."
+    },
+    {
       "id": "ica:exhibitions-currents",
       "venueId": "ica",
       "sourceId": "ica",
@@ -8661,9 +8666,6 @@
       "startDate": "2027-01-15",
       "endDate": "2027-04-10",
       "firstSeen": "2026-11-02",
-      "genres": [
-        "Theatre"
-      ],
       "description": "The team behind 5-star Three Sisters reunite for Anton Chekhov's timeless story of ambition, ego and desire in the candlelit Sam Wanamaker Playhouse.",
       "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_The-Seagull.jpg?fit=1024%2C1024"
     },
@@ -8862,6 +8864,20 @@
       "people": [
         "the-guilty"
       ]
+    },
+    {
+      "id": "headstone-manor-and-museum:16-high-rise-rockabilly",
+      "venueId": "headstone-manor-and-museum",
+      "sourceId": "art-fund",
+      "title": "High Rise Rockabilly",
+      "url": "https://www.artfund.org/explore/exhibitions/2027/01/16/high-rise-rockabilly",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2027-01-16",
+      "endDate": "2027-04-17",
+      "firstSeen": "2026-12-26",
+      "image": "https://d3ir5jsauc24hh.cloudfront.net/98bacf17-f524-4336-a8bf-ee8fa1c2f1b8/21b1b70f16194f3195f03652218c4215-md.jpg",
+      "description": "North London’s Unlikely Rock ‘n’ Roll Renaissance"
     },
     {
       "id": "kate-macgarry:152-condo-hosting-galeria-stereo-warsaw-press-release-text",
@@ -9652,7 +9668,8 @@
       "category": "shows",
       "startDate": "2027-01-19",
       "endDate": null,
-      "firstSeen": "2026-11-17"
+      "firstSeen": "2026-11-17",
+      "description": "Rough Trade is very excited to present an outstore performance from Chvrches at Union Chapel, London. This unique event celebrates the release of their new album 'All The King's Men', released via Futures Music Group. This is a 16+ event (under 18s must be accompanied by an…"
     },
     {
       "id": "union-chapel:whats-on-chvrches-album-release-show-matinee",
@@ -9664,7 +9681,8 @@
       "category": "shows",
       "startDate": "2027-01-19",
       "endDate": null,
-      "firstSeen": "2026-11-21"
+      "firstSeen": "2026-11-21",
+      "description": "Rough Trade is very excited to present an outstore performance from Chvrches at Union Chapel, London. This unique event celebrates the release of their new album 'All The King's Men', released via Futures Music Group. This is a 16+ event (under 18s must be accompanied by an…"
     },
     {
       "id": "wiltons-music-hall:whats-on-paradise-lost",
@@ -9819,7 +9837,7 @@
       "endDate": null,
       "firstSeen": "2026-12-19",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36179.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36200.jpg",
       "description": "Examining our noble goals as 21st century feminists and our hypocrisies and insecurities that undermine those goals, The Guilty Feminist podcast has had a spectacular 180 million downloads since 2016. This is the show that proves you don’t have to be perfect to be a force for…"
     },
     {
@@ -9852,7 +9870,7 @@
       "startDate": "2027-01-20",
       "endDate": "2027-01-23",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/06/martha_graham_a-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/06/martha_graham_a-scaled.jpg?resize=15%2C15&gravity",
       "description": "Martha Graham Dance Company - Inner Landscape - Programme A - Sadler's Wells Theatre"
     },
     {
@@ -9866,7 +9884,7 @@
       "startDate": "2027-01-20",
       "endDate": "2027-01-23",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/06/LEAD-IMAGE_Gecko_KinRichard-Haughton_2700x1080-1.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/06/LEAD-IMAGE_Gecko_KinRichard-Haughton_2700x1080-1.jpg?resize=15%2C15&gravity",
       "description": "Gecko - Ķīn - Sadler's Wells East - Sadler's Wells"
     },
     {
@@ -10099,7 +10117,7 @@
       "endDate": null,
       "firstSeen": "2026-11-26",
       "startTime": "20:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36173.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36194.jpg",
       "description": "Why did you become you? When does this all start making sense? Where did I leave my phone charger? Rajiv Karia is answering all the big questions in a show about getting married, city life and whether he’s got what it takes to achieve his dream of being a brown uncle. As heard…"
     },
     {
@@ -10114,7 +10132,7 @@
       "endDate": null,
       "firstSeen": "2026-11-25",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36175.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36196.jpg",
       "description": "Gaz and Sam have performed in comedy festivals up and down the country, and Sam knows Gaz will NEVER let him down. Tonight unfortunately, Gaz is stuck in traffic. In a panic, Sam desperately attempts a two man show alone, using half sketches and audience members to get the job…"
     },
     {
@@ -10128,7 +10146,7 @@
       "startDate": "2027-01-21",
       "endDate": "2027-01-23",
       "firstSeen": "2026-11-13",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Pantomime-Snow-White-PwC--Andy-Cole-2700x1080-1-scaled.png?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Pantomime-Snow-White-PwC--Andy-Cole-2700x1080-1-scaled.png?resize=15%2C15&gravity",
       "description": "PwC Presents its Panto - Snow White - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -10405,6 +10423,20 @@
       "image": "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-grimm/usr/images/exhibitions/main_image_override/388/liza-jo-eilers_choked-and-portaled-2026_lje26001_detail-3.jpg"
     },
     {
+      "id": "museum-of-brands:22-torn-apart-a-radical-decade-in-west-london-1967-1977",
+      "venueId": "museum-of-brands",
+      "sourceId": "art-fund",
+      "title": "Torn Apart: A Radical Decade in West London, 1967-1977",
+      "url": "https://www.artfund.org/explore/exhibitions/2027/01/22/torn-apart-a-radical-decade-in-west-london-1967-1977",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2027-01-22",
+      "endDate": "2027-04-25",
+      "firstSeen": "2026-12-26",
+      "image": "https://d3ir5jsauc24hh.cloudfront.net/5bdbd172-97e5-4365-bc78-1aff420863ac/d6ce14731d9573dc7e1879f2894a831c-md.png",
+      "description": "Discover the countercultural communities of 1960s West London and the explosion of punk and post-punk a decade later"
+    },
+    {
       "id": "soho-theatre:events-neon-nights-january-with-ivo-graham",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
@@ -10526,7 +10558,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "ZIAD",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/ziad",
+      "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/ziad",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-23",
@@ -11149,7 +11181,8 @@
       "category": "shows",
       "startDate": "2027-01-24",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "The January Blues Festival celebrates it's 10th anniversary year with two special nights featuring legendary American blues harmonica player Charlie Musselwhite with American electric blues guitarist, singer, and songwriter Kirk Fletcher. For more than six decades, Charlie…"
     },
     {
       "id": "union-chapel:events-january-blues-charlie-musselwhite-kirk-fletcher-tickets-g02lk9-ref-ticket",
@@ -11320,7 +11353,8 @@
       "category": "shows",
       "startDate": "2027-01-25",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "The January Blues Festival celebrates it's 10th anniversary year with two special nights featuring legendary American blues harmonica player Charlie Musselwhite with American electric blues guitarist, singer, and songwriter Kirk Fletcher. For more than six decades, Charlie…"
     },
     {
       "id": "wiltons-music-hall:whats-on-wolf-country",
@@ -11432,7 +11466,7 @@
       "startDate": "2027-01-26",
       "endDate": "2027-01-27",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/03/tao_dance.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/03/tao_dance.jpg?resize=15%2C15&gravity",
       "description": "TAO Dance Theater / Tao Ye 13 & 14 - The Rose Prize 2027"
     },
     {
@@ -11483,7 +11517,8 @@
       "category": "shows",
       "startDate": "2027-01-26",
       "endDate": null,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "description": "BRITs Critics’ Choice Awards winners James Bay & Jack Garratt today announce an exclusive Independent Venue Week (IVW) co-headline tour for 2027, stopping at six independent venues across the UK. Billed as Together, Acoustic, the run sees the two long-time friends share a…"
     },
     {
       "id": "william-morris-gallery:event-an-introduction-to-earthly-paradise-january27",
@@ -11518,7 +11553,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Mon Laferte",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/mon-laferte",
+      "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/mon-laferte",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-27",
@@ -12546,7 +12581,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "An Evening with Josh Ritter (Solo)",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/an-evening-with-josh-ritter-solo",
+      "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/an-evening-with-josh-ritter-solo",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-30",
@@ -12727,7 +12762,7 @@
       "endDate": null,
       "firstSeen": "2026-12-25",
       "startTime": "20:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36163.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36184.png",
       "description": "Something funny is going on next doorA one-man comedy show about the couple next door. The perfect couple. Except… What were those noises coming through the wall this morning? And who was that knocking at their door in the middle of the night? And what were they really throwing…"
     },
     {
@@ -12742,7 +12777,7 @@
       "endDate": null,
       "firstSeen": "2026-12-03",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36171.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36192.jpg",
       "description": "Jeroen Hendrikse is a Dutch comedian known in London and the UK for his Instagram @Comedy_with_Content, or follow me for Humor with Inhold, about small moments of connection with a smile. After shows at Edinburgh Fringe, Dublin, Manchester Jeroen is back for Moments of…"
     },
     {
@@ -13155,7 +13190,8 @@
       "category": "shows",
       "startDate": "2027-01-31",
       "endDate": null,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "description": "Rough Trade is very excited to present an outstore performance from Amble at Union Chapel, London. This unique event celebrates the release of their new album 'Love and All it's Wares', released via Warner Bros. This is a 16+ event (under 18s must be accompanied by an adult)…"
     },
     {
       "id": "union-chapel:whats-on-amble-album-release-show-matinee",
@@ -13167,7 +13203,8 @@
       "category": "shows",
       "startDate": "2027-01-31",
       "endDate": null,
-      "firstSeen": "2026-12-02"
+      "firstSeen": "2026-12-02",
+      "description": "Rough Trade is very excited to present an outstore performance from Amble at Union Chapel, London. This unique event celebrates the release of their new album 'Love and All it's Wares', released via Warner Bros. This is a 16+ event (under 18s must be accompanied by an adult)…"
     },
     {
       "id": "arts-theatre:events-svn-album-launch-party",
@@ -13735,7 +13772,8 @@
       "category": "shows",
       "startDate": "2027-02-03",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "Union Chapel has towered over Upper Street in Islington since the 1870s and today thrives as an award-winning venue, homelessness project and a working radical church. On the tour, led by an expert Islington Guided Walks guide, you’ll see this architectural gem up close and…"
     },
     {
       "id": "barbican:event-marcel-khalife",
@@ -14255,7 +14293,7 @@
       "startDate": "2027-02-05",
       "endDate": "2027-02-06",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/03/davi_rose-prize.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/03/davi_rose-prize.jpg?resize=15%2C15&gravity&webp=1",
       "description": "Davi Pontes & Wallace Ferreira - Repertório N.3 - The Bloom Prize 2027"
     },
     {
@@ -14346,7 +14384,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Bess Atwell",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/bess-atwell",
+      "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/bess-atwell",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-02-06",
@@ -15161,7 +15199,8 @@
       "category": "shows",
       "startDate": "2027-02-08",
       "endDate": null,
-      "firstSeen": "2026-12-02"
+      "firstSeen": "2026-12-02",
+      "description": "BRITs Critics’ Choice Awards winners James Bay & Jack Garratt today announce an exclusive Independent Venue Week (IVW) co-headline tour for 2027, stopping at six independent venues across the UK. Billed as Together, Acoustic, the run sees the two long-time friends share a…"
     },
     {
       "id": "big-belly-comedy-southbank:events-tues-9th-feb-stand-up-comedy-show-big-belly-comedy-club-tickets-kvy8m2-re",
@@ -15210,6 +15249,20 @@
       "firstSeen": "2026-12-19",
       "image": "https://d3ir5jsauc24hh.cloudfront.net/250a0b5a-a44d-4b17-9246-6eabcb40150d/5763b9ea015e2259921d8ef6a6ef70d8-md.jpg",
       "description": "An exhibition of real stories and shared hope, created with Mind for Time to Talk Day."
+    },
+    {
+      "id": "headstone-manor-and-museum:09-rewriting-the-rooms-welcome-to-our-home",
+      "venueId": "headstone-manor-and-museum",
+      "sourceId": "art-fund",
+      "title": "Rewriting the Rooms: Welcome to Our Home",
+      "url": "https://www.artfund.org/explore/exhibitions/2027/02/09/rewriting-the-rooms-welcome-to-our-home",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2027-02-09",
+      "endDate": "2027-04-25",
+      "firstSeen": "2026-12-26",
+      "image": "https://d3ir5jsauc24hh.cloudfront.net/3da306b5-e482-4552-bc8d-7d0fe8288dd3/9915fe5d65037b3c42b20f061c9e26e3-md.jpg",
+      "description": "Every object has a story to tell, but whose stories are we telling?"
     },
     {
       "id": "pleasance-theatre:event-alison-spittle-ride-work-progress",
@@ -16907,7 +16960,8 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
-      ]
+      ],
+      "description": "The monthly spectacle at the stunning Union Chapel returns for a Valentine’s Day special! SARA PASCOE HENRY PAKER AMY GLEDHILL MICHAEL ODEWALE IVO GRAHAM Star of Last One Laughing, Live At The Apollo, QI and so much more, stand-up sensation Sara Pascoe headlines. Sara is…"
     },
     {
       "id": "big-belly-comedy-southbank:events-mon-15th-feb-stand-up-comedy-show-big-belly-comedy-club-tickets-65kpgw-re",
@@ -17313,7 +17367,8 @@
       "category": "shows",
       "startDate": "2027-02-17",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "With her wildly imaginative songwriting and strangely enchanting sound, Mollie Elizabeth has emerged as one of the most dazzling new voices in alternative pop. Originally from Washington’s Cascade Mountains, the 22-year-old singer/songwriter dreams up elaborately detailed…"
     },
     {
       "id": "big-belly-comedy-southbank:events-thurs-18th-feb-stand-up-comedy-show-big-belly-comedy-club-tickets-p7jn5g",
@@ -17816,7 +17871,8 @@
       "category": "shows",
       "startDate": "2027-02-19",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "Ten years after the release of his acclaimed debut album Lines, Charlie Cunningham returns to the record that introduced him to audiences around the world. The anniversary campaign begins with 'An Opening (With Strings)', a newly recorded interpretation captured at London's…"
     },
     {
       "id": "barbican:event-boy-blue-bb-frontline-battle",
@@ -17979,7 +18035,7 @@
       "endDate": null,
       "firstSeen": "2026-12-10",
       "startTime": "10:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36170.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36191.png",
       "description": "\"Logan Murray's courses in stand-up do more than teach comedy - his students discover themselves.’- NEW STATESMAN Logan has taught Greg Davies, Rhod Gilbert, Josh Widdecombe, Andi Osho, Luisa Omielan, Diane Morgan, Joe Wilkinson, Laura Smith, Kayvan Novak, Ed Petrie, Ed Aczel,…"
     },
     {
@@ -18254,7 +18310,8 @@
       "category": "shows",
       "startDate": "2027-02-21",
       "endDate": null,
-      "firstSeen": "2026-12-25"
+      "firstSeen": "2026-12-25",
+      "description": "Join Trio Tehran for a vibrant musical journey through the rich and diverse musical traditions of Iran. Trio Tehran will perform a selection of Iranian folk music, exploring the distinctive sounds and rhythms of Kurdish, Lori, and Khorasani traditions, alongside the beauty…"
     },
     {
       "id": "barbican:event-guildhall-school-lisola-disabitata-by-joseph-haydn",
@@ -18451,7 +18508,8 @@
       "category": "shows",
       "startDate": "2027-02-23",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "On February 23, the world's best-loved classicist Dame Mary Beard and the Guardian’s chief culture writer Charlotte Higgins join us at Union Chapel for a special live edition of Instant Classics, the podcast that brings the classical world into conversation with the present.…"
     },
     {
       "id": "big-belly-comedy-southbank:events-wed-24th-feb-stand-up-comedy-show-8-15-show-tickets-5qhr6v-ref-ticketmast",
@@ -18545,7 +18603,8 @@
       "category": "shows",
       "startDate": "2027-02-24",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "Yvette Murphy is Organist & Director of Music at St Saviour’s Church, Pimlico. A graduate of the University of Cambridge, Yvette read for a degree in Theology, Religion and Philosophy of Religion, receiving the Lightfoot Prize for Ecclesiastical History. She held the Organ…"
     },
     {
       "id": "big-belly-comedy-southbank:events-thu-25th-feb-comedy-cubed-with-farah-sharp-et-al-tickets-2mx16k-ref-ticke",
@@ -18666,7 +18725,7 @@
       "startDate": "2027-02-25",
       "endDate": "2027-02-28",
       "firstSeen": "2026-11-12",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Solo-by-Arturo-Brachetti-credit-Giorgio-Brachetti-2700x1080-1-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Solo-by-Arturo-Brachetti-credit-Giorgio-Brachetti-2700x1080-1-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "description": "Arturo Brachetti - SOLO - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -18700,7 +18759,7 @@
       "startDate": "2027-02-25",
       "endDate": "2027-02-27",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/08/LEAD-IMAGE-Brazilian-Perspectives-SPDC-2700-x-1080--Iari-Davies-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/08/LEAD-IMAGE-Brazilian-Perspectives-SPDC-2700-x-1080--Iari-Davies-scaled.jpg?resize=15%2C15&gravity",
       "description": "São Paulo Dance Company - Brazilian Perspectives - Sadler's Wells Theatre"
     },
     {
@@ -19725,7 +19784,8 @@
       ],
       "genres": [
         "Music/Country/Country"
-      ]
+      ],
+      "description": "Two of music’s most respected voices, Brandy Clark and Amy Grant, will join forces this spring for a special co-headline tour across Ireland and the U.K., with confirmed stops at Dublin’s National Concert Hall, London’s Union Chapel and Manchester’s RNCM, among others. Of the…"
     },
     {
       "id": "alexandra-palace:event-1f00654fe6e87702",
@@ -19811,7 +19871,8 @@
       "category": "shows",
       "startDate": "2027-03-03",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-11-02",
+      "description": "Experience an unforgettable evening of thrilling adventure – up on the big screen! The Banff Mountain Film Festival features a brand-new collection of short films filled with extreme journeys, untamed characters and captivating cinematography! Join the world’s top adventure…"
     },
     {
       "id": "barbican:event-witness",
@@ -19937,7 +19998,7 @@
       "startDate": "2027-03-04",
       "endDate": "2027-03-07",
       "firstSeen": "2026-11-12",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-WAKE_27_Uncropped_Hires_03_RuthMedjber-1-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-WAKE_27_Uncropped_Hires_03_RuthMedjber-1-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "description": "THISISPOPBABY - WAKE - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -20898,7 +20959,7 @@
       "endDate": null,
       "firstSeen": "2026-12-12",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36166.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36187.png",
       "description": "London, brace yourselves! A loud, lovable lesbian from Louisiana is coming your way. As seen on Hacks, The Mandalorian and The Righteous Gemstones, American comedian Jen Kober delivers outrageously funny stories with impeccable timing, infectious energy and a generous helping of…"
     },
     {
@@ -20912,7 +20973,7 @@
       "startDate": "2027-03-10",
       "endDate": "2027-03-27",
       "firstSeen": "2026-11-12",
-      "image": "https://images.sadlerswells.com/uploads/2026/11/MR-SW-onsale-1920x1080-1.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/11/MR-SW-onsale-1920x1080-1.jpg?resize=15%2C15&gravity&webp=1",
       "description": "Mythos: Ragnarök | Ed Gamester - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -21545,7 +21606,7 @@
       "endDate": null,
       "firstSeen": "2026-12-24",
       "startTime": "20:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36164.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36185.jpg",
       "description": "Having traded in the grey skies of England for the grey skies of northern Italy, Hannah is doing her best to blend in with the locals… Now she's popping home to London with her new stand-up hour, performed entirely in Italian. Strictly limited dates! Hannah Croft, comica inglese…"
     },
     {
@@ -24134,7 +24195,7 @@
       "startDate": "2027-04-01",
       "endDate": "2027-04-11",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE_ENB-My-First-Ballet-Cinderella_Zara-Picken_2700-x-1080-scaled_960x960_acf_cropped.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE_ENB-My-First-Ballet-Cinderella_Zara-Picken_2700-x-1080-scaled_960x960_acf_cropped.jpg?resize=15%2C15&gravity&webp=1",
       "description": "English National Ballet - My First Ballet: Cinderella - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -24827,7 +24888,7 @@
       "startDate": "2027-04-07",
       "endDate": "2027-04-17",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/Carmen-image-by-Jason-Bell-2700x1080-1-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/Carmen-image-by-Jason-Bell-2700x1080-1-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "description": "English National Ballet - Carmen - Sadler's Wells Theatre"
     },
     {
@@ -24876,7 +24937,7 @@
       "endDate": null,
       "firstSeen": "2026-12-18",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36161.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36182.png",
       "description": "Using a mix of stand-up and storytelling, Ballet Flats for Dinner tells the story of Bridget McGuire's life growing up with intrusive thoughts with harm, a form of OCD. From thinking she was pregnant at age 11, to wondering if she killed her friend's boyfriend at 25, to finally…"
     },
     {
@@ -30647,7 +30708,7 @@
       "endDate": null,
       "firstSeen": "2026-12-15",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36168.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36189.jpg",
       "description": "There are two sides to every story but Lindsey Santoro would very much prefer that you only heard hers. Lindsey invites you into her world of family life, questionable decisions and everyday situations that somehow get completely out of control. Armed with infectious warmth,…"
     },
     {
@@ -30935,17 +30996,18 @@
       "image": "https://white-cube.transforms.svdcdn.com/production/uploads/seo/white-cube.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1668027785&s=c6a1d0a195adb101d8678b6f09862d3e"
     },
     {
-      "id": "tate-modern:tate-modern-nalini-malani",
+      "id": "tate-modern:01-nalini-malani",
       "venueId": "tate-modern",
-      "sourceId": "tate-modern",
+      "sourceId": "art-fund",
       "title": "Nalini Malani",
-      "url": "https://www.tate.org.uk/whats-on/tate-modern/nalini-malani",
+      "url": "https://www.artfund.org/explore/exhibitions/2027/07/01/nalini-malani",
       "type": "exhibition",
       "category": "exhibitions",
       "startDate": "2027-07-01",
       "endDate": "2028-01-09",
       "firstSeen": "2026-11-02",
-      "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Malani_ISOVB_2_copy.width-600.jpg"
+      "image": "https://d3ir5jsauc24hh.cloudfront.net/4E90C2A1-52CD-42BD-88193E36227480F4/647bcd4a2e8cf9560d37d89f43b5b89d-md.jpg",
+      "description": "History, mythology and imagination converge in the immersive work of pioneering contemporary Indian artist Nalini Malani."
     },
     {
       "id": "royal-albert-hall:event-1f00654698eb20b8",
