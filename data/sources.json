@@ -1653,14 +1653,37 @@
     "adapter": {
       "type": "pages",
       "listUrls": [
+        "https://sohotheatre.com/dean-street/"
+      ],
+      "cards": {
+        "item": "a.card-link",
+        "dates": "span.date",
+        "title": "h3.card-title",
+        "venue": "span.card-tag"
+      }
+    },
+    "notes": "Dean Street listing (/dean-street/; /whats-on/ redirects there). venueFilter on the card tag keeps 'Soho' and 'Multiple venues' shows; Walthamstow ones belong to soho-theatre-walthamstow. Fixed 2026-12-26 (it was reading the Walthamstow page).",
+    "venueFilter": "Soho|Multiple"
+  },
+  {
+    "id": "soho-theatre-walthamstow",
+    "name": "Soho Theatre Walthamstow",
+    "enabled": true,
+    "venueId": "soho-theatre-walthamstow",
+    "venueFilter": "Walthamstow",
+    "adapter": {
+      "type": "pages",
+      "listUrls": [
         "https://sohotheatre.com/walthamstow/"
       ],
       "cards": {
         "item": "a.card-link",
-        "dates": "span.date"
+        "dates": "span.date",
+        "title": "h3.card-title",
+        "venue": "span.card-tag"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "Walthamstow listing; venueFilter on the card tag keeps Walthamstow-only shows ('Multiple venues' ones stay with soho-theatre). Added 2026-12-26."
   },
   {
     "id": "shakespeares-globe",
