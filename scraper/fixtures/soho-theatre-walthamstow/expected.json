@@ -1,0 +1,191 @@
+{
+  "sourceId": "soho-theatre-walthamstow",
+  "recordedAt": "2026-12-26",
+  "limits": {
+    "maxPages": 1,
+    "maxLinks": 4
+  },
+  "adapter": {
+    "type": "pages",
+    "listUrls": [
+      "https://sohotheatre.com/walthamstow/"
+    ],
+    "cards": {
+      "item": "a.card-link",
+      "dates": "span.date",
+      "title": "h3.card-title",
+      "venue": "span.card-tag"
+    }
+  },
+  "rawCount": 19,
+  "events": [
+    {
+      "id": "soho-theatre-walthamstow:events-the-nutcracker-and-the-mouse-king-tickets-family-theatre-soho-theatre",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "The Nutcracker and the Mouse King",
+      "url": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king-tickets-family-theatre-soho-theatre/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2025-12-27",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-bluebird-improv",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Bluebird Improv",
+      "url": "https://sohotheatre.com/events/bluebird-improv/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-comedians-for-rape-crisis",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Comedians for Rape Crisis",
+      "url": "https://sohotheatre.com/events/comedians-for-rape-crisis/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-14",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-biswa-kalyan-rath-2",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Biswa Kalyan Rath: An Evening of Laughter Before AI Takes Our Job",
+      "url": "https://sohotheatre.com/events/biswa-kalyan-rath-2/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-16",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-jack-rookes-good-grief",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Jack Rooke’s Good Grief",
+      "url": "https://sohotheatre.com/events/jack-rookes-good-grief/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-21",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-neon-nights-january-with-ivo-graham",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Neon Nights January With Ivo Graham",
+      "url": "https://sohotheatre.com/events/neon-nights-january-with-ivo-graham/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-22",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-elf-lyons-is-the-woman-on-the-edge",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Elf Lyons is The Woman on the Edge",
+      "url": "https://sohotheatre.com/events/elf-lyons-is-the-woman-on-the-edge/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-27",
+      "endDate": "2027-02-06",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-jon-ronson-things-fell-apart-season-3-live-and-exclusive",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Jon Ronson: Things Fell Apart LIVE",
+      "url": "https://sohotheatre.com/events/jon-ronson-things-fell-apart-season-3-live-and-exclusive/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-07",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-crosstalk",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Crosstalk",
+      "url": "https://sohotheatre.com/events/crosstalk/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-11",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-robby-hoffman-live-on-tour",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Robby Hoffman: Live On Tour",
+      "url": "https://sohotheatre.com/events/robby-hoffman-live-on-tour/",
+      "type": "tour",
+      "category": "shows",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-17",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-the-rosie-jones-foundation-presents-party-not-pity",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "The Rosie Jones Foundation presents: Party Not Pity!",
+      "url": "https://sohotheatre.com/events/the-rosie-jones-foundation-presents-party-not-pity/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-14",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-pierre-novellie-okay-one-more-then-bedtime-2",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Pierre Novellie",
+      "url": "https://sohotheatre.com/events/pierre-novellie-okay-one-more-then-bedtime-2/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-18",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-catherine-bohart-borrowing-trouble-2",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "Catherine Bohart: Borrowing Trouble",
+      "url": "https://sohotheatre.com/events/catherine-bohart-borrowing-trouble-2/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-19",
+      "endDate": null,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre-walthamstow:events-the-peter-serafinowicz-live-show",
+      "venueId": "soho-theatre-walthamstow",
+      "sourceId": "soho-theatre-walthamstow",
+      "title": "The Peter Serafinowicz Live Show",
+      "url": "https://sohotheatre.com/events/the-peter-serafinowicz-live-show/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-26",
+      "firstSeen": "2026-12-26"
+    }
+  ]
+}

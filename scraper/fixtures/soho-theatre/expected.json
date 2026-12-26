@@ -1,6 +1,6 @@
 {
   "sourceId": "soho-theatre",
-  "recordedAt": "2026-11-02",
+  "recordedAt": "2026-12-26",
   "limits": {
     "maxPages": 1,
     "maxLinks": 4
@@ -8,230 +8,208 @@
   "adapter": {
     "type": "pages",
     "listUrls": [
-      "https://sohotheatre.com/walthamstow/"
+      "https://sohotheatre.com/dean-street/"
     ],
     "cards": {
       "item": "a.card-link",
-      "dates": "span.date"
+      "dates": "span.date",
+      "title": "h3.card-title",
+      "venue": "span.card-tag"
     }
   },
-  "rawCount": 18,
+  "rawCount": 19,
   "events": [
     {
-      "id": "soho-theatre:events-stamptown-2",
+      "id": "soho-theatre:events-max-olesker-making-the-cut",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Stamptown",
-      "url": "https://sohotheatre.com/events/stamptown-2/",
+      "title": "Max Olesker: Making the Cut",
+      "url": "https://sohotheatre.com/events/max-olesker-making-the-cut/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-02",
-      "endDate": "2026-11-03",
-      "firstSeen": "2026-11-02"
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-23",
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-cody-dahler-the-state-of-this",
+      "id": "soho-theatre:events-alex-edelman-what-are-you-going-to-do-2",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Cody Dahler: The State of This!",
-      "url": "https://sohotheatre.com/events/cody-dahler-the-state-of-this/",
+      "title": "Alex Edelman: What Are You Going To Do",
+      "url": "https://sohotheatre.com/events/alex-edelman-what-are-you-going-to-do-2/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-16",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-16",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-andy-zaltzman-2026-the-certifiable-history",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Andy Zaltzman: 2026 – The Certifiable History",
+      "url": "https://sohotheatre.com/events/andy-zaltzman-2026-the-certifiable-history/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-harriet-richardson-creep",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Harriet Richardson: Creep",
+      "url": "https://sohotheatre.com/events/harriet-richardson-creep/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-04",
+      "endDate": "2027-05-14",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-gobby-girls-rage-appropriate",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Gobby Girls: Rage Appropriate",
+      "url": "https://sohotheatre.com/events/gobby-girls-rage-appropriate/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-ed-byrne-no-dramas-work-in-progress",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Ed Byrne: No Dramas (Work-in-Progress)",
+      "url": "https://sohotheatre.com/events/ed-byrne-no-dramas-work-in-progress/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-25",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-adi-parmar-sunny-boy",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Adi Parmar: Sunny Boy",
+      "url": "https://sohotheatre.com/events/adi-parmar-sunny-boy/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-eva-peroni-jungled",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Eva Peroni: Jungled",
+      "url": "https://sohotheatre.com/events/eva-peroni-jungled/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-08",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-larry-dean-hellbent",
+      "id": "soho-theatre:events-underground-monk-show-2",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Larry Dean: Hellbent",
-      "url": "https://sohotheatre.com/events/larry-dean-hellbent/",
+      "title": "Underground Monk Show",
+      "url": "https://sohotheatre.com/events/underground-monk-show-2/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-06",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-23",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-turn-your-fcking-phones-off",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Turn Your F*cking Phones Off",
+      "url": "https://sohotheatre.com/events/turn-your-fcking-phones-off/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-30",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "soho-theatre:events-alexander-bennett-all-it-takes",
+      "venueId": "soho-theatre",
+      "sourceId": "soho-theatre",
+      "title": "Alexander Bennett: All It Takes",
+      "url": "https://sohotheatre.com/events/alexander-bennett-all-it-takes/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-13",
       "endDate": null,
-      "firstSeen": "2026-11-02"
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-gasca-zurli",
+      "id": "soho-theatre:events-dan-schreiber-this-changes-everything",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Gasca Zurli",
-      "url": "https://sohotheatre.com/events/gasca-zurli/",
+      "title": "Dan Schreiber: This Changes Everything",
+      "url": "https://sohotheatre.com/events/dan-schreiber-this-changes-everything/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-07",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-16",
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-emma-doran-emmaculate",
+      "id": "soho-theatre:events-amelia-hamilton-moral-support",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Emma Doran: Emmaculate",
-      "url": "https://sohotheatre.com/events/emma-doran-emmaculate/",
+      "title": "Amelia Hamilton: Moral Support",
+      "url": "https://sohotheatre.com/events/amelia-hamilton-moral-support/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-07",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-16",
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-gothamchess-the-gothamchess-europe-tour-2026",
+      "id": "soho-theatre:events-rupi-kaur-uncut-a-residency",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "GothamChess: The GothamChess Europe Tour 2026",
-      "url": "https://sohotheatre.com/events/gothamchess-the-gothamchess-europe-tour-2026/",
+      "title": "Rupi Kaur: Uncut – A Residency",
+      "url": "https://sohotheatre.com/events/rupi-kaur-uncut-a-residency/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-10",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-30",
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-jen-brister-reactive",
+      "id": "soho-theatre:events-marty-gleeson-dog-ear",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Jen Brister: Reactive",
-      "url": "https://sohotheatre.com/events/jen-brister-reactive/",
+      "title": "Marty Gleeson: Dog Ear",
+      "url": "https://sohotheatre.com/events/marty-gleeson-dog-ear/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-11",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-23",
+      "firstSeen": "2026-12-26"
     },
     {
-      "id": "soho-theatre:events-daniel-foxx-how-lovely",
+      "id": "soho-theatre:events-casey-filips-what-a-character",
       "venueId": "soho-theatre",
       "sourceId": "soho-theatre",
-      "title": "Daniel Foxx: How Lovely.",
-      "url": "https://sohotheatre.com/events/daniel-foxx-how-lovely/",
+      "title": "Casey Filips: What a Character",
+      "url": "https://sohotheatre.com/events/casey-filips-what-a-character/",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-11-13",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-taylor-mac-holiday-sauce",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Taylor Mac: Holiday Sauce",
-      "url": "https://sohotheatre.com/events/taylor-mac-holiday-sauce/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-nayab-midha-rajkumari",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Nayab Midha: Rajkumari",
-      "url": "https://sohotheatre.com/events/nayab-midha-rajkumari/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-21",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-jonny-woos-unroyal-variety-2",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Jonny Woo’s Un-Royal Variety",
-      "url": "https://sohotheatre.com/events/jonny-woos-unroyal-variety-2/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-28",
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-the-nutcracker-and-the-mouse-king",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "The Nutcracker and the Mouse King",
-      "url": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2025-12-22",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-nobuyuki-tsujii-philharmonia-chamber-players",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Nobuyuki Tsujii & Philharmonia Chamber Players",
-      "url": "https://sohotheatre.com/events/nobuyuki-tsujii-philharmonia-chamber-players/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-15",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-phil-wang-uh-oh",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Phil Wang: UH OH",
-      "url": "https://sohotheatre.com/events/phil-wang-uh-oh/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-09-24",
-      "endDate": "2026-11-18",
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-paddy-young-will-sir-be-laughing-alone",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Paddy Young: Will Sir Be Laughing Alone?",
-      "url": "https://sohotheatre.com/events/paddy-young-will-sir-be-laughing-alone/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-19",
-      "endDate": "2026-11-20",
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-neon-nights-november-with-michelle-de-swarte",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Neon Nights November With Michelle De Swarte",
-      "url": "https://sohotheatre.com/events/neon-nights-november-with-michelle-de-swarte/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-21",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-walthamstows-international-mens-day",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Walthamstow’s International Men’s Day",
-      "url": "https://sohotheatre.com/events/walthamstows-international-mens-day/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-22",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "soho-theatre:events-luxury-live",
-      "venueId": "soho-theatre",
-      "sourceId": "soho-theatre",
-      "title": "Luxury Live",
-      "url": "https://sohotheatre.com/events/luxury-live/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-11-22",
-      "endDate": null,
-      "firstSeen": "2026-11-02"
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-19",
+      "firstSeen": "2026-12-26"
     }
   ]
 }
