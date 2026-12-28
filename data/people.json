@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:43:10.984Z",
+  "generatedAt": "2026-12-28T01:03:22.033Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -2368,20 +2368,6 @@
         "Music/Rock/Pop",
         "Music/Rock",
         "Music/Blues"
-      ]
-    },
-    {
-      "id": "bandage",
-      "name": "BANDAGE",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/bandage.theband/"
-      },
-      "tm": [
-        "K8vZ917-OYV"
-      ],
-      "genres": [
-        "Music/Rock/Hard Rock"
       ]
     },
     {
@@ -6652,17 +6638,6 @@
       ],
       "genres": [
         "Music/Rock/Hard Rock"
-      ]
-    },
-    {
-      "id": "curtis-walker",
-      "name": "Curtis Walker",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ9172VfV"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -11539,23 +11514,6 @@
       ]
     },
     {
-      "id": "georgia-cecile",
-      "name": "Georgia Cécile",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.georgiacecile.com/",
-        "spotify": "https://open.spotify.com/artist/0KjGICUAvAWs6qev5iovJa",
-        "instagram": "https://www.instagram.com/georgia.cecile",
-        "youtube": "https://www.youtube.com/c/georgiacecileofficial"
-      },
-      "tm": [
-        "K8vZ917jD-7"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "getdown-services",
       "name": "Getdown Services",
       "kind": "music",
@@ -11795,17 +11753,6 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Dance Pop"
-      ]
-    },
-    {
-      "id": "global-soul-takeover",
-      "name": "Global Soul Takeover",
-      "kind": "music",
-      "tm": [
-        "K8vZ917L-tV"
-      ],
-      "genres": [
-        "Music/R&B/Soul"
       ]
     },
     {
@@ -25502,14 +25449,6 @@
       ]
     },
     {
-      "id": "rollin-stoned",
-      "name": "Rollin Stoned",
-      "kind": "music",
-      "genres": [
-        "Music/Covers Band/Tribute Act"
-      ]
-    },
-    {
       "id": "rom-1",
       "name": "ROM-1",
       "kind": "music",
@@ -28957,17 +28896,6 @@
       ],
       "genres": [
         "Music/World/Sudan"
-      ]
-    },
-    {
-      "id": "sunday-soul-sessions",
-      "name": "Sunday Soul Sessions",
-      "kind": "music",
-      "tm": [
-        "K8vZ917Ld-7"
-      ],
-      "genres": [
-        "Music/R&B/Soul"
       ]
     },
     {
@@ -32519,17 +32447,6 @@
       ]
     },
     {
-      "id": "this-is-lovers-rock",
-      "name": "This Is Lovers Rock",
-      "kind": "music",
-      "tm": [
-        "K8vZ917-AK0"
-      ],
-      "genres": [
-        "Music/Reggae/Reggae"
-      ]
-    },
-    {
       "id": "this-is-the-kit",
       "name": "This Is the Kit",
       "kind": "music",
@@ -35341,17 +35258,17 @@
       "venueId": "",
       "sourceId": "ticketmaster",
       "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-K8T&date=2026-12-27&time=1.00PM",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-K9L&date=2026-12-28&time=3.00PM",
       "type": "concert",
       "category": "shows",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "endDate": "2027-08-30",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-27",
+        "from": "2026-12-28",
         "times": [],
-        "days": "1111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
+        "days": "111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
       },
       "genres": [
         "Music/Pop/Electro Pop"
@@ -35360,258 +35277,6 @@
         "abba-voyage"
       ],
       "venueName": "ABBA Arena"
-    },
-    {
-      "id": "~blue-note-london:event-23006542aea20fcf",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Georgia Cécile's End-Of-Year Party",
-      "url": "https://www.ticketmaster.co.uk/georgia-ceciles-endofyear-party-london-27-12-2026/event/23006542AEA20FCF",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-12-27",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/e/7e8/f42768cf-9226-4823-93c4-d59a43c8d7e8_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Doors open at 5pm, two hours before the event starts",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "georgia-cecile"
-      ],
-      "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-sunday-lunch-london-community-gospel-choir-tickets-pmq9ry-ref-ticketmaste",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Sunday Lunch | London Community Gospel Choir",
-      "url": "https://www.universe.com/events/sunday-lunch-london-community-gospel-choir-tickets-PMQ9RY?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-12-17",
-      "startTime": "13:00",
-      "image": "https://s1.ticketm.net/dam/c/f6d/6f417e97-2981-4605-a837-a307d33e3f6d_105491_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Religious/Gospel"
-      ],
-      "people": [
-        "london-community-gospel-choir"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-sunday-soul-sessions-tickets-mfyd9n-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Sunday Soul Sessions",
-      "url": "https://www.universe.com/events/sunday-soul-sessions-tickets-MFYD9N?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-12-21",
-      "startTime": "12:30",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "sunday-soul-sessions"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~jazz-cafe:events-this-is-lovers-rock-tickets-h2lyx6-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "This is Lovers Rock",
-      "url": "https://www.universe.com/events/this-is-lovers-rock-tickets-H2LYX6?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/c/03e/e15ef00f-2c87-4421-ae61-d740851a703e_105891_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Miscellaneous"
-      ],
-      "people": [
-        "this-is-lovers-rock"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-rampage-tickets-y8vxbz-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Rampage",
-      "url": "https://www.universe.com/events/rampage-tickets-Y8VXBZ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-11-20",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Hard Rock"
-      ],
-      "people": [
-        "bandage",
-        "rampage"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~soul-mama-islington:events-global-soul-vinyl-takeover-tickets-ck3x6n-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Global Soul Vinyl Takeover",
-      "url": "https://www.universe.com/events/global-soul-vinyl-takeover-tickets-CK3X6N?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "12:00",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "global-soul-takeover"
-      ],
-      "venueName": "Soul Mama Islington"
-    },
-    {
-      "id": "~the-boom-boom-club:the-rollin-stoned-42806997",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "The Rollin' Stoned",
-      "url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/The-Rollin-Stoned/42806997/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/6/3/6/2352225_808549d3_the-rollin-stoned.jpg",
-      "description": "\"...probably more authentic than the Stones themselves would be inclined to muster\" - The Times",
-      "price": "paid",
-      "genres": [
-        "Music/Covers Band/Tribute Act"
-      ],
-      "people": [
-        "rollin-stoned"
-      ],
-      "venueName": "The Boom Boom Club"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2C&date=2026-12-27&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-27",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "3333103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24E&date=2026-12-27&time=4.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": "2027-12-26",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-27",
-        "times": [],
-        "days": "10111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111101"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
-    },
-    {
-      "id": "~the-top-secret-comedy-club-23-kingsway:ciyaal-fish-chips-the-somali-comedy-night-in-london-43221646",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "Ciyaal Fish & Chips : The Somali Comedy Night in London",
-      "url": "https://www.skiddle.com/whats-on/London/The-Top-Secret-Comedy-Club-%2823-Kingsway%29/Ciyaal-Fish--Chips--The-Somali-Comedy-Night-in-London/43221646/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-11-26",
-      "startTime": "20:15",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/9/0/e/2477392_af74c1b7_ciyaal-fish-chips-the-somali-comedy-night-in-london.jpg",
-      "description": "Join us at CIYAAL FISH & CHIPS - a comedy night showcasing some of the funniest Somali voices on the UK comedy circuit",
-      "genres": [
-        "Comedy"
-      ],
-      "people": [
-        "nabil-abdul-rashid",
-        "nabil-abdulrashid"
-      ],
-      "venueName": "The Top Secret Comedy Club (23 Kingsway)"
-    },
-    {
-      "id": "~the-top-secret-comedy-club:events-cobo-comedy-shutdown-end-of-year-special-tickets-dxryq6-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "COBO: Comedy Shutdown – End of Year Special",
-      "url": "https://www.universe.com/events/cobo-comedy-shutdown-end-of-year-special-tickets-DXRYQ6?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-27",
-      "endDate": null,
-      "firstSeen": "2026-11-24",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "shabbz-kariem",
-        "curtis-walker",
-        "nancy-macdonald",
-        "nabil-abdulrashid",
-        "diesel"
-      ],
-      "venueName": "The Top-Secret Comedy Club"
     },
     {
       "id": "~allianz-stadium-twickenham:index-2377-utm-source-ticketmasterandutm-medium-shell-eventandutm-campaign-cl-ha",
@@ -35703,6 +35368,34 @@
       "venueName": "New Cross Inn"
     },
     {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2E&date=2026-12-28&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-28",
+        "times": [
+          "12:45",
+          "18:45"
+        ],
+        "days": "333103"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
+    },
+    {
       "id": "~vortex-jazz-club:events-john-etheridge-and-vimala-rowe-tickets-h0g3sj-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35787,6 +35480,31 @@
         "motorwrecked"
       ],
       "venueName": "New Cross Inn"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24H&date=2026-12-29&time=7.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-12-26",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [],
+        "days": "111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111101"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
     },
     {
       "id": "~boisdale-canary-wharf:events-the-sound-of-tina-tickets-fp4y0t-ref-ticketmaster",
@@ -51453,7 +51171,7 @@
       "endDate": null,
       "firstSeen": "2026-12-25",
       "startTime": "19:30",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/5/a/9/2499018_8a06f9ef_wyse-the-hope-and-anchor-london.jpg",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/5/a/9/2499018_29415571_wyse-the-hope-and-anchor-london.jpg",
       "description": "Join Wyse in London for an intimate evening of emotion-packed alternative rock. For fans of The Cranberries, Portishead and Björk.",
       "genres": [
         "Music/Rock",
