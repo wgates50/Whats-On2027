@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:03:22.033Z",
+  "generatedAt": "2026-12-29T03:41:36.677Z",
   "events": [
     {
       "id": "bush-theatre:event-global-majority",
@@ -85,6 +85,13 @@
       "endDate": "2027-04-10",
       "firstSeen": "2026-11-02",
       "image": "https://images.lightroom.uk/uploads/2026/02/DB_StaticButtons11_1920x1080-1.jpg?resize=16%2C10&gravity",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "12:30"
+        ],
+        "days": "1000000111111"
+      },
       "people": [
         "david-bowie-youre-not-alone"
       ],
@@ -106,11 +113,11 @@
       "firstSeen": "2026-11-02",
       "image": "https://images.lightroom.uk/uploads/2026/03/LTL_StaticButtons_ImageUpdate10_1920x1080.jpeg?resize=16%2C10&gravity",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "10:00"
         ],
-        "days": "11110111"
+        "days": "1110111"
       },
       "people": [
         "larger-than-life-starring-wallace-and-gromit-shaun-and-more"
@@ -233,6 +240,20 @@
       "firstSeen": "2026-12-28",
       "ongoing": true,
       "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/members_open28_y6v9T3x.width-600.jpg"
+    },
+    {
+      "id": "tate-modern:tate-modern-10-minute-talks",
+      "venueId": "tate-modern",
+      "sourceId": "tate-modern",
+      "title": "Tate Modern 10 minute talks",
+      "url": "https://www.tate.org.uk/whats-on/tate-modern/10-minute-talks",
+      "type": "talk",
+      "category": "art-events",
+      "startDate": null,
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "ongoing": true,
+      "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/10_min_talk_TM_Kathy_Maniura.width-600.png"
     },
     {
       "id": "v-and-a-east-museum:a5lglrn1ow-amulets-2026-2027",
@@ -670,7 +691,7 @@
       "url": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king-tickets-family-theatre-soho-theatre/",
       "type": "show",
       "category": "shows",
-      "startDate": "2025-12-28",
+      "startDate": "2025-12-29",
       "endDate": "2027-01-03",
       "firstSeen": "2026-11-02",
       "description": "Book Little Bulb’s family Christmas show, The Nutcracker and the Mouse King, at Soho Theatre Walthamstow, 22 December 2026 to 3 January 2027. Ages 4+.",
@@ -1935,12 +1956,12 @@
       "endDate": "2027-01-23",
       "firstSeen": "2026-11-02",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "14:30",
           "19:45"
         ],
-        "days": "233103022232302223230222323"
+        "days": "33103022232302223230222323"
       },
       "people": [
         "hamlet-hail-to-the-thief"
@@ -2238,14 +2259,14 @@
       "endDate": "2027-01-03",
       "firstSeen": "2026-11-02",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "13:30",
           "14:00",
           "17:30",
           "18:00"
         ],
-        "days": "25a20a5"
+        "days": "5a20a5"
       },
       "people": [
         "cinderella"
@@ -2878,12 +2899,12 @@
       "firstSeen": "2026-11-02",
       "image": "https://system.spektrix.com/bloomsburytheatre/files/c92387f1-5edc-4f68-803b-4c2019952292.jpg",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "10:30",
           "13:00"
         ],
-        "days": "3330033"
+        "days": "330033"
       },
       "people": [
         "stick-man-live-on-stage"
@@ -3048,24 +3069,24 @@
       "description": "Weaving together BSL, creative captioning, and a sweeping original score, Private Jones is a thrilling new musical about the journeys that transform us."
     },
     {
-      "id": "adelphi-theatre:event-z3r9uzkbzl4zef7a5zdq",
+      "id": "adelphi-theatre:event-z3r9uzkbzl4zef7a5zdg",
       "venueId": "adelphi-theatre",
       "sourceId": "ticketmaster",
       "title": "Florian Henckel von Donnersmarck’s The Lives of Others",
-      "url": "https://www.ticketmaster.co.uk/florian-henckel-von-donnersmarcks-the-lives-london-28-12-2026/event/Z3r9uZKbZL4Zef7a5ZdQ",
+      "url": "https://www.ticketmaster.co.uk/florian-henckel-von-donnersmarcks-the-lives-london-29-12-2026/event/Z3r9uZKbZL4Zef7a5ZdG",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "2027-01-09",
       "firstSeen": "2026-11-06",
       "image": "https://s1.ticketm.net/dam/a/5ad/0401aa9f-1101-41d7-a8d9-c09be37e85ad_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "14:30",
           "19:30"
         ],
-        "days": "3231030232223"
+        "days": "231030232223"
       },
       "genres": [
         "Arts & Theatre/Theatre/Drama"
@@ -3079,20 +3100,20 @@
       "venueId": "aldwych-theatre",
       "sourceId": "ticketmaster",
       "title": "Sinatra the Musical",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HU76-sinatra-the-musical/#perf=1HU76-6H&date=2026-12-28&time=7.30PM",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HU76-sinatra-the-musical/#perf=1HU76-6I&date=2026-12-29&time=2.30PM",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "2027-04-10",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/d96/7d3dcff2-64ba-4a2f-b0a5-efbe8a89cd96_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "14:30",
           "19:30"
         ],
-        "days": "23212300323230032323003232300323230032323003232300323230032323003232300323230032323003232300323230032323"
+        "days": "3212300323230032323003232300323230032323003232300323230032323003232300323230032323003232300323230032323"
       },
       "genres": [
         "Arts & Theatre/Theatre/Musical"
@@ -3102,1289 +3123,32 @@
       ]
     },
     {
-      "id": "ambassadors-theatre:event-z3r9uzkbzl4ze3lo-zaf",
+      "id": "ambassadors-theatre:event-z3r9uzkbzl4ze3lo-za4",
       "venueId": "ambassadors-theatre",
       "sourceId": "ticketmaster",
       "title": "Paranormal Activity",
-      "url": "https://www.ticketmaster.co.uk/paranormal-activity-london-28-12-2026/event/Z3r9uZKbZL4Ze3Lo-ZAf",
+      "url": "https://www.ticketmaster.co.uk/paranormal-activity-london-29-12-2026/event/Z3r9uZKbZL4Ze3Lo-ZA4",
       "type": "show",
       "category": "shows",
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "2027-06-05",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/262/2d4df419-0d56-4476-8907-219db1ed8262_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [
           "14:00",
           "14:30",
           "19:00",
           "19:30"
         ],
-        "days": "8aa50a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a"
+        "days": "aa50a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a0888a8a"
       },
       "genres": [
         "Arts & Theatre/Theatre/Drama"
       ],
       "people": [
         "paranormal-activity"
-      ]
-    },
-    {
-      "id": "apollo-theatre:event-zor9uzkbzl4zef57oz3",
-      "venueId": "apollo-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Potted Panto",
-      "url": "https://www.ticketmaster.co.uk/potted-panto-london-28-12-2026/event/Zor9uZKbZL4Zef57oZ3",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/179/b34ebb43-8b74-4193-b8c5-cc792e263179_1813311_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:00",
-          "15:00",
-          "19:00",
-          "19:30"
-        ],
-        "days": "6110608"
-      },
-      "genres": [
-        "Arts & Theatre/Circus & Specialty Acts/Pantomime"
-      ],
-      "people": [
-        "potted-panto"
-      ]
-    },
-    {
-      "id": "apollo-victoria-theatre:book-1du1l-apollo-victoria-london-wicked",
-      "venueId": "apollo-victoria-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Wicked",
-      "url": "https://theatre.ticketmaster.co.uk/book/1DU1L-apollo-victoria-london-wicked/#perf=1DU1L-55N&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-12-11",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/782/f34f4ed8-6150-49aa-b845-eb7009bf3782_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "19:30"
-        ],
-        "days": "2330231003000022322302232230223223022322302232230223323022322302232230223223022322302232230223323022322302232230223223022322302232230223223022322302232230223203022132300232231023223102322310232231021323102322310232231023323102322310233231023223102322310232230223223022322302232230223223022322302232230113313022322302232030223223022322302232230223223"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "wicked-london"
-      ]
-    },
-    {
-      "id": "barbican:event-the-best-of-john-williams",
-      "venueId": "barbican",
-      "sourceId": "barbican",
-      "title": "The Best of John Williams",
-      "url": "https://www.barbican.org.uk/whats-on/2026/event/the-best-of-john-williams",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-12-10",
-      "startTime": "19:30",
-      "description": "Experience the power and magic of the movies with a thrilling concert event and an epic night of iconic film music.",
-      "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/BAR25%201500x800_JW.jpg.avif?itok=WwthnXLT"
-    },
-    {
-      "id": "big-belly-comedy-southbank:events-mon-28th-dec-real-deal-comedy-jam-live-show-tickets-57wqzk-ref-ticketmast",
-      "venueId": "big-belly-comedy-southbank",
-      "sourceId": "ticketmaster",
-      "title": "Mon 28th Dec - Real Deal Comedy Jam Live show",
-      "url": "https://www.universe.com/events/mon-28th-dec-real-deal-comedy-jam-live-show-tickets-57WQZK?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-06",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/5a8/abfda10a-7359-4573-8393-accd023cb5a8_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "reg-thomas",
-        "big-belly-comedy-club"
-      ]
-    },
-    {
-      "id": "big-belly-comedy-southbank:events-mon-28th-dec-stand-up-comedy-show-big-belly-comedy-club-tickets-w71gbs-re",
-      "venueId": "big-belly-comedy-southbank",
-      "sourceId": "ticketmaster",
-      "title": "Mon 28th Dec - Stand Up Comedy Show - Big Belly Comedy Club",
-      "url": "https://www.universe.com/events/mon-28th-dec-stand-up-comedy-show-big-belly-comedy-club-tickets-W71GBS?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-06",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "big-belly-comedy-club",
-        "big-belly-stand-up-comedy-show"
-      ]
-    },
-    {
-      "id": "bridge-theatre:musical-pride-tickets",
-      "venueId": "bridge-theatre",
-      "sourceId": "bridge-theatre",
-      "title": "Pride The Musical",
-      "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-05-08",
-      "firstSeen": "2026-11-02",
-      "image": "https://images.ctfassets.net/le9bkneeoxws/2uMixMk8D9evb2EhTl4fnW/1acca5e02bfe7382bac86d451a1c7bd5/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1080x1080__1_.jpg?w=2048&fm=webp&q=75",
-      "description": "Pride - A new musical based on an incredible true story"
-    },
-    {
-      "id": "dominion-theatre:book-1fwne-the-devil-wears-prada",
-      "venueId": "dominion-theatre",
-      "sourceId": "ticketmaster",
-      "title": "The Devil Wears Prada",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FWNE-the-devil-wears-prada/#perf=1FWNE-25A&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-09-25",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/15c/46660588-0a38-4183-931b-7fdaa9bc115c_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "17:00",
-          "19:30"
-        ],
-        "days": "45510524054450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504450450445445044544504454450445445044544504454450445445044544504454450445445"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "the-devil-wears-prada-london"
-      ]
-    },
-    {
-      "id": "empress-museum:book-1gpnu-come-alive",
-      "venueId": "empress-museum",
-      "sourceId": "ticketmaster",
-      "title": "Come Alive! The Greatest Showman Circus Spectacular",
-      "url": "https://theatre.ticketmaster.co.uk/book/1GPNU-come-alive/#perf=1GPNU-237&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-08-29",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/52f/58c9a7e4-8a9f-4d9e-8f68-9d448df0852f_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:30",
-          "14:30",
-          "15:30",
-          "18:30",
-          "19:30",
-          "20:30"
-        ],
-        "days": "gii00i200ggii200ggii200ggii200ggii200ggii200ggii200i2ii200ggii200ggii200ggii200ggii200g2giA002i2ii002i2i200ggii200ggii200gi2i900ggii200ggii200ggii200ggii200i2ii200ggii200ggii200igii200ggii200ggii200ggii200i2ii200i22i200i2ii200g2ii200g2ii200i2ii2"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "come-alive-the-greatest-showman-circus-spectacular"
-      ]
-    },
-    {
-      "id": "gielgud-theatre:book-1h4kn-oliver",
-      "venueId": "gielgud-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Oliver!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H4KN-oliver/#perf=1H4KN-22Q&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-12-27",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/932/2dbb9ff7-7168-47a1-b329-59764f35c932_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "13:30",
-          "14:30",
-          "15:30",
-          "19:00",
-          "19:30"
-        ],
-        "days": "wAA10A40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA80gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40g4AwA40g4AwA40g4AwA40g4AwA40g4AwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA20gAwwA40gAwwA40g4wwA40gAwwA40gAwwA40gAwwA40gAAwA04wAA100w"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "oliver-touring"
-      ]
-    },
-    {
-      "id": "harold-pinter-theatre:event-zor9uzkbzl4ze3x4uzc",
-      "venueId": "harold-pinter-theatre",
-      "sourceId": "ticketmaster",
-      "title": "The Cherry Orchard",
-      "url": "https://www.ticketmaster.co.uk/the-cherry-orchard-london-28-12-2026/event/Zor9uZKbZL4Ze3x4uZC",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-09",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/23b/27fa03dc-ea2e-41eb-9a7c-d279b21fc23b_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "19:30"
-        ],
-        "days": "2230030223223"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Drama"
-      ],
-      "people": [
-        "the-cherry-orchard"
-      ]
-    },
-    {
-      "id": "judi-dench-theatre:book-1hmdj-avenue-q",
-      "venueId": "judi-dench-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Avenue Q",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HMDJ-avenue-q/#perf=1HMDJ-8Z&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-06",
-      "image": "https://s1.ticketm.net/dam/a/8a6/9e4839cf-ab9f-41f3-9ce3-4c7cd05b48a6_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "15:00",
-          "19:30"
-        ],
-        "days": "4551052"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "avenue-q"
-      ]
-    },
-    {
-      "id": "kings-head-theatre:dick-whittington-and-his-cat-adult-tickets-43354552",
-      "venueId": "kings-head-theatre",
-      "sourceId": "skiddle",
-      "title": "Dick Whittington And His Cat - Adult Tickets",
-      "url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Adult-Tickets/43354552/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-12-06",
-      "startTime": "19:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/a/e/c/2492014_1796967995_dick-whittington-and-his-cat--adult-tickets.jpg",
-      "description": "Adults-only panto returns for a third year, with Dick Whittington’s naughty adventure and a special guest star.",
-      "price": "paid",
-      "genres": [
-        "Theatre"
-      ]
-    },
-    {
-      "id": "kings-head-theatre:dick-whittington-and-his-cat-family-tickets-42815274",
-      "venueId": "kings-head-theatre",
-      "sourceId": "skiddle",
-      "title": "Dick Whittington And His Cat - Family Tickets",
-      "url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Family-Tickets/42815274/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-12-25",
-      "startTime": "12:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/9/a/7/2353739_1790688291_dick-whittington-and-his-cat--family-tickets.jpg",
-      "price": "paid",
-      "genres": [
-        "Theatre"
-      ]
-    },
-    {
-      "id": "leicester-square-theatre:show-sht-faced-showtime-a-pissedmas-carol",
-      "venueId": "leicester-square-theatre",
-      "sourceId": "leicester-square-theatre",
-      "title": "Sh!t-faced Showtime®: A Pissedmas Carol",
-      "url": "https://www.leicestersquaretheatre.com/show/sht-faced-showtime-a-pissedmas-carol/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-09",
-      "firstSeen": "2026-11-19",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "19:00"
-        ],
-        "days": "111001100011"
-      },
-      "people": [
-        "sh-t-faced-showtime-a-pissedmas-carol"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "description": "Stumbling and slurring their way back to Leicester Square Theatre for a triumphantly tipsy seventh year, the boozed-up boffins at Sh!t-faced Showtime&reg; cordially invite you to witness Dickens’ classic tale of miserly old Scrooge visited by three spirits to learn the true…",
-      "image": "https://www.leicestersquaretheatre.com/wp-content/uploads/2026/12/sht-faced-showtimec2ae-a-pissedmas-carol_image_873664905_172504.jpg"
-    },
-    {
-      "id": "london-coliseum:events-nutcracker-2026",
-      "venueId": "london-coliseum",
-      "sourceId": "london-coliseum",
-      "title": "Nutcracker",
-      "url": "https://londoncoliseum.org/events/nutcracker-2026/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-10",
-      "firstSeen": "2026-11-02",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "13:30",
-          "14:30",
-          "18:30",
-          "19:00",
-          "19:30"
-        ],
-        "days": "wAA20Aa0ww8wg1"
-      },
-      "people": [
-        "the-nutcracker-english-national-ballet"
-      ],
-      "genres": [
-        "Arts & Theatre/Dance/Dance"
-      ],
-      "description": "The magical Christmas tradition for all the family!",
-      "image": "https://londoncoliseum.org/wp-content/uploads/2025/05/NUTCRACKER_FINAL_SCENE_RGB_2100x1000.jpg"
-    },
-    {
-      "id": "london-county-hall:book-1guz8-ticketmaster",
-      "venueId": "london-county-hall",
-      "sourceId": "ticketmaster",
-      "title": "The Paddington Bear Experience",
-      "url": "https://attractions.ticketmaster.co.uk/book/1GUZ8-TICKETMASTER/#date=2026-12-28",
-      "type": "family",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-31",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/b4e/2774004c-cf38-4a53-9d2e-7d0d311adb4e_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Miscellaneous/Family"
-      ],
-      "people": [
-        "the-paddington-bear-experience"
-      ]
-    },
-    {
-      "id": "london-county-hall:book-1hw10-witness-for-the-prosecution-county-hall",
-      "venueId": "london-county-hall",
-      "sourceId": "ticketmaster",
-      "title": "Witness for the Prosecution",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HW10-witness-for-the-prosecution-county-hall/#perf=1HW10-2R&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-09-19",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/366/f7c22ef7-8776-47fa-b0ad-d95761707366_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "14:30",
-          "15:00",
-          "19:30"
-        ],
-        "days": "8aa10a408aa8a4088a8a4088a8a4088a8a4088a8a408888a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a408aa8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4080a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Drama"
-      ],
-      "people": [
-        "witness-for-the-prosecution"
-      ]
-    },
-    {
-      "id": "london-museum:whats-on-mudlarks-family-gallery",
-      "venueId": "london-museum",
-      "sourceId": "london-museum",
-      "title": "Mudlarks family gallery",
-      "url": "https://www.londonmuseum.org.uk/whats-on/mudlarks-family-gallery/",
-      "type": "exhibition",
-      "category": "exhibitions",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-10",
-      "firstSeen": "2026-11-02",
-      "description": "Get hands-on in this interactive space in east London for children aged up to 8 years old with soft play and water tables.",
-      "image": "https://media.londonmuseum.org.uk/images/WagtailSource-Family-G.width-1200.height-630.format-jpeg.jpg"
-    },
-    {
-      "id": "london-museum:whats-on-roman-fort-gate-tours",
-      "venueId": "london-museum",
-      "sourceId": "london-museum",
-      "title": "Roman fort gate tours",
-      "url": "https://www.londonmuseum.org.uk/whats-on/roman-fort-gate-tours/",
-      "type": "tour",
-      "category": "art-events",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-24",
-      "firstSeen": "2026-11-02",
-      "description": "See the remains of Roman London's military fort – hidden beneath the streets",
-      "image": "https://media.londonmuseum.org.uk/images/WagtailSource-Londiniu.width-1200.height-630.format-jpeg.jpg"
-    },
-    {
-      "id": "lyric-theatre:event-zkr9uzkbzl4ze8-4-z7ak",
-      "venueId": "lyric-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Hadestown",
-      "url": "https://www.ticketmaster.co.uk/hadestown-london-28-12-2026/event/ZKr9uZKbZL4Ze8-4-Z7AK",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-12-12",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/a15/7b13031e-c0ba-40de-91db-d9384c70aa15_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [],
-        "days": "11110110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "hadestown-touring"
-      ]
-    },
-    {
-      "id": "lyric-theatre:event-z3r9uzkbzl4zef6n-zed",
-      "venueId": "lyric-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Room on the Broom (2026)",
-      "url": "https://www.ticketmaster.co.uk/room-on-the-broom-2026-london-28-12-2026/event/Z3r9uZKbZL4Zef6N-Zed",
-      "type": "family",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/792/89b2b535-9b5a-480f-bfd9-1fbad6f2a792_1626171_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "10:15",
-          "10:30",
-          "13:30",
-          "16:30"
-        ],
-        "days": "6160e12"
-      },
-      "genres": [
-        "Arts & Theatre/Children's Theatre/Children's Theatre"
-      ],
-      "people": [
-        "room-on-the-broom"
-      ]
-    },
-    {
-      "id": "national-theatre:productions-the-jungle-book",
-      "venueId": "national-theatre",
-      "sourceId": "national-theatre",
-      "title": "The Jungle Book",
-      "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-02-06",
-      "firstSeen": "2026-11-02",
-      "image": "https://images.nationaltheatre.org.uk/uploads/2026/03/The-Jungle-Book-National-Theatre-2000x2000-1.jpg?resize=150%2C150&gravity",
-      "description": "This autumn, the beloved tale is reimagined and this thrilling new adaptation brings the jungle roaring to life on the Olivier stage."
-    },
-    {
-      "id": "national-theatre:productions-the-rise-and-fall-of-little-voice",
-      "venueId": "national-theatre",
-      "sourceId": "national-theatre",
-      "title": "The Rise and Fall of Little Voice",
-      "url": "https://www.nationaltheatre.org.uk/productions/the-rise-and-fall-of-little-voice/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-23",
-      "firstSeen": "2026-11-02",
-      "image": "https://images.nationaltheatre.org.uk/uploads/2026/08/The-Rise-and-Fall-of-Little-Voice-National-Theatre-aw2-1500x1500-1.jpg?resize=150%2C150&gravity",
-      "description": "Jim Cartwright’s modern classic returns in a major new production featuring Francesca Mills (Silent Witness), directed by Robert Hastie (Standing at the Sky’s Edge)."
-    },
-    {
-      "id": "noel-coward-theatre:event-z3r9uzkbzl4zef7q2z7a",
-      "venueId": "noel-coward-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Into The Woods",
-      "url": "https://www.ticketmaster.co.uk/into-the-woods-london-28-12-2026/event/Z3r9uZKbZL4Zef7Q2Z7A",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-09",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/551/e05d936d-5bbd-46f5-8eae-52ac765d0551_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "19:30"
-        ],
-        "days": "2331030222323"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "into-the-woods"
-      ]
-    },
-    {
-      "id": "outernet-london:event-3700656ca1a27805",
-      "venueId": "outernet-london",
-      "sourceId": "outernet-london",
-      "title": "RECESS: 10 YEAR BIRTHDAY PARTY [28+]",
-      "url": "https://www.ticketmaster.co.uk/recess-10-year-birthday-party-28-london-28-12-2026/event/3700656CA1A27805",
-      "type": "event",
-      "category": "art-events",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-12-15",
-      "startTime": "16:00",
-      "image": "https://www.outernet.com/img/asset/dGlja2V0bWFzdGVyL3JlY2Vzcy0xMC15ZWFyLWJpcnRoZGF5LXBhcnR5LTI4LXctSUVPQS5qcGc/recess-10-year-birthday-party-28-w-IEOA.jpg?w=466&h=436&fit=crop&s=096c2963867e2c3237a53d40a07cc4a8"
-    },
-    {
-      "id": "park-theatre:events-comedy-club-4-kids",
-      "venueId": "park-theatre",
-      "sourceId": "park-theatre",
-      "title": "Comedy Club 4 Kids",
-      "url": "https://parktheatre.co.uk/events/comedy-club-4-kids/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "description": "Since 2005, the Comedy Club 4 Kids has been getting the best stand-ups, sketch acts and cabaret stars from the international circuit to do their thing for an audience of children (aged 6+) and their families… but without the rude bits!",
-      "image": "https://parktheatre.co.uk/wp-content/uploads/2025/04/CC4K-Web-scaled.jpg"
-    },
-    {
-      "id": "piccadilly-theatre:book-1dvrj-piccadilly-theatre-london-moulin-rouge-the-musical",
-      "venueId": "piccadilly-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Moulin Rouge The Musical",
-      "url": "https://theatre.ticketmaster.co.uk/book/1DVRJ-piccadilly-theatre-london-moulin-rouge-the-musical/#perf=1DVRJ-59A&date=2026-12-28&time=2.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-07-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/181/540881b6-0892-4b49-81ad-4137ff4d2181_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "16:00",
-          "19:00",
-          "19:30"
-        ],
-        "days": "98920928089890448989........4488890448989004898990488990448989044898904489890448989044898908889890448989044898904489890448989014898904489890448989044898904489890448989044898904489890448989"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "moulin-rouge-the-musical-uk"
-      ]
-    },
-    {
-      "id": "playhouse-theatre:book-1h9zu-cabaret",
-      "venueId": "playhouse-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Cabaret At The Kit Kat Club",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H9ZU-cabaret/#perf=1H9ZU-180&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-12-18",
-      "firstSeen": "2026-11-06",
-      "image": "https://s1.ticketm.net/dam/a/6ce/18980152-24f7-4447-b454-dfa98314f6ce_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "14:00",
-          "15:00",
-          "18:00",
-          "19:00",
-          "19:30"
-        ],
-        "days": "wiy90y0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgy0wy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywww0wgywwy0wgywww0wgywwy0wgywwy0wgywwy04gywwy0wgy0wy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywww0wgywww0wgywwy0wgywwy0wgywwy0wgwwwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgyww000gywwy0wgywwy0wgywwy"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "cabaret"
-      ]
-    },
-    {
-      "id": "polka-theatre:event-antarctica",
-      "venueId": "polka-theatre",
-      "sourceId": "polka-theatre",
-      "title": "Antarctica",
-      "url": "https://polkatheatre.com/event/antarctica/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-17",
-      "firstSeen": "2026-11-02",
-      "image": "https://polkatheatre.com/wp-content/uploads/2026/04/Antarctica-640x427.png",
-      "description": "Join the bravest explorers this festive season on an unforgettable journey to the wintry wonderland of the South Pole. Get ready to meet some of the most wondrous creatures on Earth, featuring clowning, puppets and plenty of snowy surprises. A Little Bulb production, originally…"
-    },
-    {
-      "id": "polka-theatre:event-peter-pan",
-      "venueId": "polka-theatre",
-      "sourceId": "polka-theatre",
-      "title": "Peter Pan",
-      "url": "https://polkatheatre.com/event/peter-pan/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-24",
-      "firstSeen": "2026-11-02",
-      "image": "https://polkatheatre.com/wp-content/uploads/2026/04/644-x-285-website-2-640x285.png",
-      "description": "Take flight with Peter, Wendy and Tink in this remixed musical production of the much-loved story. With all original songs and sounds performed live and acapella by a company of award-winning vocalists, beatboxers, and rappers, this is Peter Pan as you’ve never heard it before!…"
-    },
-    {
-      "id": "prince-edward-theatre:book-1hm82-beetlejuice",
-      "venueId": "prince-edward-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Beetlejuice",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HM82-beetlejuice/#perf=1HM82-72&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-04-17",
-      "firstSeen": "2026-11-06",
-      "image": "https://s1.ticketm.net/dam/a/5b5/1de6e373-881b-47dc-8a4a-d9e4eadd85b5_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "19:30"
-        ],
-        "days": "233023022223302222330220233022223302222330222233022323302222330222233022223302222330222232022223302222330222233"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "beetlejuice-touring"
-      ]
-    },
-    {
-      "id": "prince-of-wales-theatre:book-1gzhw-the-book-of-mormon",
-      "venueId": "prince-of-wales-theatre",
-      "sourceId": "ticketmaster",
-      "title": "The Book Of Mormon",
-      "url": "https://theatre.ticketmaster.co.uk/book/1GZHW-the-book-of-mormon/#perf=1GZHW-222&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-04-17",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/c69/ea3751d9-4dc8-4faa-ac4e-cae1cca33c69_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:00",
-          "14:30",
-          "19:30"
-        ],
-        "days": "466106044446604444660444466044446604044660444466044646604444660444466044446604444660444466044446404444660444466"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "the-book-of-mormon-london"
-      ]
-    },
-    {
-      "id": "sadlers-wells-east:whats-on-ebony-scrooge-zoonation-2026",
-      "venueId": "sadlers-wells-east",
-      "sourceId": "sadlers-wells",
-      "title": "Ebony Scrooge - ZooNation",
-      "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-06",
-      "image": "https://images.sadlerswells.com/uploads/2026/02/ebony-scrooge-2700x1080-image-only_-Photography-Johan-Persson-Design-Gallusness-scaled.jpg?resize=15%2C15&gravity",
-      "description": "ZooNation - Ebony Scrooge - Sadler's Wells East - Sadler's Wells"
-    },
-    {
-      "id": "shaftesbury-theatre:avenue-q-42830254",
-      "venueId": "shaftesbury-theatre",
-      "sourceId": "skiddle",
-      "title": "Avenue Q",
-      "url": "https://www.skiddle.com/whats-on/London/Shaftesbury-Theatre/Avenue-Q/42830254/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-12-25",
-      "startTime": "19:30",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/d/7/0/2357910_1791003036_avenue-q.jpg",
-      "description": "Three-time Tony Award-winning Avenue Q returns in a strictly limited spring season, with infectious songs and loveable characters.",
-      "price": "paid",
-      "genres": [
-        "Theatre"
-      ]
-    },
-    {
-      "id": "shakespeares-globe:whats-on-globe-theatre-guided-tour",
-      "venueId": "shakespeares-globe",
-      "sourceId": "shakespeares-globe",
-      "title": "Globe Theatre Guided Tour",
-      "url": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/",
-      "type": "tour",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-31",
-      "firstSeen": "2026-11-02",
-      "description": "A unique experience that brings to life 400 years of history, transports you back to Shakespeare's London celebrating iconic stage plays of the Globe Theatre.",
-      "image": "https://images.shakespearesglobe.com/uploads/2025/04/GlobeTheatreGuidedTour_SocialWebsite_AW_1600-x-1000.jpg?fit=1024%2C1024"
-    },
-    {
-      "id": "shakespeares-globe:whats-on-guided-tour-pride",
-      "venueId": "shakespeares-globe",
-      "sourceId": "shakespeares-globe",
-      "title": "Pride Guided Tour",
-      "url": "https://www.shakespearesglobe.com/whats-on/guided-tour-pride/",
-      "type": "tour",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-29",
-      "firstSeen": "2026-11-02",
-      "description": "Step inside our iconic wooden 'O' for a tour that brings to life the queer characters and stories from Shakespeare's life and writing, and Elizabethan London.",
-      "image": "https://images.shakespearesglobe.com/uploads/2022/05/Globe_Tours_Pride_guided-Tours_SocialWebsite-v8-1600x1000-1.jpg?fit=1024%2C1024"
-    },
-    {
-      "id": "shakespeares-globe:whats-on-sword-fighting-demonstration",
-      "venueId": "shakespeares-globe",
-      "sourceId": "shakespeares-globe",
-      "title": "Sword Fighting Demonstration",
-      "url": "https://www.shakespearesglobe.com/whats-on/sword-fighting-demonstration/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-04-10",
-      "firstSeen": "2026-12-11",
-      "description": "The Globe's expert Fight Team bring Early Modern stage combat to life, with the chance to handle the weapons yourself!",
-      "image": "https://images.shakespearesglobe.com/uploads/2021/08/Sword-Fighting-Demonstation_1600-x-1000_1.png?fit=1024%2C1024"
-    },
-    {
-      "id": "shakespeares-globe:whats-on-the-animals-come-to-the-table",
-      "venueId": "shakespeares-globe",
-      "sourceId": "shakespeares-globe",
-      "title": "The Animals Come to the Table",
-      "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-24",
-      "firstSeen": "2026-11-02",
-      "genres": [
-        "Theatre"
-      ],
-      "description": "The world premiere of a bold new play from one of the UK's leading playwrights, Timberlake Wertenbaker, written for the candlelit Sam Wanamaker Playhouse.",
-      "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_TheAnimals.jpg?fit=1024%2C1024"
-    },
-    {
-      "id": "sondheim-theatre:book-1gwn6-les-miserables-sept-25",
-      "venueId": "sondheim-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Les Miserables",
-      "url": "https://theatre.ticketmaster.co.uk/book/1GWN6-les-miserables-sept-25/#perf=1GWN6-22I&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-10-02",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3b0/c4eee40f-453d-49ce-b8ff-445d66c903b0_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "14:30",
-          "19:30"
-        ],
-        "days": "466106044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604442460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604442460444646044464204446460444646044464604446460444646"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "les-miserables"
-      ]
-    },
-    {
-      "id": "southbank-centre:book-1j0he-cirque-alice",
-      "venueId": "southbank-centre",
-      "sourceId": "ticketmaster",
-      "title": "Cirque Alice",
-      "url": "https://theatre.ticketmaster.co.uk/book/1J0HE-cirque-alice/#perf=1J0HE-N&date=2026-12-28&time=3.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3bc/e8763d6d-7cd8-422b-8adf-92c7161de3bc_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "11:00",
-          "13:00",
-          "15:00",
-          "19:30"
-        ],
-        "days": "cc024dc"
-      },
-      "genres": [
-        "Arts & Theatre/Circus & Specialty Acts/Circus"
-      ],
-      "people": [
-        "cirque-alice"
-      ]
-    },
-    {
-      "id": "southbank-centre:book-1jdv8-fascinating-aida-bawdacious",
-      "venueId": "southbank-centre",
-      "sourceId": "ticketmaster",
-      "title": "Fascinating Aida: Bawdacious!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JDV8-fascinating-aida-bawdacious/#perf=1JDV8-D&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/98d/f64529f9-ac00-4c08-82ec-dd1ccfb2f98d_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "19:30",
-          "20:00"
-        ],
-        "days": "1110021"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Comedy"
-      ],
-      "people": [
-        "fascinating-aida"
-      ]
-    },
-    {
-      "id": "st-martins-theatre:book-1j3dy-the-mousetrap",
-      "venueId": "st-martins-theatre",
-      "sourceId": "ticketmaster",
-      "title": "The Mousetrap",
-      "url": "https://theatre.ticketmaster.co.uk/book/1J3DY-the-mousetrap/#perf=1J3DY-81&date=2026-12-28&time=3.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-07-17",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/79d/d7d8ec23-8228-4ee2-8e67-4a50183ec79d_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "15:00",
-          "19:00",
-          "19:30"
-        ],
-        "days": "5550450425255042525404242550425255042525504252550425255042525504252550425255042525504252550425255042525504252550425255002525504252550425255042525504252550425255042525504252550424255042525504252550025255"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Drama"
-      ],
-      "people": [
-        "the-mousetrap"
-      ]
-    },
-    {
-      "id": "st-martins-theatre:event-zor9uzkbzl4zefaoazh",
-      "venueId": "st-martins-theatre",
-      "sourceId": "ticketmaster",
-      "title": "The Smartest Giant in Town",
-      "url": "https://www.ticketmaster.co.uk/the-smartest-giant-in-town-london-28-12-2026/event/Zor9uZKbZL4ZefAOaZh",
-      "type": "family",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/f04/3accb522-bba1-4d9f-981a-bdd11d63af04_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "11:00",
-          "13:30",
-          "15:30"
-        ],
-        "days": "1113017"
-      },
-      "genres": [
-        "Arts & Theatre/Children's Theatre/Children's Theatre"
-      ],
-      "people": [
-        "the-smartest-giant-in-town"
-      ]
-    },
-    {
-      "id": "the-comedy-store:events-charity",
-      "venueId": "the-comedy-store",
-      "sourceId": "the-comedy-store",
-      "title": "'King Gong",
-      "url": "https://london.thecomedystore.co.uk/events/charity",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "image": "https://comedy-store.transforms.svdcdn.com/production/images/2026/headers/king-gong-2026-12-28.png?w=728&h=291&q=90&auto=format&fit=crop&dm=1798328578&s=14863d500f5c20272d2fee745bb71d44",
-      "people": [
-        "king-gong"
-      ],
-      "genres": [
-        "Arts & Theatre/Theatre/Comedy"
-      ]
-    },
-    {
-      "id": "the-o2:event-350064cacf74bc12",
-      "venueId": "the-o2",
-      "sourceId": "ticketmaster",
-      "title": "Disney On Ice presents Discover the Magic",
-      "url": "https://www.ticketmaster.co.uk/disney-on-ice-presents-discover-the-london-28-12-2026/event/350064CACF74BC12",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/643/43582b59-b5f9-4615-9069-ebd26b7e1643_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Please note that all tickets will be delivered via Mobile ID. Please use the below comms regarding accessible booking for The O2: All accessible bookings can be made online through The O2 by choosing the accessible seating option. If you require assistance with your booking, plea",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "10:30",
-          "14:30",
-          "18:30"
-        ],
-        "days": "6733033"
-      },
-      "genres": [
-        "Miscellaneous/Ice Shows/Ice Shows"
-      ],
-      "people": [
-        "disney-on-ice-presents-discover-the-magic"
-      ]
-    },
-    {
-      "id": "the-old-vic:event-z3r9uzkbzl4zefdrdzec",
-      "venueId": "the-old-vic",
-      "sourceId": "ticketmaster",
-      "title": "A Christmas Carol",
-      "url": "https://www.ticketmaster.co.uk/a-christmas-carol-london-28-12-2026/event/Z3r9uZKbZL4ZefdrdZeC",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-09",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/4dd/2b1080c5-6190-447e-a291-814deca594dd_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:00",
-          "19:00"
-        ],
-        "days": "2330230231223"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Drama"
-      ],
-      "people": [
-        "a-christmas-carol"
-      ]
-    },
-    {
-      "id": "theatre-royal-haymarket:book-1hvdw-bill-bailey-vaudevillean",
-      "venueId": "theatre-royal-haymarket",
-      "sourceId": "ticketmaster",
-      "title": "Bill Bailey - Vaudevillean",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HVDW-bill-bailey-vaudevillean/#perf=1HVDW-A&date=2026-12-28&time=8.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-02-06",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/b01/26180b3f-2ad1-45f8-a9b9-583fb593fb01_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "15:00",
-          "16:00",
-          "18:00",
-          "20:00"
-        ],
-        "days": "88a40aa0898899089889808988980898898089889"
-      },
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "bill-bailey"
-      ]
-    },
-    {
-      "id": "theatre-royal-haymarket:event-z3r9uzkbzl4zef7aoze6",
-      "venueId": "theatre-royal-haymarket",
-      "sourceId": "ticketmaster",
-      "title": "Peppa Pig's Big Family Show!",
-      "url": "https://www.ticketmaster.co.uk/peppa-pigs-big-family-show-london-28-12-2026/event/Z3r9uZKbZL4Zef7aoZe6",
-      "type": "family",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/ce7/13d4fe19-2e50-4796-9ccd-f4573aaadce7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "10:30",
-          "13:00"
-        ],
-        "days": "3331031"
-      },
-      "genres": [
-        "Arts & Theatre/Children's Theatre/Children's Theatre"
-      ],
-      "people": [
-        "peppa-pigs-big-family-show"
-      ]
-    },
-    {
-      "id": "tom-stoppard-theatre:event-z3r9uzkbzl4zef7u5zdl",
-      "venueId": "tom-stoppard-theatre",
-      "sourceId": "ticketmaster",
-      "title": "RENT",
-      "url": "https://www.ticketmaster.co.uk/rent-london-28-12-2026/event/Z3r9uZKbZL4Zef7u5ZdL",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-09-04",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/991/a909b679-302c-4075-bc5f-d0cd0ff67991_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "14:30",
-          "19:30"
-        ],
-        "days": "66610604444660444466044446604444660444466044446604644660044466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "rent"
-      ]
-    },
-    {
-      "id": "trafalgar-theatre:book-1hhvy-oh-mary",
-      "venueId": "trafalgar-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Oh Mary!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HHVY-oh-mary/#perf=1HHVY-12C&date=2026-12-28&time=3.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-06-05",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/023/074502eb-7f25-4bf7-8b76-093036703023_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "15:30",
-          "16:00",
-          "17:30",
-          "19:30",
-          "20:45"
-        ],
-        "days": "9892090888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k89"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Comedy"
-      ],
-      "people": [
-        "oh-mary"
-      ]
-    },
-    {
-      "id": "troubadour-canary-wharf-theatre:book-1hun0-the-hunger-games-on-stage",
-      "venueId": "troubadour-canary-wharf-theatre",
-      "sourceId": "ticketmaster",
-      "title": "The Hunger Games - On Stage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1HUN0-the-hunger-games-on-stage/#perf=1HUN0-10D&date=2026-12-28&time=2.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-03-28",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/2f9/38290dbe-1589-428a-86ca-0361da7422f9_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "14:30",
-          "15:00",
-          "16:00",
-          "19:30"
-        ],
-        "days": "9191092088899208889920888992088899208889920888992009899208889920888992088899208889920888994"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Drama"
-      ],
-      "people": [
-        "the-hunger-games-on-stage"
-      ]
-    },
-    {
-      "id": "troubadour-wembley-park-theatre:book-1j3bu-high-school-musical",
-      "venueId": "troubadour-wembley-park-theatre",
-      "sourceId": "ticketmaster",
-      "title": "High School Musical",
-      "url": "https://theatre.ticketmaster.co.uk/book/1J3BU-high-school-musical/#perf=1J3BU-2K&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/d09/e9f2d32d-ab56-4535-a580-bec99251fd09_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "14:30",
-          "19:30"
-        ],
-        "days": "4661061"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "high-school-musical"
-      ]
-    },
-    {
-      "id": "v-and-a-south-kensington:rnow3aba9v-national-art-library-and-archive-talks-11-30-2026",
-      "venueId": "v-and-a-south-kensington",
-      "sourceId": "vam",
-      "title": "National Art Library and Archive talks Monday 11.30",
-      "url": "https://www.vam.ac.uk/event/RNow3aba9V/national-art-library-and-archive-talks-11-30-2026",
-      "type": "talk",
-      "category": "art-events",
-      "startDate": "2026-12-28",
-      "endDate": "2027-08-31",
-      "firstSeen": "2026-11-02",
-      "image": "https://assets-cdn.vam.ac.uk/2026/01/30/16/57/42/43574fb5-6454-4f3a-bf49-3ee640dff6fe/national-art-library-and-archive-talks-monday-11-30_320.jpg",
-      "description": "Join National Art Library and V&A Archive staff each Monday for a short talk on an item of their choosing. Museum visitors will encounter some extraordinary collection items and experience the Victorian splendour of our Reading Rooms."
-    },
-    {
-      "id": "v-and-a-south-kensington:12k4g9e35k-national-art-library-and-archive-talks-14-00-2026",
-      "venueId": "v-and-a-south-kensington",
-      "sourceId": "vam",
-      "title": "National Art Library and Archive talks Monday at 14.00",
-      "url": "https://www.vam.ac.uk/event/12K4G9e35k/national-art-library-and-archive-talks-14-00-2026",
-      "type": "talk",
-      "category": "art-events",
-      "startDate": "2026-12-28",
-      "endDate": "2027-08-31",
-      "firstSeen": "2026-11-02",
-      "image": "https://assets-cdn.vam.ac.uk/2026/01/30/17/00/13/95eeec0f-6e8a-4ecb-9c3e-1f84860740af/national-art-library-and-archive-talks-monday-at-14-00_320.jpg",
-      "description": "Join National Art Library and V&A Archive staff each Monday for a short talk on an item of their choosing. Museum visitors will encounter some extraordinary collection items and experience the Victorian splendour of our Reading Rooms."
-    },
-    {
-      "id": "victoria-palace-theatre:book-1h1yn-hamilton",
-      "venueId": "victoria-palace-theatre",
-      "sourceId": "ticketmaster",
-      "title": "Hamilton",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H1YN-hamilton/#perf=1H1YN-23J&date=2026-12-28&time=7.30PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-10-02",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/cdc/29b8c95f-bcdd-467c-9c94-d3d54e3b7cdc_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "13:00",
-          "14:30",
-          "19:30"
-        ],
-        "days": "466106044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464600444460444646044464604446460444646044464604446460444646........4446460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646"
-      },
-      "genres": [
-        "Arts & Theatre/Theatre/Musical"
-      ],
-      "people": [
-        "hamilton-uk"
       ]
     },
     {
@@ -4413,6 +3177,62 @@
       ],
       "people": [
         "derren-brown"
+      ]
+    },
+    {
+      "id": "apollo-theatre:event-zor9uzkbzl4zef57ozf",
+      "venueId": "apollo-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Potted Panto",
+      "url": "https://www.ticketmaster.co.uk/potted-panto-london-29-12-2026/event/Zor9uZKbZL4Zef57oZf",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/179/b34ebb43-8b74-4193-b8c5-cc792e263179_1813311_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:00",
+          "15:00",
+          "19:00",
+          "19:30"
+        ],
+        "days": "110608"
+      },
+      "genres": [
+        "Arts & Theatre/Circus & Specialty Acts/Pantomime"
+      ],
+      "people": [
+        "potted-panto"
+      ]
+    },
+    {
+      "id": "apollo-victoria-theatre:book-1du1l-apollo-victoria-london-wicked",
+      "venueId": "apollo-victoria-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Wicked",
+      "url": "https://theatre.ticketmaster.co.uk/book/1DU1L-apollo-victoria-london-wicked/#perf=1DU1L-62B&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-12-11",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/782/f34f4ed8-6150-49aa-b845-eb7009bf3782_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "19:30"
+        ],
+        "days": "330231003000022322302232230223223022322302232230223323022322302232230223223022322302232230223323022322302232230223223022322302232230223223022322302232230223203022132300232231023223102322310232231021323102322310232231023323102322310233231023223102322310232230223223022322302232230223223022322302232230113313022322302232030223223022322302232230223223"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "wicked-london"
       ]
     },
     {
@@ -4468,6 +3288,20 @@
       "genres": [
         "Comedy"
       ]
+    },
+    {
+      "id": "bridge-theatre:musical-pride-tickets",
+      "venueId": "bridge-theatre",
+      "sourceId": "bridge-theatre",
+      "title": "Pride The Musical",
+      "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-05-08",
+      "firstSeen": "2026-11-02",
+      "image": "https://images.ctfassets.net/le9bkneeoxws/2uMixMk8D9evb2EhTl4fnW/1acca5e02bfe7382bac86d451a1c7bd5/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1080x1080__1_.jpg?w=2048&fm=webp&q=75",
+      "description": "Pride - A new musical based on an incredible true story"
     },
     {
       "id": "cambridge-theatre:book-1fy3y-matilda-the-musical",
@@ -4548,6 +3382,34 @@
       ]
     },
     {
+      "id": "dominion-theatre:book-1fwne-the-devil-wears-prada",
+      "venueId": "dominion-theatre",
+      "sourceId": "ticketmaster",
+      "title": "The Devil Wears Prada",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FWNE-the-devil-wears-prada/#perf=1FWNE-25B&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-09-25",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/15c/46660588-0a38-4183-931b-7fdaa9bc115c_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "17:00",
+          "19:30"
+        ],
+        "days": "5510524054450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504454450445445044544504450450445445044544504454450445445044544504454450445445044544504454450445445"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "the-devil-wears-prada-london"
+      ]
+    },
+    {
       "id": "duchess-theatre:book-17yy4-the-play-that-goes-wrong",
       "venueId": "duchess-theatre",
       "sourceId": "ticketmaster",
@@ -4556,19 +3418,50 @@
       "type": "show",
       "category": "shows",
       "startDate": "2026-12-29",
-      "endDate": "2027-12-26",
+      "endDate": "2027-12-28",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/b34/f95d9e28-7767-41b1-a632-ad9c5897fb34_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
         "from": "2026-12-29",
         "times": [],
-        "days": "111011011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111101"
+        "days": "11101101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011110101"
       },
       "genres": [
         "Arts & Theatre/Theatre/Comedy"
       ],
       "people": [
         "the-play-that-goes-wrong"
+      ]
+    },
+    {
+      "id": "empress-museum:book-1gpnu-come-alive",
+      "venueId": "empress-museum",
+      "sourceId": "ticketmaster",
+      "title": "Come Alive! The Greatest Showman Circus Spectacular",
+      "url": "https://theatre.ticketmaster.co.uk/book/1GPNU-come-alive/#perf=1GPNU-238&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-08-29",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/52f/58c9a7e4-8a9f-4d9e-8f68-9d448df0852f_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:30",
+          "14:30",
+          "15:30",
+          "18:30",
+          "19:30",
+          "20:30"
+        ],
+        "days": "ii00i200ggii200ggii200ggii200ggii200ggii200ggii200i2ii200ggii200ggii200ggii200ggii200g2giA002i2ii002i2i200ggii200ggii200gi2i900ggii200ggii200ggii200ggii200i2ii200ggii200ggii200igii200ggii200ggii200ggii200i2ii200i22i200i2ii200g2ii200g2ii200i2ii2"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "come-alive-the-greatest-showman-circus-spectacular"
       ]
     },
     {
@@ -4593,6 +3486,37 @@
       ],
       "people": [
         "one-day-the-musical"
+      ]
+    },
+    {
+      "id": "gielgud-theatre:book-1h4kn-oliver",
+      "venueId": "gielgud-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Oliver!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H4KN-oliver/#perf=1H4KN-22R&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-12-28",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/932/2dbb9ff7-7168-47a1-b329-59764f35c932_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "13:30",
+          "14:30",
+          "15:30",
+          "19:00",
+          "19:30"
+        ],
+        "days": "AA10A40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA80gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40g4AwA40g4AwA40g4AwA40g4AwA40g4AwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA40gAwwA20gAwwA40gAwwA40g4wwA40gAwwA40gAwwA40gAwwA40gAAwA04wAA100ww"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "oliver-touring"
       ]
     },
     {
@@ -4624,6 +3548,33 @@
       ]
     },
     {
+      "id": "harold-pinter-theatre:event-z3r9uzkbzl4ze3x4uzdf",
+      "venueId": "harold-pinter-theatre",
+      "sourceId": "ticketmaster",
+      "title": "The Cherry Orchard",
+      "url": "https://www.ticketmaster.co.uk/the-cherry-orchard-london-29-12-2026/event/Z3r9uZKbZL4Ze3x4uZdf",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/23b/27fa03dc-ea2e-41eb-9a7c-d279b21fc23b_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "19:30"
+        ],
+        "days": "230030223223"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ],
+      "people": [
+        "the-cherry-orchard"
+      ]
+    },
+    {
       "id": "hippodrome-casino:magic-mike-live-43044748",
       "venueId": "hippodrome-casino",
       "sourceId": "skiddle",
@@ -4643,6 +3594,34 @@
       ]
     },
     {
+      "id": "judi-dench-theatre:book-1hmdj-avenue-q",
+      "venueId": "judi-dench-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Avenue Q",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HMDJ-avenue-q/#perf=1HMDJ-90&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-06",
+      "image": "https://s1.ticketm.net/dam/a/8a6/9e4839cf-ab9f-41f3-9ce3-4c7cd05b48a6_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "15:00",
+          "19:30"
+        ],
+        "days": "551052"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "avenue-q"
+      ]
+    },
+    {
       "id": "kiln-theatre:whats-on-nine-night",
       "venueId": "kiln-theatre",
       "sourceId": "kiln-theatre",
@@ -4655,6 +3634,70 @@
       "firstSeen": "2026-11-02",
       "description": "Some secret's don't make it to the grave. A brand new production of Natasha Gordon's critically acclaimed play, directed by Amit Sharma.",
       "image": "https://assets.kilntheatre.com/wp-content/uploads/2026/05/NN_KILN_ASSETS_IMAGEONLY_2048x1126px.jpg?fit=1024%2C1024"
+    },
+    {
+      "id": "kings-head-theatre:dick-whittington-and-his-cat-adult-tickets-43354553",
+      "venueId": "kings-head-theatre",
+      "sourceId": "skiddle",
+      "title": "Dick Whittington And His Cat - Adult Tickets",
+      "url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Adult-Tickets/43354553/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": null,
+      "firstSeen": "2026-12-06",
+      "startTime": "19:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/8/e/c/2492015_1796967995_dick-whittington-and-his-cat--adult-tickets.jpg",
+      "description": "Adults-only panto returns for a third year, with Dick Whittington’s naughty adventure and a special guest star.",
+      "price": "paid",
+      "genres": [
+        "Theatre"
+      ]
+    },
+    {
+      "id": "kings-head-theatre:dick-whittington-and-his-cat-family-tickets-42815273",
+      "venueId": "kings-head-theatre",
+      "sourceId": "skiddle",
+      "title": "Dick Whittington And His Cat - Family Tickets",
+      "url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Family-Tickets/42815273/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "12:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/5/f/9/2353738_1790688291_dick-whittington-and-his-cat--family-tickets.jpg",
+      "price": "paid",
+      "genres": [
+        "Theatre"
+      ]
+    },
+    {
+      "id": "leicester-square-theatre:show-sht-faced-showtime-a-pissedmas-carol",
+      "venueId": "leicester-square-theatre",
+      "sourceId": "leicester-square-theatre",
+      "title": "Sh!t-faced Showtime®: A Pissedmas Carol",
+      "url": "https://www.leicestersquaretheatre.com/show/sht-faced-showtime-a-pissedmas-carol/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-11-19",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "19:00"
+        ],
+        "days": "11001100011"
+      },
+      "people": [
+        "sh-t-faced-showtime-a-pissedmas-carol"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ],
+      "description": "Stumbling and slurring their way back to Leicester Square Theatre for a triumphantly tipsy seventh year, the boozed-up boffins at Sh!t-faced Showtime&reg; cordially invite you to witness Dickens’ classic tale of miserly old Scrooge visited by three spirits to learn the true…",
+      "image": "https://www.leicestersquaretheatre.com/wp-content/uploads/2026/12/sht-faced-showtimec2ae-a-pissedmas-carol_image_873664905_172504.jpg"
     },
     {
       "id": "little-angel-theatre:whats-on-scruffs-christmas-adventure",
@@ -4679,6 +3722,100 @@
       "startDate": "2026-12-29",
       "endDate": "2027-01-23",
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "london-coliseum:events-nutcracker-2026",
+      "venueId": "london-coliseum",
+      "sourceId": "london-coliseum",
+      "title": "Nutcracker",
+      "url": "https://londoncoliseum.org/events/nutcracker-2026/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-10",
+      "firstSeen": "2026-11-02",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "13:30",
+          "14:30",
+          "18:30",
+          "19:00",
+          "19:30"
+        ],
+        "days": "AA20Aa0ww8wg1"
+      },
+      "people": [
+        "the-nutcracker-english-national-ballet"
+      ],
+      "genres": [
+        "Arts & Theatre/Dance/Dance"
+      ],
+      "description": "The magical Christmas tradition for all the family!",
+      "image": "https://londoncoliseum.org/wp-content/uploads/2025/05/NUTCRACKER_FINAL_SCENE_RGB_2100x1000.jpg"
+    },
+    {
+      "id": "london-county-hall:book-1guz8-ticketmaster",
+      "venueId": "london-county-hall",
+      "sourceId": "ticketmaster",
+      "title": "The Paddington Bear Experience",
+      "url": "https://attractions.ticketmaster.co.uk/book/1GUZ8-TICKETMASTER/#date=2026-12-29",
+      "type": "family",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-31",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/b4e/2774004c-cf38-4a53-9d2e-7d0d311adb4e_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Miscellaneous/Family"
+      ],
+      "people": [
+        "the-paddington-bear-experience"
+      ]
+    },
+    {
+      "id": "london-county-hall:book-1hw10-witness-for-the-prosecution-county-hall",
+      "venueId": "london-county-hall",
+      "sourceId": "ticketmaster",
+      "title": "Witness for the Prosecution",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HW10-witness-for-the-prosecution-county-hall/#perf=1HW10-2S&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-09-19",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/366/f7c22ef7-8776-47fa-b0ad-d95761707366_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "14:30",
+          "15:00",
+          "19:30"
+        ],
+        "days": "aa10a408aa8a4088a8a4088a8a4088a8a4088a8a408888a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a408aa8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4080a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4088a8a4"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ],
+      "people": [
+        "witness-for-the-prosecution"
+      ]
+    },
+    {
+      "id": "london-museum:whats-on-mudlarks-family-gallery",
+      "venueId": "london-museum",
+      "sourceId": "london-museum",
+      "title": "Mudlarks family gallery",
+      "url": "https://www.londonmuseum.org.uk/whats-on/mudlarks-family-gallery/",
+      "type": "exhibition",
+      "category": "exhibitions",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-10",
+      "firstSeen": "2026-11-02",
+      "description": "Get hands-on in this interactive space in east London for children aged up to 8 years old with soft play and water tables.",
+      "image": "https://media.londonmuseum.org.uk/images/WagtailSource-Family-G.width-1200.height-630.format-jpeg.jpg"
     },
     {
       "id": "london-museum:whats-on-post-war-poplar-and-the-world-of-call-the-midwife",
@@ -4723,6 +3860,114 @@
       ],
       "people": [
         "disneys-the-lion-king-uk"
+      ]
+    },
+    {
+      "id": "lyric-theatre:event-zkr9uzkbzl4ze8-4-z7af",
+      "venueId": "lyric-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Hadestown",
+      "url": "https://www.ticketmaster.co.uk/hadestown-london-29-12-2026/event/ZKr9uZKbZL4Ze8-4-Z7Af",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-12-12",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/a15/7b13031e-c0ba-40de-91db-d9384c70aa15_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [],
+        "days": "1110110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111011111101111110111111"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "hadestown-touring"
+      ]
+    },
+    {
+      "id": "lyric-theatre:event-z3r9uzkbzl4zef6n-zea",
+      "venueId": "lyric-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Room on the Broom (2026)",
+      "url": "https://www.ticketmaster.co.uk/room-on-the-broom-2026-london-29-12-2026/event/Z3r9uZKbZL4Zef6N-ZeA",
+      "type": "family",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/792/89b2b535-9b5a-480f-bfd9-1fbad6f2a792_1626171_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "10:15",
+          "10:30",
+          "13:30",
+          "16:30"
+        ],
+        "days": "160e12"
+      },
+      "genres": [
+        "Arts & Theatre/Children's Theatre/Children's Theatre"
+      ],
+      "people": [
+        "room-on-the-broom"
+      ]
+    },
+    {
+      "id": "national-theatre:productions-the-jungle-book",
+      "venueId": "national-theatre",
+      "sourceId": "national-theatre",
+      "title": "The Jungle Book",
+      "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-02-06",
+      "firstSeen": "2026-11-02",
+      "image": "https://images.nationaltheatre.org.uk/uploads/2026/03/The-Jungle-Book-National-Theatre-2000x2000-1.jpg?resize=150%2C150&gravity",
+      "description": "This autumn, the beloved tale is reimagined and this thrilling new adaptation brings the jungle roaring to life on the Olivier stage."
+    },
+    {
+      "id": "national-theatre:productions-the-rise-and-fall-of-little-voice",
+      "venueId": "national-theatre",
+      "sourceId": "national-theatre",
+      "title": "The Rise and Fall of Little Voice",
+      "url": "https://www.nationaltheatre.org.uk/productions/the-rise-and-fall-of-little-voice/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-23",
+      "firstSeen": "2026-11-02",
+      "image": "https://images.nationaltheatre.org.uk/uploads/2026/08/The-Rise-and-Fall-of-Little-Voice-National-Theatre-aw2-1500x1500-1.jpg?resize=150%2C150&gravity",
+      "description": "Jim Cartwright’s modern classic returns in a major new production featuring Francesca Mills (Silent Witness), directed by Robert Hastie (Standing at the Sky’s Edge)."
+    },
+    {
+      "id": "noel-coward-theatre:event-z3r9uzkbzl4zef7q2z7k",
+      "venueId": "noel-coward-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Into The Woods",
+      "url": "https://www.ticketmaster.co.uk/into-the-woods-london-29-12-2026/event/Z3r9uZKbZL4Zef7Q2Z7k",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/551/e05d936d-5bbd-46f5-8eae-52ac765d0551_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "19:30"
+        ],
+        "days": "331030222323"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "into-the-woods"
       ]
     },
     {
@@ -4808,7 +4053,7 @@
       "startDate": "2026-12-29",
       "endDate": "2027-01-03",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/11/Snowman-201026-JP00893-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/11/Snowman-201026-JP00893-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "schedule": {
         "from": "2026-12-29",
         "times": [
@@ -4824,6 +4069,149 @@
         "Arts & Theatre/Children's Theatre/Children's Theatre"
       ],
       "description": "The Snowman - Peacock Theatre - Sadler's Wells"
+    },
+    {
+      "id": "piccadilly-theatre:book-1dvrj-piccadilly-theatre-london-moulin-rouge-the-musical",
+      "venueId": "piccadilly-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Moulin Rouge The Musical",
+      "url": "https://theatre.ticketmaster.co.uk/book/1DVRJ-piccadilly-theatre-london-moulin-rouge-the-musical/#perf=1DVRJ-59C&date=2026-12-29&time=7.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-07-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/181/540881b6-0892-4b49-81ad-4137ff4d2181_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "16:00",
+          "19:00",
+          "19:30"
+        ],
+        "days": "8920928089890448989........4488890448989004898990488990448989044898904489890448989044898908889890448989044898904489890448989014898904489890448989044898904489890448989044898904489890448989"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "moulin-rouge-the-musical-uk"
+      ]
+    },
+    {
+      "id": "playhouse-theatre:book-1h9zu-cabaret",
+      "venueId": "playhouse-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Cabaret At The Kit Kat Club",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H9ZU-cabaret/#perf=1H9ZU-181&date=2026-12-29&time=2.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-12-18",
+      "firstSeen": "2026-11-06",
+      "image": "https://s1.ticketm.net/dam/a/6ce/18980152-24f7-4447-b454-dfa98314f6ce_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "14:00",
+          "15:00",
+          "18:00",
+          "19:00",
+          "19:30"
+        ],
+        "days": "iy90y0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgy0wy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywww0wgywwy0wgywww0wgywwy0wgywwy0wgywwy04gywwy0wgy0wy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywww0wgywww0wgywwy0wgywwy0wgywwy0wgwwwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgywwy0wgyww000gywwy0wgywwy0wgywwy"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "cabaret"
+      ]
+    },
+    {
+      "id": "polka-theatre:event-antarctica",
+      "venueId": "polka-theatre",
+      "sourceId": "polka-theatre",
+      "title": "Antarctica",
+      "url": "https://polkatheatre.com/event/antarctica/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-17",
+      "firstSeen": "2026-11-02",
+      "image": "https://polkatheatre.com/wp-content/uploads/2026/04/Antarctica-640x427.png",
+      "description": "Join the bravest explorers this festive season on an unforgettable journey to the wintry wonderland of the South Pole. Get ready to meet some of the most wondrous creatures on Earth, featuring clowning, puppets and plenty of snowy surprises. A Little Bulb production, originally…"
+    },
+    {
+      "id": "polka-theatre:event-peter-pan",
+      "venueId": "polka-theatre",
+      "sourceId": "polka-theatre",
+      "title": "Peter Pan",
+      "url": "https://polkatheatre.com/event/peter-pan/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-24",
+      "firstSeen": "2026-11-02",
+      "image": "https://polkatheatre.com/wp-content/uploads/2026/04/644-x-285-website-2-640x285.png",
+      "description": "Take flight with Peter, Wendy and Tink in this remixed musical production of the much-loved story. With all original songs and sounds performed live and acapella by a company of award-winning vocalists, beatboxers, and rappers, this is Peter Pan as you’ve never heard it before!…"
+    },
+    {
+      "id": "prince-edward-theatre:book-1hm82-beetlejuice",
+      "venueId": "prince-edward-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Beetlejuice",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HM82-beetlejuice/#perf=1HM82-73&date=2026-12-29&time=3.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-04-17",
+      "firstSeen": "2026-11-06",
+      "image": "https://s1.ticketm.net/dam/a/5b5/1de6e373-881b-47dc-8a4a-d9e4eadd85b5_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "19:30"
+        ],
+        "days": "33023022223302222330220233022223302222330222233022323302222330222233022223302222330222232022223302222330222233"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "beetlejuice-touring"
+      ]
+    },
+    {
+      "id": "prince-of-wales-theatre:book-1gzhw-the-book-of-mormon",
+      "venueId": "prince-of-wales-theatre",
+      "sourceId": "ticketmaster",
+      "title": "The Book Of Mormon",
+      "url": "https://theatre.ticketmaster.co.uk/book/1GZHW-the-book-of-mormon/#perf=1GZHW-223&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-04-17",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/c69/ea3751d9-4dc8-4faa-ac4e-cae1cca33c69_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:00",
+          "14:30",
+          "19:30"
+        ],
+        "days": "66106044446604444660444466044446604044660444466044646604444660444466044446604444660444466044446404444660444466"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "the-book-of-mormon-london"
+      ]
     },
     {
       "id": "royal-opera-house:production-the-nutcracker-peter-wright",
@@ -4869,6 +4257,53 @@
       "description": "Matthew Bourne's New Adventures - Cinderella - Sadler's Wells Theatre"
     },
     {
+      "id": "sadlers-wells-east:whats-on-ebony-scrooge-zoonation-2026",
+      "venueId": "sadlers-wells-east",
+      "sourceId": "sadlers-wells",
+      "title": "Ebony Scrooge - ZooNation",
+      "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-06",
+      "image": "https://images.sadlerswells.com/uploads/2026/02/ebony-scrooge-2700x1080-image-only_-Photography-Johan-Persson-Design-Gallusness-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "description": "ZooNation - Ebony Scrooge - Sadler's Wells East - Sadler's Wells"
+    },
+    {
+      "id": "shaftesbury-theatre:avenue-q-42830256",
+      "venueId": "shaftesbury-theatre",
+      "sourceId": "skiddle",
+      "title": "Avenue Q",
+      "url": "https://www.skiddle.com/whats-on/London/Shaftesbury-Theatre/Avenue-Q/42830256/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": null,
+      "firstSeen": "2026-12-25",
+      "startTime": "14:30",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/1/2/a/2357912_1791003036_avenue-q.jpg",
+      "description": "Three-time Tony Award-winning Avenue Q returns in a strictly limited spring season, with infectious songs and loveable characters.",
+      "price": "paid",
+      "genres": [
+        "Theatre"
+      ]
+    },
+    {
+      "id": "shakespeares-globe:whats-on-globe-theatre-guided-tour",
+      "venueId": "shakespeares-globe",
+      "sourceId": "shakespeares-globe",
+      "title": "Globe Theatre Guided Tour",
+      "url": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/",
+      "type": "tour",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-31",
+      "firstSeen": "2026-11-02",
+      "description": "A unique experience that brings to life 400 years of history, transports you back to Shakespeare's London celebrating iconic stage plays of the Globe Theatre.",
+      "image": "https://images.shakespearesglobe.com/uploads/2025/04/GlobeTheatreGuidedTour_SocialWebsite_AW_1600-x-1000.jpg?fit=1024%2C1024"
+    },
+    {
       "id": "shakespeares-globe:whats-on-pinocchio",
       "venueId": "shakespeares-globe",
       "sourceId": "shakespeares-globe",
@@ -4897,6 +4332,177 @@
       ],
       "description": "Our five-star 'truly enchanting' (WhatsOnStage) new musical for the whole family returns to London's iconic Globe Theatre in winter 2026.",
       "image": "https://images.shakespearesglobe.com/uploads/2026/07/Website_1600x1000_2_Pinocchio_26.jpg?fit=1024%2C1024"
+    },
+    {
+      "id": "shakespeares-globe:whats-on-sword-fighting-demonstration",
+      "venueId": "shakespeares-globe",
+      "sourceId": "shakespeares-globe",
+      "title": "Sword Fighting Demonstration",
+      "url": "https://www.shakespearesglobe.com/whats-on/sword-fighting-demonstration/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-04-10",
+      "firstSeen": "2026-12-11",
+      "description": "The Globe's expert Fight Team bring Early Modern stage combat to life, with the chance to handle the weapons yourself!",
+      "image": "https://images.shakespearesglobe.com/uploads/2021/08/Sword-Fighting-Demonstation_1600-x-1000_1.png?fit=1024%2C1024"
+    },
+    {
+      "id": "shakespeares-globe:whats-on-the-animals-come-to-the-table",
+      "venueId": "shakespeares-globe",
+      "sourceId": "shakespeares-globe",
+      "title": "The Animals Come to the Table",
+      "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-24",
+      "firstSeen": "2026-11-02",
+      "genres": [
+        "Theatre"
+      ],
+      "description": "The world premiere of a bold new play from one of the UK's leading playwrights, Timberlake Wertenbaker, written for the candlelit Sam Wanamaker Playhouse.",
+      "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_TheAnimals.jpg?fit=1024%2C1024"
+    },
+    {
+      "id": "sondheim-theatre:book-1gwn6-les-miserables-sept-25",
+      "venueId": "sondheim-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Les Miserables",
+      "url": "https://theatre.ticketmaster.co.uk/book/1GWN6-les-miserables-sept-25/#perf=1GWN6-22J&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-10-02",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3b0/c4eee40f-453d-49ce-b8ff-445d66c903b0_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "14:30",
+          "19:30"
+        ],
+        "days": "66106044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604442460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604442460444646044464204446460444646044464604446460444646"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "les-miserables"
+      ]
+    },
+    {
+      "id": "southbank-centre:book-1j0he-cirque-alice",
+      "venueId": "southbank-centre",
+      "sourceId": "ticketmaster",
+      "title": "Cirque Alice",
+      "url": "https://theatre.ticketmaster.co.uk/book/1J0HE-cirque-alice/#perf=1J0HE-P&date=2026-12-29&time=3.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3bc/e8763d6d-7cd8-422b-8adf-92c7161de3bc_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "11:00",
+          "13:00",
+          "15:00",
+          "19:30"
+        ],
+        "days": "c024dc"
+      },
+      "genres": [
+        "Arts & Theatre/Circus & Specialty Acts/Circus"
+      ],
+      "people": [
+        "cirque-alice"
+      ]
+    },
+    {
+      "id": "southbank-centre:book-1jdv8-fascinating-aida-bawdacious",
+      "venueId": "southbank-centre",
+      "sourceId": "ticketmaster",
+      "title": "Fascinating Aida: Bawdacious!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JDV8-fascinating-aida-bawdacious/#perf=1JDV8-E&date=2026-12-29&time=7.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/98d/f64529f9-ac00-4c08-82ec-dd1ccfb2f98d_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "19:30",
+          "20:00"
+        ],
+        "days": "110021"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Comedy"
+      ],
+      "people": [
+        "fascinating-aida"
+      ]
+    },
+    {
+      "id": "st-martins-theatre:book-1j3dy-the-mousetrap",
+      "venueId": "st-martins-theatre",
+      "sourceId": "ticketmaster",
+      "title": "The Mousetrap",
+      "url": "https://theatre.ticketmaster.co.uk/book/1J3DY-the-mousetrap/#perf=1J3DY-83&date=2026-12-29&time=3.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-07-17",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/79d/d7d8ec23-8228-4ee2-8e67-4a50183ec79d_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "15:00",
+          "19:00",
+          "19:30"
+        ],
+        "days": "550450425255042525404242550425255042525504252550425255042525504252550425255042525504252550425255042525504252550425255002525504252550425255042525504252550425255042525504252550424255042525504252550025255"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ],
+      "people": [
+        "the-mousetrap"
+      ]
+    },
+    {
+      "id": "st-martins-theatre:event-zor9uzkbzl4zefaoazj",
+      "venueId": "st-martins-theatre",
+      "sourceId": "ticketmaster",
+      "title": "The Smartest Giant in Town",
+      "url": "https://www.ticketmaster.co.uk/the-smartest-giant-in-town-london-29-12-2026/event/Zor9uZKbZL4ZefAOaZj",
+      "type": "family",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/f04/3accb522-bba1-4d9f-981a-bdd11d63af04_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "11:00",
+          "13:30",
+          "15:30"
+        ],
+        "days": "113017"
+      },
+      "genres": [
+        "Arts & Theatre/Children's Theatre/Children's Theatre"
+      ],
+      "people": [
+        "the-smartest-giant-in-town"
+      ]
     },
     {
       "id": "the-arts-at-marble-arch:book-1huml-burlesque",
@@ -4957,11 +4563,11 @@
       ]
     },
     {
-      "id": "the-comedy-store:christmas-best-in-stand-up-2026-12-29-19-30",
+      "id": "the-comedy-store:events-charity",
       "venueId": "the-comedy-store",
       "sourceId": "the-comedy-store",
       "title": "Christmas Best in Stand Up",
-      "url": "https://london.thecomedystore.co.uk/event/christmas-best-in-stand-up/2026-12-29_19-30",
+      "url": "https://london.thecomedystore.co.uk/events/charity",
       "type": "show",
       "category": "shows",
       "startDate": "2026-12-29",
@@ -4973,8 +4579,36 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
+      "id": "the-o2:event-350064cacf79bc18",
+      "venueId": "the-o2",
+      "sourceId": "ticketmaster",
+      "title": "Disney On Ice presents Discover the Magic",
+      "url": "https://www.ticketmaster.co.uk/disney-on-ice-presents-discover-the-london-29-12-2026/event/350064CACF79BC18",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/643/43582b59-b5f9-4615-9069-ebd26b7e1643_RETINA_LANDSCAPE_16_9.jpg",
+      "description": "Please note that all tickets will be delivered via Mobile ID. Please use the below comms regarding accessible booking for The O2: All accessible bookings can be made online through The O2 by choosing the accessible seating option. If you require assistance with your booking, plea",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "10:30",
+          "14:30",
+          "18:30"
+        ],
+        "days": "733033"
+      },
+      "genres": [
+        "Miscellaneous/Ice Shows/Ice Shows"
       ],
-      "description": "The finest Comedy club in the land delivers world-class comedians. Avoid tears on arrival by booking in advance for these sell-out shows! Running time: 2 hours approx (with interval) — THURSDAY – 7.30PM Bar and Diner open from 6.30pm FRIDAY – 7.30PM Bar and Diner open from…"
+      "people": [
+        "disney-on-ice-presents-discover-the-magic"
+      ]
     },
     {
       "id": "the-o2:book-1gy5a-mamma-mia-the-party",
@@ -5006,6 +4640,75 @@
       ]
     },
     {
+      "id": "the-old-vic:event-z3r9uzkbzl4zefdrdze2",
+      "venueId": "the-old-vic",
+      "sourceId": "ticketmaster",
+      "title": "A Christmas Carol",
+      "url": "https://www.ticketmaster.co.uk/a-christmas-carol-london-29-12-2026/event/Z3r9uZKbZL4ZefdrdZe2",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-09",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/4dd/2b1080c5-6190-447e-a291-814deca594dd_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:00",
+          "19:00"
+        ],
+        "days": "330230231223"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ],
+      "people": [
+        "a-christmas-carol"
+      ]
+    },
+    {
+      "id": "the-wallace-collection:events-cosimo-i-de-medici-art-and-dynasty",
+      "venueId": "the-wallace-collection",
+      "sourceId": "the-wallace-collection",
+      "title": "Cosimo I de’ Medici: Art and Dynasty",
+      "url": "https://www.wallacecollection.org/whats-on/events/cosimo-i-de-medici-art-and-dynasty/",
+      "type": "event",
+      "category": "art-events",
+      "startDate": "2026-12-29",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "image": "https://www.wallacecollection.org/media/images/image-c1740d02-4160-4169-ae97-1994.2e16d0ba.fill-720x720.jpg",
+      "description": "Discover Cosimo I de' Medici's world of art and power in our free display."
+    },
+    {
+      "id": "the-wallace-collection:events-highlights-of-the-collection-tours",
+      "venueId": "the-wallace-collection",
+      "sourceId": "the-wallace-collection",
+      "title": "Highlights of the Collection Tours",
+      "url": "https://www.wallacecollection.org/whats-on/events/highlights-of-the-collection-tours/",
+      "type": "tour",
+      "category": "art-events",
+      "startDate": "2026-12-29",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "image": "https://www.wallacecollection.org/media/images/dt_tour.c33a289e.fill-720x720.jpg",
+      "description": "Uncover one of the finest collections in the world on our free, hour-long general introduction tours."
+    },
+    {
+      "id": "the-wallace-collection:events-metamorphoses-porcelain-sculpture-by-rachel-kneebone",
+      "venueId": "the-wallace-collection",
+      "sourceId": "the-wallace-collection",
+      "title": "Metamorphoses: Porcelain Sculpture by Rachel Kneebone",
+      "url": "https://www.wallacecollection.org/whats-on/events/metamorphoses-porcelain-sculpture-by-rachel-kneebone/",
+      "type": "event",
+      "category": "art-events",
+      "startDate": "2026-12-29",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "image": "https://www.wallacecollection.org/media/images/image-ad2f72b3-e2a8-4ef2-86c5-ab38.2e16d0ba.fill-720x720.jpg",
+      "description": "Discover Rachel Kneebone's striking sculptures in our upcoming free display."
+    },
+    {
       "id": "theatre-royal-drury-lane:book-1ja9w-jesus-christ-superstar",
       "venueId": "theatre-royal-drury-lane",
       "sourceId": "ticketmaster",
@@ -5030,6 +4733,177 @@
       ],
       "people": [
         "jesus-christ-superstar"
+      ]
+    },
+    {
+      "id": "theatre-royal-haymarket:book-1hvdw-bill-bailey-vaudevillean",
+      "venueId": "theatre-royal-haymarket",
+      "sourceId": "ticketmaster",
+      "title": "Bill Bailey - Vaudevillean",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HVDW-bill-bailey-vaudevillean/#perf=1HVDW-B&date=2026-12-29&time=8.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-02-06",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/b01/26180b3f-2ad1-45f8-a9b9-583fb593fb01_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "15:00",
+          "16:00",
+          "18:00",
+          "20:00"
+        ],
+        "days": "8a40aa0898899089889808988980898898089889"
+      },
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ],
+      "people": [
+        "bill-bailey"
+      ]
+    },
+    {
+      "id": "theatre-royal-haymarket:event-z3r9uzkbzl4zef7aozea",
+      "venueId": "theatre-royal-haymarket",
+      "sourceId": "ticketmaster",
+      "title": "Peppa Pig's Big Family Show!",
+      "url": "https://www.ticketmaster.co.uk/peppa-pigs-big-family-show-london-29-12-2026/event/Z3r9uZKbZL4Zef7aoZea",
+      "type": "family",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/ce7/13d4fe19-2e50-4796-9ccd-f4573aaadce7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "10:30",
+          "13:00"
+        ],
+        "days": "331031"
+      },
+      "genres": [
+        "Arts & Theatre/Children's Theatre/Children's Theatre"
+      ],
+      "people": [
+        "peppa-pigs-big-family-show"
+      ]
+    },
+    {
+      "id": "tom-stoppard-theatre:event-z3r9uzkbzl4zef7u5zd",
+      "venueId": "tom-stoppard-theatre",
+      "sourceId": "ticketmaster",
+      "title": "RENT",
+      "url": "https://www.ticketmaster.co.uk/rent-london-29-12-2026/event/Z3r9uZKbZL4Zef7u5Zd-",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-09-04",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/991/a909b679-302c-4075-bc5f-d0cd0ff67991_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "14:30",
+          "19:30"
+        ],
+        "days": "6610604444660444466044446604444660444466044446604644660044466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466044446604444660444466"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "rent"
+      ]
+    },
+    {
+      "id": "trafalgar-theatre:book-1hhvy-oh-mary",
+      "venueId": "trafalgar-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Oh Mary!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HHVY-oh-mary/#perf=1HHVY-12E&date=2026-12-29&time=7.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-06-05",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/023/074502eb-7f25-4bf7-8b76-093036703023_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "15:30",
+          "16:00",
+          "17:30",
+          "19:30",
+          "20:45"
+        ],
+        "days": "892090888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k890888k89"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Comedy"
+      ],
+      "people": [
+        "oh-mary"
+      ]
+    },
+    {
+      "id": "troubadour-canary-wharf-theatre:book-1hun0-the-hunger-games-on-stage",
+      "venueId": "troubadour-canary-wharf-theatre",
+      "sourceId": "ticketmaster",
+      "title": "The Hunger Games - On Stage",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HUN0-the-hunger-games-on-stage/#perf=1HUN0-10F&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-03-28",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/2f9/38290dbe-1589-428a-86ca-0361da7422f9_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "14:30",
+          "15:00",
+          "16:00",
+          "19:30"
+        ],
+        "days": "191092088899208889920888992088899208889920888992009899208889920888992088899208889920888994"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ],
+      "people": [
+        "the-hunger-games-on-stage"
+      ]
+    },
+    {
+      "id": "troubadour-wembley-park-theatre:book-1j3bu-high-school-musical",
+      "venueId": "troubadour-wembley-park-theatre",
+      "sourceId": "ticketmaster",
+      "title": "High School Musical",
+      "url": "https://theatre.ticketmaster.co.uk/book/1J3BU-high-school-musical/#perf=1J3BU-2L&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/d09/e9f2d32d-ab56-4535-a580-bec99251fd09_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "14:30",
+          "19:30"
+        ],
+        "days": "661061"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "high-school-musical"
       ]
     },
     {
@@ -5090,6 +4964,34 @@
       ],
       "people": [
         "six-the-musical"
+      ]
+    },
+    {
+      "id": "victoria-palace-theatre:book-1h1yn-hamilton",
+      "venueId": "victoria-palace-theatre",
+      "sourceId": "ticketmaster",
+      "title": "Hamilton",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H1YN-hamilton/#perf=1H1YN-23K&date=2026-12-29&time=2.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-10-02",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/cdc/29b8c95f-bcdd-467c-9c94-d3d54e3b7cdc_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "13:00",
+          "14:30",
+          "19:30"
+        ],
+        "days": "66106044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646044464600444460444646044464604446460444646044464604446460444646........4446460444646044464604446460444646044464604446460444646044464604446460444646044464604446460444646"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "hamilton-uk"
       ]
     },
     {
@@ -5442,6 +5344,7 @@
       "endDate": null,
       "firstSeen": "2026-12-22",
       "startTime": "17:00",
+      "description": "Bongo's Bingo takes over The Clapham Grand every weekend for the most wild night out of your life!",
       "image": "https://plotmedia.b-cdn.net/2200x2200/fe0ac799b13c3940/uploads/2026/08/Clapham-Junction-1080x1080px.png?expires=1797984681&signature=0ce7a3634e98b7444ed630138343178652e993230ad8aab992d97f6a032985e9"
     },
     {
@@ -5725,6 +5628,7 @@
       "endDate": null,
       "firstSeen": "2026-12-22",
       "startTime": "17:30",
+      "description": "Bongo's Bingo takes over The Clapham Grand every weekend for the most wild night out of your life!",
       "image": "https://plotmedia.b-cdn.net/2200x2200/fe0ac799b13c3940/uploads/2026/10/London-Clapham-Junction-1080x1080px.png?expires=1797984138&signature=686012d517378090cabfa43f3bd478e49aeaeb79d864a7d64c849177267855fe"
     },
     {
@@ -6005,7 +5909,7 @@
       "endDate": null,
       "firstSeen": "2026-11-22",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36232.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36253.png",
       "description": "\"Logan Murray's courses in stand-up do more than teach comedy - his students discover themselves.\"- NEW STATESMAN Logan has taught Greg Davies, Rhod Gilbert, Josh Widdicombe, Andi Osho, Luisa Omielan, Diane Morgan, Joe Wilkinson, Laura Smith, Kayvan Novak, Ed Petrie, Ed Aczel,…"
     },
     {
@@ -6213,6 +6117,21 @@
       "image": "https://media.londonmuseum.org.uk/images/e89a54a1-5dab-4166-806.width-1200.height-630.format-jpeg.jpg"
     },
     {
+      "id": "wigmore-hall:whats-on-202701051930",
+      "venueId": "wigmore-hall",
+      "sourceId": "wigmore-hall",
+      "title": "Tenebrae; Nigel Short",
+      "url": "https://www.wigmore-hall.org.uk/whats-on/202701051930",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-05",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "startTime": "19:30",
+      "image": "https://admin.wigmore-hall.org.uk/images/STyyRPIabC5-qVStW_ANACqLiKM=/6859/width-400/.phpref53124sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_Sjri9dQ",
+      "description": "Bob Chilcott, Brumel, Debussy and more"
+    },
+    {
       "id": "barbican:event-london-symphony-orchestrahalf-six-fix-john-adams",
       "venueId": "barbican",
       "sourceId": "barbican",
@@ -6393,7 +6312,7 @@
       "endDate": null,
       "firstSeen": "2026-12-24",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36239.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36260.jpg",
       "description": "Now in its 10th year, Sketch Off! Is the country’s biggest – and only - competition for sketch groups, character and alternative acts currently performing in the UK as we search for the country's most exciting sketch writers & performers. The top qualifiers from heats in the…"
     },
     {
@@ -6678,6 +6597,20 @@
       "endDate": "2027-03-19",
       "firstSeen": "2026-11-02",
       "image": "https://images.sadlerswells.com/uploads/2025/07/20220916_SadlersWells_CultureClubWorkshop_SadlersWells_FoteiniChristofilopoulou-2-scaled.jpg?resize=15%2C15&gravity&webp=1"
+    },
+    {
+      "id": "shakespeares-globe:whats-on-guided-tour-pride",
+      "venueId": "shakespeares-globe",
+      "sourceId": "shakespeares-globe",
+      "title": "Pride Guided Tour",
+      "url": "https://www.shakespearesglobe.com/whats-on/guided-tour-pride/",
+      "type": "tour",
+      "category": "shows",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-29",
+      "firstSeen": "2026-11-02",
+      "description": "Step inside our iconic wooden 'O' for a tour that brings to life the queer characters and stories from Shakespeare's life and writing, and Elizabethan London.",
+      "image": "https://images.shakespearesglobe.com/uploads/2022/05/Globe_Tours_Pride_guided-Tours_SocialWebsite-v8-1600x1000-1.jpg?fit=1024%2C1024"
     },
     {
       "id": "soho-theatre:events-eva-peroni-jungled",
@@ -7199,6 +7132,20 @@
       "image": "https://media.londonmuseum.org.uk/images/Great-Fire-Family-Show_hNhdGXs.width-1200.height-630.format-jpeg.jpg"
     },
     {
+      "id": "london-museum:whats-on-roman-fort-gate-tours",
+      "venueId": "london-museum",
+      "sourceId": "london-museum",
+      "title": "Roman fort gate tours",
+      "url": "https://www.londonmuseum.org.uk/whats-on/roman-fort-gate-tours/",
+      "type": "tour",
+      "category": "art-events",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-24",
+      "firstSeen": "2026-11-02",
+      "description": "See the remains of Roman London's military fort – hidden beneath the streets",
+      "image": "https://media.londonmuseum.org.uk/images/WagtailSource-Londiniu.width-1200.height-630.format-jpeg.jpg"
+    },
+    {
       "id": "museum-of-comedy:character-comedy-masterclass",
       "venueId": "museum-of-comedy",
       "sourceId": "museum-of-comedy",
@@ -7210,7 +7157,7 @@
       "endDate": null,
       "firstSeen": "2026-12-02",
       "startTime": "11:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36225.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36246.jpg",
       "description": "From Dame Edna Everage to Philomena Cunk, Character Comedy is a colourful world. It can include elements of stand-up, sketch, clown, improv and everything in between. Charlie Vero-Martin’s renowned Character Comedy Course guides you through all of these forms to help you create…"
     },
     {
@@ -8242,7 +8189,7 @@
       "startDate": "2027-01-14",
       "endDate": "2027-03-18",
       "firstSeen": "2026-12-19",
-      "image": "https://images.sadlerswells.com/uploads/2023/11/family_freestyle-scaled.jpg?resize=15%2C15&gravity"
+      "image": "https://images.sadlerswells.com/uploads/2023/11/family_freestyle-scaled.jpg?resize=15%2C15&gravity&webp=1"
     },
     {
       "id": "sir-john-soanes-museum:exhibitions-sir-john-soane-poetry-architecture",
@@ -8404,7 +8351,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Beatrice Rana in Recital",
-      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/beatrice-rana-in-recital",
+      "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-15",
@@ -8677,6 +8624,21 @@
       "people": [
         "the-best-in-stand-up"
       ]
+    },
+    {
+      "id": "barbican:event-bbc-so-total-immersion-music-and-meditation-podcast-live",
+      "venueId": "barbican",
+      "sourceId": "barbican",
+      "title": "BBC SO Total Immersion: Music and Meditation Podcast Live",
+      "url": "https://www.barbican.org.uk/whats-on/2027/event/bbc-so-total-immersion-music-and-meditation-podcast-live",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-16",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "startTime": "17:00",
+      "description": "Total Immersion: Music for Wellbeing – The Music & Meditation Podcast Live with Izzy Judd, bestselling author Kirsty Gallagher and the BBC Singers.",
+      "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/16%20Jan_SO_Music%26Meditation_YELLOW.jpg.avif?itok=MT2VUkP3"
     },
     {
       "id": "barbican:event-total-immersion-music-for-wellbeing-talk",
@@ -9052,26 +9014,6 @@
       "description": "Join multidisciplinary artist Alison Claire France for a Deaf-led tour of ‘Audrey Amiss: The Surviving Exhibitions’."
     },
     {
-      "id": "barbican:event-350064abe35f56cd",
-      "venueId": "barbican",
-      "sourceId": "ticketmaster",
-      "title": "Punch Bros",
-      "url": "https://www.ticketmaster.co.uk/punch-brothers-london-17-01-2027/event/350064ABE35F56CD",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-17",
-      "endDate": null,
-      "firstSeen": "2026-12-27",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/a/36c/347f74d5-8432-410a-a40f-b0dbfae0b36c_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Country/Bluegrass"
-      ],
-      "people": [
-        "punch-brothers"
-      ]
-    },
-    {
       "id": "barbican:event-punch-brothers",
       "venueId": "barbican",
       "sourceId": "barbican",
@@ -9083,6 +9025,12 @@
       "endDate": null,
       "firstSeen": "2026-11-24",
       "startTime": "19:30",
+      "people": [
+        "punch-brothers"
+      ],
+      "genres": [
+        "Music/Country/Bluegrass"
+      ],
       "description": "GRAMMY-winning folk quintet Punch Brothers perform highlights from across their acclaimed discography.",
       "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/punch%20brothers.jpeg.avif?itok=3vvlCYos"
     },
@@ -9869,7 +9817,7 @@
       "endDate": null,
       "firstSeen": "2026-12-19",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36242.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36263.jpg",
       "description": "Examining our noble goals as 21st century feminists and our hypocrisies and insecurities that undermine those goals, The Guilty Feminist podcast has had a spectacular 180 million downloads since 2016. This is the show that proves you don’t have to be perfect to be a force for…"
     },
     {
@@ -10149,7 +10097,7 @@
       "endDate": null,
       "firstSeen": "2026-11-26",
       "startTime": "20:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36236.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36257.jpg",
       "description": "Why did you become you? When does this all start making sense? Where did I leave my phone charger? Rajiv Karia is answering all the big questions in a show about getting married, city life and whether he’s got what it takes to achieve his dream of being a brown uncle. As heard…"
     },
     {
@@ -10164,7 +10112,7 @@
       "endDate": null,
       "firstSeen": "2026-11-25",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36238.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36259.jpg",
       "description": "Gaz and Sam have performed in comedy festivals up and down the country, and Sam knows Gaz will NEVER let him down. Tonight unfortunately, Gaz is stuck in traffic. In a panic, Sam desperately attempts a two man show alone, using half sketches and audience members to get the job…"
     },
     {
@@ -11357,24 +11305,24 @@
       "description": "Run by award-winning writer Ella Dorman-Gajic with support from Maddy Accalia, Just Write It! is in an inclusive, focused environment to share your works in progress, connect with other like-minded writers and mutually support the work of others."
     },
     {
-      "id": "the-comedy-store:events-king-gong-world-famous-open-mic-night-monday-25th-january-2027-tickets-mw",
+      "id": "the-comedy-store:king-gong-2027-01-25-20-00",
       "venueId": "the-comedy-store",
-      "sourceId": "ticketmaster",
-      "title": "King Gong (World Famous Open-Mic Night!) - Monday 25th January 2027",
-      "url": "https://www.universe.com/events/king-gong-world-famous-open-mic-night-monday-25th-january-2027-tickets-MWF0V9?ref=ticketmaster",
+      "sourceId": "the-comedy-store",
+      "title": "'King Gong",
+      "url": "https://london.thecomedystore.co.uk/event/king-gong/2027-01-25_20-00",
       "type": "show",
       "category": "shows",
       "startDate": "2027-01-25",
       "endDate": null,
       "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://s1.ticketm.net/dam/a/913/399ce3ad-140d-4172-aff2-c5c2c7f04913_RETINA_LANDSCAPE_16_9.jpg",
+      "image": "https://comedy-store.transforms.svdcdn.com/production/images/2026/headers/CS-Header-King-Gong.jpg?w=728&h=291&q=90&auto=format&fit=crop&dm=1773261785&s=ff0531f0403c3595567c120d3023d7f4",
+      "people": [
+        "king-gong"
+      ],
       "genres": [
         "Arts & Theatre/Theatre/Comedy"
       ],
-      "people": [
-        "king-gong"
-      ]
+      "description": "There really is no show in town quite like this! 'King Gong is widely regarded as London’s most brutal open mic night and with good reason. On the last Monday of each month we welcome 30 budding new comics on to our stage and challenge them to remain there for 5 minutes. Sounds…"
     },
     {
       "id": "the-courtauld-gallery:whats-on-moretto-da-brescia-and-the-world",
@@ -11600,7 +11548,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Mon Laferte",
-      "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/mon-laferte",
+      "url": "https://www.barbican.org.uk/whats-on/2027/event/mon-laferte",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-01-27",
@@ -12809,7 +12757,7 @@
       "endDate": null,
       "firstSeen": "2026-12-25",
       "startTime": "20:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36226.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36247.png",
       "description": "Something funny is going on next doorA one-man comedy show about the couple next door. The perfect couple. Except… What were those noises coming through the wall this morning? And who was that knocking at their door in the middle of the night? And what were they really throwing…"
     },
     {
@@ -12824,7 +12772,7 @@
       "endDate": null,
       "firstSeen": "2026-12-03",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36234.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36255.jpg",
       "description": "Jeroen Hendrikse is a Dutch comedian known in London and the UK for his Instagram @Comedy_with_Content, or follow me for Humor with Inhold, about small moments of connection with a smile. After shows at Edinburgh Fringe, Dublin, Manchester Jeroen is back for Moments of…"
     },
     {
@@ -12910,7 +12858,7 @@
       "startDate": "2027-01-30",
       "endDate": "2027-01-31",
       "firstSeen": "2026-11-02",
-      "image": "https://images.sadlerswells.com/uploads/2026/09/kabuki_guest_event.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/09/kabuki_guest_event.jpg?resize=15%2C15&gravity",
       "description": "Kabuki returns to London for the first time in 17 years. For two performances only at Sadler's Wells, starring Ichikawa Somegorō VIII and Onoe Tatsunosuke III in their international debut. Book now."
     },
     {
@@ -13983,7 +13931,7 @@
       "startDate": "2027-02-04",
       "endDate": "2027-02-20",
       "firstSeen": "2026-11-18",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/Still-2026-10-27-205916_1.17.1-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/Still-2026-10-27-205916_1.17.1-scaled.jpg?resize=15%2C15&gravity",
       "description": "Bad Boys of Bollywood - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -15455,7 +15403,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Guildhall Big Band with Elaine Delmar",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-big-band-with-elaine-delmar",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/guildhall-big-band-with-elaine-delmar",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-02-10",
@@ -15876,7 +15824,7 @@
       "startDate": "2027-02-11",
       "endDate": "2027-02-21",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-alt-2-Palermo-Palermo-Pina-Bausch-Julie-Freichel-2700-x-1080-scaled_960x960_acf_cropped.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-alt-2-Palermo-Palermo-Pina-Bausch-Julie-Freichel-2700-x-1080-scaled_960x960_acf_cropped.jpg?resize=15%2C15&gravity",
       "description": "Tanztheater Wuppertal Pina Bausch: Palermo Palermo - Sadler's Well's Theatre"
     },
     {
@@ -16608,6 +16556,20 @@
       "image": "https://orangetreetheatre.co.uk/wp-content/uploads/2026/08/800x500-2.jpg"
     },
     {
+      "id": "outernet-london:event-3700656c832537a4",
+      "venueId": "outernet-london",
+      "sourceId": "outernet-london",
+      "title": "Andromedik Invites: Outernet Live",
+      "url": "https://www.ticketmaster.co.uk/andromedik-invites-outernet-live-london-13-02-2027/event/3700656C832537A4",
+      "type": "event",
+      "category": "art-events",
+      "startDate": "2027-02-13",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "startTime": "22:00",
+      "image": "https://www.outernet.com/img/asset/dGlja2V0bWFzdGVyL2FuZHJvbWVkaWstaW52aXRlcy1vdXRlcm5ldC1saXZlLXdkYUtyMC5qcGc/andromedik-invites-outernet-live-wdaKr0.jpg?w=466&h=436&fit=crop&s=b1988bf128fa69af3b3d5fc665526088"
+    },
+    {
       "id": "pleasance-theatre:event-lewis-blomfield-butcher-work-progress",
       "venueId": "pleasance-theatre",
       "sourceId": "pleasance-theatre",
@@ -17272,7 +17234,7 @@
       "startDate": "2027-02-16",
       "endDate": "2027-02-18",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/SW-Masthead-1-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/SW-Masthead-1-scaled.jpg?resize=15%2C15&gravity",
       "description": "Joss Arnott Dance - Meet the Hatter - Lilian Baylis Studio - Sadler's Wells"
     },
     {
@@ -17322,7 +17284,7 @@
       "venueId": "barbican",
       "sourceId": "barbican",
       "title": "Guildhall Improvisers' Ensemble with Kendrick Scott",
-      "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-improvisers-ensemble-with-kendrick-scott",
+      "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/guildhall-improvisers-ensemble-with-kendrick-scott",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-02-17",
@@ -17384,6 +17346,20 @@
       "people": [
         "big-belly-comedy-club"
       ]
+    },
+    {
+      "id": "charles-dickens-museum:all-events-storytime-at-the-dickens-under-fives",
+      "venueId": "charles-dickens-museum",
+      "sourceId": "charles-dickens-museum",
+      "title": "Sensory Storytelling at the Charles Dickens Museum for under 5's",
+      "url": "https://dickensmuseum.com/blogs/all-events/storytime-at-the-dickens-under-fives",
+      "type": "event",
+      "category": "art-events",
+      "startDate": "2027-02-17",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "description": "Step into history for sensory stories, songs, and interactive fun. Perfect for under-5s. £2.50 GBP",
+      "image": "3"
     },
     {
       "id": "eventim-apollo:event-bella-kay-eventim-apollo-22232469-affiliate-hal",
@@ -17756,6 +17732,20 @@
       ]
     },
     {
+      "id": "charles-dickens-museum:all-events-a-party-for-charles-half-term-families-tour-and-activity",
+      "venueId": "charles-dickens-museum",
+      "sourceId": "charles-dickens-museum",
+      "title": "A Party for Charles: Half-term families’ tour and activity",
+      "url": "https://dickensmuseum.com/blogs/all-events/a-party-for-charles-half-term-families-tour-and-activity",
+      "type": "tour",
+      "category": "art-events",
+      "startDate": "2027-02-19",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "description": "£8 child ticket, £14 adult ticket.We do require that in every booking you have at least one adult and one child. Thursday 18 and Friday 19 February 2027 10.30am, 12.30pm and 2.30pm Suitable for ages 5-8 year - all children must be accompanied. the event lasts around 1 hour 15…",
+      "image": "2"
+    },
+    {
       "id": "eventim-apollo:event-julia-jacklin-eventim-apollo-21733092-affiliate-hal",
       "venueId": "eventim-apollo",
       "sourceId": "eventim-apollo",
@@ -18082,7 +18072,7 @@
       "endDate": null,
       "firstSeen": "2026-12-10",
       "startTime": "10:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36233.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36254.png",
       "description": "\"Logan Murray's courses in stand-up do more than teach comedy - his students discover themselves.’- NEW STATESMAN Logan has taught Greg Davies, Rhod Gilbert, Josh Widdecombe, Andi Osho, Luisa Omielan, Diane Morgan, Joe Wilkinson, Laura Smith, Kayvan Novak, Ed Petrie, Ed Aczel,…"
     },
     {
@@ -18163,7 +18153,7 @@
       "startDate": "2027-02-20",
       "endDate": null,
       "firstSeen": "2026-12-08",
-      "image": "https://images.sadlerswells.com/uploads/2026/12/back_to_the_lab-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/12/back_to_the_lab-scaled.jpg?resize=15%2C15&gravity",
       "description": "Breakin' Convention: Back to the Lab 2027 - Lilian Baylis Studio - Sadler's Wells"
     },
     {
@@ -18772,7 +18762,7 @@
       "startDate": "2027-02-25",
       "endDate": "2027-02-28",
       "firstSeen": "2026-11-12",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Solo-by-Arturo-Brachetti-credit-Giorgio-Brachetti-2700x1080-1-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Solo-by-Arturo-Brachetti-credit-Giorgio-Brachetti-2700x1080-1-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "description": "Arturo Brachetti - SOLO - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -20980,7 +20970,7 @@
       "endDate": null,
       "firstSeen": "2026-12-12",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36229.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36250.png",
       "description": "London, brace yourselves! A loud, lovable lesbian from Louisiana is coming your way. As seen on Hacks, The Mandalorian and The Righteous Gemstones, American comedian Jen Kober delivers outrageously funny stories with impeccable timing, infectious energy and a generous helping of…"
     },
     {
@@ -21028,7 +21018,7 @@
       "startDate": "2027-03-10",
       "endDate": "2027-03-14",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Coppelia-Scottish-Ballet-2700-x-1080--Cem-Gultepe-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Coppelia-Scottish-Ballet-2700-x-1080--Cem-Gultepe-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "description": "Scottish Ballet - Coppélia - Sadler's Wells Theatre"
     },
     {
@@ -21627,7 +21617,7 @@
       "endDate": null,
       "firstSeen": "2026-12-24",
       "startTime": "20:30",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36227.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36248.jpg",
       "description": "Having traded in the grey skies of England for the grey skies of northern Italy, Hannah is doing her best to blend in with the locals… Now she's popping home to London with her new stand-up hour, performed entirely in Italian. Strictly limited dates! Hannah Croft, comica inglese…"
     },
     {
@@ -24216,7 +24206,7 @@
       "startDate": "2027-04-01",
       "endDate": "2027-04-11",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE_ENB-My-First-Ballet-Cinderella_Zara-Picken_2700-x-1080-scaled_960x960_acf_cropped.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE_ENB-My-First-Ballet-Cinderella_Zara-Picken_2700-x-1080-scaled_960x960_acf_cropped.jpg?resize=15%2C15&gravity&webp=1",
       "description": "English National Ballet - My First Ballet: Cinderella - Peacock Theatre - Sadler's Wells"
     },
     {
@@ -24370,8 +24360,9 @@
       "type": "concert",
       "category": "shows",
       "startDate": "2027-04-02",
-      "endDate": "2027-04-03",
+      "endDate": null,
       "firstSeen": "2026-11-02",
+      "startTime": "18:30",
       "image": "https://s1.ticketm.net/dam/a/683/d52f4d30-e0b7-4a29-8353-f36e3c86a683_RETINA_LANDSCAPE_16_9.jpg",
       "description": "For each ticket sold, £1 will be paid to the Screen Academy Foundation, a registered charity in England and Wales (No. 1183889). All funds from this promotion will be strictly restricted to fund educational programs and facilities at East London Arts & Music (ELAM).",
       "genres": [
@@ -24922,7 +24913,7 @@
       "startDate": "2027-04-07",
       "endDate": "2027-04-10",
       "firstSeen": "2026-11-05",
-      "image": "https://images.sadlerswells.com/uploads/2026/09/LEAD-IMAGE-HANSEL-AND-GRETEL-BALLETLORENT--Luke-Waddington-scaled.png?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/09/LEAD-IMAGE-HANSEL-AND-GRETEL-BALLETLORENT--Luke-Waddington-scaled.png?resize=15%2C15&gravity&webp=1",
       "description": "balletLORENT - Hansel & Gretel and the Witch - Sadler's Wells East"
     },
     {
@@ -24957,7 +24948,7 @@
       "endDate": null,
       "firstSeen": "2026-12-18",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36224.png",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36245.png",
       "description": "Using a mix of stand-up and storytelling, Ballet Flats for Dinner tells the story of Bridget McGuire's life growing up with intrusive thoughts with harm, a form of OCD. From thinking she was pregnant at age 11, to wondering if she killed her friend's boyfriend at 25, to finally…"
     },
     {
@@ -27456,7 +27447,7 @@
       "startDate": "2027-04-30",
       "endDate": null,
       "firstSeen": "2026-11-15",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/bc_from_endz-scaled.jpg?resize=15%2C15&gravity",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/bc_from_endz-scaled.jpg?resize=15%2C15&gravity&webp=1",
       "description": "Breakin' Convention 2027 - From Endz - Sadler's Wells Theatre"
     },
     {
@@ -28401,7 +28392,7 @@
       "startDate": "2027-05-12",
       "endDate": "2027-05-15",
       "firstSeen": "2026-11-29",
-      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Hammer-by-Alexander-Eckman--Tito-Stengel-2700-x-1080-scaled.jpg?resize=15%2C15&gravity&webp=1",
+      "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Hammer-by-Alexander-Eckman--Tito-Stengel-2700-x-1080-scaled.jpg?resize=15%2C15&gravity",
       "description": "GöteborgsOperans Danskompani - Hammer by Alexander Ekman - Sadler's Wells Theatre"
     },
     {
@@ -30472,6 +30463,33 @@
       "description": "This event will take place in EartH Theatre. Songwriters Victoria Rose and Stone Filipczak have a pact, a devotion to each other and to the music of @. In their"
     },
     {
+      "id": "the-old-vic:book-1je0u-assassins",
+      "venueId": "the-old-vic",
+      "sourceId": "ticketmaster",
+      "title": "Assassins",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JE0U-assassins/#perf=1JE0U-2&date=2027-06-15&time=7.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-06-15",
+      "endDate": "2027-08-21",
+      "firstSeen": "2026-12-29",
+      "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2027-06-15",
+        "times": [
+          "14:30",
+          "19:30"
+        ],
+        "days": "22222022222202220230223223022322302232230223223022322302232230223223"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ],
+      "people": [
+        "assassins"
+      ]
+    },
+    {
       "id": "islington-assembly-hall:events-chuck-prophet-his-cumbia-shoes-tickets-fp5trl-ref-ticketmaster",
       "venueId": "islington-assembly-hall",
       "sourceId": "ticketmaster",
@@ -30728,7 +30746,7 @@
       "endDate": null,
       "firstSeen": "2026-12-15",
       "startTime": "19:00",
-      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36231.jpg",
+      "image": "https://www.museumofcomedy.com/images/uploads/img-original-36252.jpg",
       "description": "There are two sides to every story but Lindsey Santoro would very much prefer that you only heard hers. Lindsey invites you into her world of family life, questionable decisions and everyday situations that somehow get completely out of control. Armed with infectious warmth,…"
     },
     {
@@ -31805,6 +31823,33 @@
       "people": [
         "ella-langley",
         "muscadine-bloodline"
+      ]
+    },
+    {
+      "id": "the-old-vic:book-1je0w-kohlhaas",
+      "venueId": "the-old-vic",
+      "sourceId": "ticketmaster",
+      "title": "Kohlhaas",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JE0W-kohlhaas/#perf=1JE0W-2&date=2027-08-27&time=7.30PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-08-27",
+      "endDate": "2027-09-04",
+      "firstSeen": "2026-12-29",
+      "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2027-08-27",
+        "times": [
+          "14:30",
+          "19:30"
+        ],
+        "days": "220202323"
+      },
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ],
+      "people": [
+        "kohlhaas"
       ]
     },
     {
@@ -33564,7 +33609,7 @@
       "type": "show",
       "category": "shows",
       "startDate": "2027-10-30",
-      "endDate": "2027-12-27",
+      "endDate": "2027-12-28",
       "firstSeen": "2026-11-14",
       "image": "https://s1.ticketm.net/dam/a/0c7/5157df18-9969-4bb3-ba0c-f9039b3990c7_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
@@ -33574,7 +33619,7 @@
           "19:00",
           "19:30"
         ],
-        "days": "40444445044454504245450444545044454504445450444545045451004"
+        "days": "404444450444545042454504445450444545044454504445450454510044"
       },
       "genres": [
         "Arts & Theatre/Theatre/Drama"

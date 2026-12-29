@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:03:22.033Z",
+  "generatedAt": "2026-12-29T03:41:36.677Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -1907,6 +1907,20 @@
       ]
     },
     {
+      "id": "assassins",
+      "name": "Assassins",
+      "kind": "theatre",
+      "links": {
+        "homepage": "https://www.oldvictheatre.com/stage/assassins/"
+      },
+      "tm": [
+        "K8vZ917NAF0"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
+      ]
+    },
+    {
       "id": "assault-and-battery",
       "name": "Assault & Battery",
       "kind": "music",
@@ -3505,29 +3519,6 @@
       ],
       "genres": [
         "Music/Rock/Rock"
-      ]
-    },
-    {
-      "id": "blinked-182",
-      "name": "Blinked 182",
-      "kind": "music",
-      "genres": [
-        "Music/Punk",
-        "Music/Pop Punk"
-      ]
-    },
-    {
-      "id": "blinked-182-blink-182-tribute-band",
-      "name": "Blinked 182 - Blink 182 Tribute Band",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/blinked182tributeband/"
-      },
-      "tm": [
-        "K8vZ917qWd0"
-      ],
-      "genres": [
-        "Music/Alternative/Skatepunk"
       ]
     },
     {
@@ -12577,17 +12568,6 @@
       ]
     },
     {
-      "id": "harlequins",
-      "name": "Harlequins",
-      "kind": "other",
-      "tm": [
-        "K8vZ917G6Z7"
-      ],
-      "genres": [
-        "Sports/Rugby/Rugby Union"
-      ]
-    },
-    {
       "id": "harpy",
       "name": "Harpy",
       "kind": "music",
@@ -15438,17 +15418,6 @@
       ]
     },
     {
-      "id": "john-etheridge",
-      "name": "John Etheridge",
-      "kind": "music",
-      "tm": [
-        "K8vZ9172XW0"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "john-kearns",
       "name": "John Kearns",
       "kind": "comedy",
@@ -17072,6 +17041,20 @@
       ]
     },
     {
+      "id": "kohlhaas",
+      "name": "Kohlhaas",
+      "kind": "theatre",
+      "links": {
+        "homepage": "https://www.oldvictheatre.com/stage/kohlhaas/"
+      },
+      "tm": [
+        "K8vZ917NAY0"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ]
+    },
+    {
       "id": "kojaque",
       "name": "Kojaque",
       "kind": "music",
@@ -18311,20 +18294,6 @@
       ],
       "genres": [
         "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
-      "id": "loughborough-lightning",
-      "name": "Loughborough Lightning",
-      "kind": "other",
-      "links": {
-        "homepage": "https://www.lightningrugby.co.uk/"
-      },
-      "tm": [
-        "K8vZ917-Jd7"
-      ],
-      "genres": [
-        "Sports/Rugby/Rugby Union"
       ]
     },
     {
@@ -22092,17 +22061,6 @@
       ]
     },
     {
-      "id": "northampton-saints",
-      "name": "Northampton Saints",
-      "kind": "other",
-      "tm": [
-        "K8vZ917G_Of"
-      ],
-      "genres": [
-        "Sports/Rugby/Rugby Union"
-      ]
-    },
-    {
       "id": "northlane",
       "name": "Northlane",
       "kind": "music",
@@ -23423,24 +23381,6 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Comedy"
-      ]
-    },
-    {
-      "id": "paul-oakenfold",
-      "name": "Paul Oakenfold",
-      "kind": "music",
-      "links": {
-        "homepage": "http://pauloakenfold.com/",
-        "spotify": "https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq?si=OpVuIkJpQNSFaHOyDNQapg&nd=1",
-        "instagram": "https://www.instagram.com/pauloakenfold/",
-        "wiki": "https://en.wikipedia.org/wiki/Paul_Oakenfold",
-        "youtube": "https://www.youtube.com/user/pauloakenfold"
-      },
-      "tm": [
-        "K8vZ9171tg0"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Club Dance"
       ]
     },
     {
@@ -24806,21 +24746,6 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Musical"
-      ]
-    },
-    {
-      "id": "reg-thomas",
-      "name": "Reg Thomas",
-      "kind": "comedy",
-      "links": {
-        "homepage": "https://www.laughfactory.com/comedians/RegThomas",
-        "instagram": "https://www.instagram.com/regthomas/"
-      },
-      "tm": [
-        "K8vZpZAeIdek"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -29579,17 +29504,6 @@
       ]
     },
     {
-      "id": "the-afrobeats-orchestra",
-      "name": "The Afrobeats Orchestra",
-      "kind": "music",
-      "tm": [
-        "K8vZ917LrPV"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/World Dance"
-      ]
-    },
-    {
       "id": "the-animals",
       "name": "The Animals",
       "kind": "music",
@@ -31976,20 +31890,6 @@
       ]
     },
     {
-      "id": "the-sum-is-41-the-uks-definitive-sum-41-tribute",
-      "name": "The Sum Is 41 - The UK’s Definitive Sum 41 Tribute",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/the_sum_is_41/"
-      },
-      "tm": [
-        "K8vZ917r8of"
-      ],
-      "genres": [
-        "Music/Rock/Post-Punk"
-      ]
-    },
-    {
       "id": "the-temper-trap",
       "name": "The Temper Trap",
       "kind": "music",
@@ -34014,23 +33914,6 @@
       ]
     },
     {
-      "id": "vimala-rowe",
-      "name": "Vimala Rowe",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.vimalarowe.com/",
-        "spotify": "https://open.spotify.com/artist/3XNJnKX4xGSsHpBhZOhGZm",
-        "instagram": "https://www.instagram.com/vimalarowesings/",
-        "youtube": "https://www.youtube.com/channel/UCoPxcMN-a9IKocYL4TpQD6w"
-      },
-      "tm": [
-        "K8vZ917-To7"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "vince-vella",
       "name": "Vince Vella",
       "kind": "music",
@@ -35258,17 +35141,17 @@
       "venueId": "",
       "sourceId": "ticketmaster",
       "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-K9L&date=2026-12-28&time=3.00PM",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L0D&date=2026-12-29&time=7.45PM",
       "type": "concert",
       "category": "shows",
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "2027-08-30",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-28",
+        "from": "2026-12-29",
         "times": [],
-        "days": "111101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
+        "days": "11101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
       },
       "genres": [
         "Music/Pop/Electro Pop"
@@ -35279,40 +35162,16 @@
       "venueName": "ABBA Arena"
     },
     {
-      "id": "~allianz-stadium-twickenham:index-2377-utm-source-ticketmasterandutm-medium-shell-eventandutm-campaign-cl-ha",
+      "id": "~blue-note-london:event-2300656e88350a61",
       "venueId": "",
       "sourceId": "ticketmaster",
-      "title": "Big Game 18 Double Header: Harlequins V Northampton Saints",
-      "url": "https://www.eticketing.co.uk/harlequins/EDP/Event/Index/2377?utm_source=Ticketmaster&utm_medium=Shell-Event&utm_campaign=cl:Harlequins-chl:Shell-Event-v.Big-Game-18",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-12",
-      "startTime": "14:00",
-      "image": "https://s1.ticketm.net/dam/a/641/088b4206-c5e3-4c8c-aa24-4f725645e641_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Sports/Rugby/Rugby Union"
-      ],
-      "people": [
-        "harlequins",
-        "northampton-saints",
-        "loughborough-lightning",
-        "paul-oakenfold"
-      ],
-      "venueName": "Allianz Stadium, Twickenham"
-    },
-    {
-      "id": "~blue-note-london:event-2300656e8d760abf",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Jools Holland and His Rhythm and Blues Orchestra",
-      "url": "https://www.ticketmaster.co.uk/jools-holland-and-his-rhythm-and-london-28-12-2026/event/2300656E8D760ABF",
+      "title": "Jools Holland and His Rhythm & Blues Orchestra",
+      "url": "https://www.ticketmaster.co.uk/jools-holland-and-his-rhythm-and-london-29-12-2026/event/2300656E88350A61",
       "type": "concert",
       "category": "shows",
-      "startDate": "2026-12-28",
+      "startDate": "2026-12-29",
       "endDate": "2026-12-30",
-      "firstSeen": "2026-11-24",
+      "firstSeen": "2026-12-29",
       "image": "https://s1.ticketm.net/dam/a/348/04757786-7779-4d73-82e5-87c82e80a348_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Doors 17:00",
       "genres": [
@@ -35322,100 +35181,6 @@
         "jools-holland-and-his-rhythm-and-blues-orchestra"
       ],
       "venueName": "Blue Note London"
-    },
-    {
-      "id": "~jazz-cafe:events-the-love-afrobeats-orchestra-tickets-jvq180-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Love & Afrobeats Orchestra",
-      "url": "https://www.universe.com/events/the-love-afrobeats-orchestra-tickets-JVQ180?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-12-03",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/World Dance"
-      ],
-      "people": [
-        "the-afrobeats-orchestra"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-blinked-182-the-sum-is-41-tickets-fnr0hk-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Blinked 182 & The Sum Is 41",
-      "url": "https://www.universe.com/events/blinked-182-the-sum-is-41-tickets-FNR0HK?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Alternative/Skatepunk"
-      ],
-      "people": [
-        "blinked-182-blink-182-tribute-band",
-        "the-sum-is-41-the-uks-definitive-sum-41-tribute",
-        "blinked-182"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2E&date=2026-12-28&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-28",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "333103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~vortex-jazz-club:events-john-etheridge-and-vimala-rowe-tickets-h0g3sj-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "John Etheridge and Vimala Rowe",
-      "url": "https://www.universe.com/events/john-etheridge-and-vimala-rowe-tickets-H0G3SJ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-28",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:45",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "john-etheridge",
-        "vimala-rowe"
-      ],
-      "venueName": "Vortex Jazz Club"
     },
     {
       "id": "~boisdale-canary-wharf:events-boisdale-all-stars-tickets-chg72j-ref-ticketmaster",
@@ -35482,6 +35247,34 @@
       "venueName": "New Cross Inn"
     },
     {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2G&date=2026-12-29&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-29",
+        "times": [
+          "12:45",
+          "18:45"
+        ],
+        "days": "33103"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
+    },
+    {
       "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35490,13 +35283,13 @@
       "type": "show",
       "category": "shows",
       "startDate": "2026-12-29",
-      "endDate": "2027-12-26",
+      "endDate": "2027-12-28",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
         "from": "2026-12-29",
         "times": [],
-        "days": "111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111101"
+        "days": "111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111001111100111110011111011110101"
       },
       "genres": [
         "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
@@ -35626,7 +35419,7 @@
       "endDate": null,
       "firstSeen": "2026-12-16",
       "startTime": "18:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/0/d/e/2493322_a337ab30_bring-the-laughter-the-last-laugh-of-2026-in-london.jpg",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/0/d/e/2493322_e5cf90e7_bring-the-laughter-the-last-laugh-of-2026-in-london.jpg",
       "description": "Bring The Laughter returns for a spectacular end of year comedy special, bringing together four fantastic comedians to see out the year in style.",
       "genres": [
         "Comedy"
@@ -41939,6 +41732,31 @@
       "venueName": "O2 Academy Brixton"
     },
     {
+      "id": "~oriole:mario-bakuna-trio-brazilian-landscapes-live-at-oriole-43414727",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Mario Bakuna Trio - Brazilian Landscapes - Live at Oriole",
+      "url": "https://www.skiddle.com/whats-on/London/Oriole/Mario-Bakuna-Trio---Brazilian-Landscapes---Live-at-Oriole/43414727/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-02",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "startTime": "20:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/a/7/4/2503197_c62f955f_mario-bakuna-trio-brazilian-landscapes-live-at-oriole.jpg",
+      "description": "Enjoy the best of Brazilian Jazz!",
+      "price": "paid",
+      "genres": [
+        "Music/Jazz",
+        "Music/Latin",
+        "Music/World Music"
+      ],
+      "people": [
+        "mario-bakuna"
+      ],
+      "venueName": "Oriole"
+    },
+    {
       "id": "~ovo-arena-wembley:event-37006570d5475fb6",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -47027,6 +46845,31 @@
         "stiff-bizkit"
       ],
       "venueName": "New Cross Inn"
+    },
+    {
+      "id": "~ninety-one:antnio-carlos-jobim-centenary-of-w-mario-bakuna-43414725",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Antônio Carlos Jobim (Centenary Of) w/ Mario Bakuna",
+      "url": "https://www.skiddle.com/whats-on/London/Ninety-One/Antnio-Carlos-Jobim-Centenary-Of-w-Mario-Bakuna/43414725/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-26",
+      "endDate": null,
+      "firstSeen": "2026-12-29",
+      "startTime": "21:30",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/7/b/8/2503195_42a68fb7_ant-nio-carlos-jobim-centenary-of-w-mario-bakuna.jpg",
+      "description": "Let's celebrate the centenary of Antônio Carlos Jobim - the visionary composer who helped create Bossa Nova",
+      "price": "paid",
+      "genres": [
+        "Music/Jazz",
+        "Music/Latin",
+        "Music/World Music"
+      ],
+      "people": [
+        "mario-bakuna"
+      ],
+      "venueName": "Ninety One"
     },
     {
       "id": "~o2-academy-brixton:event-3e00658bd8336d8a",
