@@ -1918,11 +1918,13 @@
         "https://brixtonhouse.co.uk/whats-on/"
       ],
       "cards": {
-        "item": "div.wp-block-group__inner-container",
-        "dates": "p.bhwpspx-date"
+        "item": ":has(> p.bhwpspx-date)",
+        "dates": "p.bhwpspx-date",
+        "title": "h2",
+        "link": "a[href*='/shows/']"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "What's On cards (site moved to Kadence blocks Dec 2026: card = the block holding the date paragraph; title h2, link to /shows/). Originally configured by probe 2026-11-02."
   },
   {
     "id": "royal-opera-house",
