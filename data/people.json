@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:41:36.677Z",
+  "generatedAt": "2026-12-30T01:52:13.501Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -3311,6 +3311,17 @@
       ]
     },
     {
+      "id": "black-is-the-color-of-my-voice",
+      "name": "Black is the Color of my Voice",
+      "kind": "theatre",
+      "tm": [
+        "K8vZ917jKN0"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Drama"
+      ]
+    },
+    {
       "id": "black-label-society",
       "name": "Black Label Society",
       "kind": "music",
@@ -3661,17 +3672,6 @@
       ],
       "genres": [
         "Music/Rock/Glam"
-      ]
-    },
-    {
-      "id": "boisdale-all-stars",
-      "name": "Boisdale All Stars",
-      "kind": "music",
-      "tm": [
-        "K8vZ917x8GV"
-      ],
-      "genres": [
-        "Music/Jazz/Swing Jazz"
       ]
     },
     {
@@ -5660,20 +5660,6 @@
       ],
       "genres": [
         "Music/Country/Country"
-      ]
-    },
-    {
-      "id": "christmas-best-in-stand-up",
-      "name": "Christmas Best in Stand Up",
-      "kind": "comedy",
-      "links": {
-        "homepage": "https://london.thecomedystore.co.uk/event/christmas-best-in-stand-up/"
-      },
-      "tm": [
-        "K8vZ917rIK7"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -13013,6 +12999,15 @@
       ],
       "genres": [
         "Music/Reggae/Reggae"
+      ]
+    },
+    {
+      "id": "henge",
+      "name": "HENGE",
+      "kind": "music",
+      "genres": [
+        "Music/Rock",
+        "Music/Electronic"
       ]
     },
     {
@@ -20881,6 +20876,21 @@
       ]
     },
     {
+      "id": "mother-vulture",
+      "name": "Mother Vulture",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/mother_vulture/",
+        "youtube": "https://www.youtube.com/channel/UC4WEVFQWq60KmgoLkX1g8UA"
+      },
+      "tm": [
+        "K8vZ917rh5f"
+      ],
+      "genres": [
+        "Music/Rock/Pop"
+      ]
+    },
+    {
       "id": "mothers-cake",
       "name": "Mother's Cake",
       "kind": "music",
@@ -20917,27 +20927,6 @@
       ],
       "genres": [
         "Music"
-      ]
-    },
-    {
-      "id": "motorwrecked",
-      "name": "MÖTÖRWRECKED",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.motorwrecked.com/",
-        "spotify": "https://open.spotify.com/artist/2SbVyqj6cNYAB14D6D0dIF",
-        "instagram": "https://www.instagram.com/motorwreckedofficialband/"
-      },
-      "tm": [
-        "K8vZ917riyf"
-      ],
-      "genres": [
-        "Music/Metal/Metal",
-        "Music/Rock",
-        "Music/Metal",
-        "Music/Covers Band/Tribute Act",
-        "Music/Punk",
-        "Music/Hard Rock"
       ]
     },
     {
@@ -24949,17 +24938,6 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Urban"
-      ]
-    },
-    {
-      "id": "richard-hadfield",
-      "name": "Richard Hadfield",
-      "kind": "music",
-      "tm": [
-        "K8vZ917qy07"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
       ]
     },
     {
@@ -31102,17 +31080,6 @@
       ]
     },
     {
-      "id": "the-musiquarians",
-      "name": "The Musiquarians",
-      "kind": "music",
-      "tm": [
-        "K8vZ917OYtf"
-      ],
-      "genres": [
-        "Music/R&B/Jazz Funk"
-      ]
-    },
-    {
       "id": "the-next-movement",
       "name": "The Next Movement",
       "kind": "music",
@@ -34002,6 +33969,17 @@
       ]
     },
     {
+      "id": "voodoo-london-alt-music-party",
+      "name": "VOODOO LONDON - Alt Music Party",
+      "kind": "music",
+      "tm": [
+        "K8vZ917rfC0"
+      ],
+      "genres": [
+        "Music/Alternative/Alternative"
+      ]
+    },
+    {
       "id": "vraell",
       "name": "Vraell",
       "kind": "music",
@@ -35141,17 +35119,17 @@
       "venueId": "",
       "sourceId": "ticketmaster",
       "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L0D&date=2026-12-29&time=7.45PM",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L0R&date=2026-12-30&time=7.45PM",
       "type": "concert",
       "category": "shows",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-30",
       "endDate": "2027-08-30",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-29",
+        "from": "2026-12-30",
         "times": [],
-        "days": "11101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
+        "days": "1101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
       },
       "genres": [
         "Music/Pop/Electro Pop"
@@ -35162,16 +35140,17 @@
       "venueName": "ABBA Arena"
     },
     {
-      "id": "~blue-note-london:event-2300656e88350a61",
+      "id": "~blue-note-london:event-2300656e80e209b7",
       "venueId": "",
       "sourceId": "ticketmaster",
-      "title": "Jools Holland and His Rhythm & Blues Orchestra",
-      "url": "https://www.ticketmaster.co.uk/jools-holland-and-his-rhythm-and-london-29-12-2026/event/2300656E88350A61",
+      "title": "Jools Holland and His Rhythm and Blues Orchestra",
+      "url": "https://www.ticketmaster.co.uk/jools-holland-and-his-rhythm-and-london-30-12-2026/event/2300656E80E209B7",
       "type": "concert",
       "category": "shows",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-30",
-      "firstSeen": "2026-12-29",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "firstSeen": "2026-12-30",
+      "startTime": "19:00",
       "image": "https://s1.ticketm.net/dam/a/348/04757786-7779-4d73-82e5-87c82e80a348_RETINA_LANDSCAPE_16_9.jpg",
       "description": "Doors 17:00",
       "genres": [
@@ -35181,123 +35160,6 @@
         "jools-holland-and-his-rhythm-and-blues-orchestra"
       ],
       "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-boisdale-all-stars-tickets-chg72j-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Boisdale All Stars",
-      "url": "https://www.universe.com/events/boisdale-all-stars-tickets-CHG72J?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-29",
-      "endDate": null,
-      "firstSeen": "2026-11-11",
-      "startTime": "20:30",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "richard-hadfield",
-        "boisdale-all-stars"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~jazz-cafe:events-songs-in-the-key-of-life-50th-anniversary-tickets-f7t2xz-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Songs in the Key of Life - 50th Anniversary",
-      "url": "https://www.universe.com/events/songs-in-the-key-of-life-50th-anniversary-tickets-F7T2XZ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Jazz Funk"
-      ],
-      "people": [
-        "the-musiquarians"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-motorwrecked-tickets-sx6y8w-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Motorwrecked",
-      "url": "https://www.universe.com/events/motorwrecked-tickets-SX6Y8W?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-29",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "17:00",
-      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Metal/Metal"
-      ],
-      "people": [
-        "motorwrecked"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2G&date=2026-12-29&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-29",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-29",
-        "times": [
-          "12:45",
-          "18:45"
-        ],
-        "days": "33103"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24H&date=2026-12-29&time=7.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-29",
-      "endDate": "2027-12-28",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-29",
-        "times": [],
-        "days": "111111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111001111100111110011111011110101"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
     },
     {
       "id": "~boisdale-canary-wharf:events-the-sound-of-tina-tickets-fp4y0t-ref-ticketmaster",
@@ -35406,6 +35268,51 @@
         "fleetwood-bac"
       ],
       "venueName": "The Boom Boom Club"
+    },
+    {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2I&date=2026-12-30&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24I&date=2026-12-30&time=7.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-30",
+      "endDate": "2027-12-29",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-30",
+        "times": [],
+        "days": "11111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111101011"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
     },
     {
       "id": "~the-top-secret-comedy-club:bring-the-laughter-the-last-laugh-of-2026-in-london-43361648",
@@ -39838,6 +39745,27 @@
       "venueName": "Vortex Jazz Club"
     },
     {
+      "id": "~comedy-carnival-covent-garden:events-australia-day-stand-up-comedy-covent-garden-tickets-6ys0r8-ref-ticketmast",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Australia Day Stand Up Comedy | Covent Garden",
+      "url": "https://www.universe.com/events/australia-day-stand-up-comedy-covent-garden-tickets-6YS0R8?ref=ticketmaster",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-26",
+      "endDate": null,
+      "firstSeen": "2026-12-30",
+      "startTime": "20:00",
+      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ],
+      "people": [
+        "comedy-carnival"
+      ],
+      "venueName": "Comedy Carnival Covent Garden"
+    },
+    {
       "id": "~electric-brixton:events-spite-emmure-tickets-j85y6q-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -40722,6 +40650,28 @@
       "venueName": "Electric Brixton"
     },
     {
+      "id": "~electrowerkz:events-voodoo-winter-ball-2027-metal-emo-punk-goth-party-ft-live-mother-vulture",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "VOODOO WINTER BALL 2027 ft Live: Mother Vulture",
+      "url": "https://www.universe.com/events/voodoo-winter-ball-2027-metal-emo-punk-goth-party-ft-live-mother-vulture-tickets-YKNZ7Q?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-29",
+      "endDate": null,
+      "firstSeen": "2026-12-30",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Alternative/Alternative"
+      ],
+      "people": [
+        "voodoo-london-alt-music-party",
+        "mother-vulture"
+      ],
+      "venueName": "Electrowerkz"
+    },
+    {
       "id": "~fox-and-firkin:events-norman-jay-mbe-tickets-2xzdq0-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -41205,28 +41155,6 @@
         "elijah-minnelli"
       ],
       "venueName": "Fox and Firkin"
-    },
-    {
-      "id": "~jazz-cafe:events-soulcity-a-dance-thing-tickets-4kps3c-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "soulcity - a dance thing",
-      "url": "https://www.universe.com/events/soulcity-a-dance-thing-tickets-4KPS3C?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-30",
-      "endDate": null,
-      "firstSeen": "2026-12-08",
-      "startTime": "22:30",
-      "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music"
-      ],
-      "people": [
-        "soul-city",
-        "club-nights-the-jazz-cafe"
-      ],
-      "venueName": "Jazz Cafe"
     },
     {
       "id": "~jazz-cafe:events-the-legacy-of-frankie-knuckles-early-show-tickets-m4ldq0-ref-ticketmaster",
@@ -51047,6 +50975,29 @@
         "knives"
       ],
       "venueName": "The Lower Third"
+    },
+    {
+      "id": "~village-underground:henge-43048332",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Henge",
+      "url": "https://www.skiddle.com/whats-on/London/Village-Underground/Henge/43048332/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-20",
+      "endDate": null,
+      "firstSeen": "2026-12-30",
+      "startTime": "18:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/4/e/4/2452989_88f389da_henge.jpg",
+      "description": "The Pad Presents Henge",
+      "genres": [
+        "Music/Rock",
+        "Music/Electronic"
+      ],
+      "people": [
+        "henge"
+      ],
+      "venueName": "Village Underground"
     },
     {
       "id": "~jazz-cafe:events-george-bensons-birthday-tickets-ybld5f-ref-ticketmaster",
