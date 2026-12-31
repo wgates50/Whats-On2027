@@ -1308,7 +1308,8 @@
     "area": "Spitalfields",
     "website": "https://www.bishopsgate.org.uk",
     "lat": 51.51875,
-    "lng": -0.07862
+    "lng": -0.07862,
+    "manualOnly": true
   },
   {
     "id": "gresham-college",

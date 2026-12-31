@@ -1332,7 +1332,7 @@
   {
     "id": "bishopsgate-institute",
     "name": "Bishopsgate Institute",
-    "enabled": true,
+    "enabled": false,
     "venueId": "bishopsgate-institute",
     "adapter": {
       "type": "pages",
@@ -1344,7 +1344,7 @@
         "dates": "time"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "Disabled 2026-12-31: bishopsgate.org.uk answers HTTP 403 to the daily scrape from GitHub Actions (blocked from GitHub's servers). Not worked around (MAINTAINING rule 3); venue set manualOnly."
   },
   {
     "id": "wigmore-hall",
