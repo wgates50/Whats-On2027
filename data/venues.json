@@ -1308,7 +1308,8 @@
     "area": "Spitalfields",
     "website": "https://www.bishopsgate.org.uk",
     "lat": 51.51875,
-    "lng": -0.07862
+    "lng": -0.07862,
+    "manualOnly": true
   },
   {
     "id": "gresham-college",
@@ -1923,6 +1924,16 @@
     "kind": "theatre",
     "area": "Camberwell",
     "website": "https://goldengoosetheatre.co.uk"
+  },
+  {
+    "id": "bread-and-roses-theatre",
+    "name": "Bread and Roses Theatre",
+    "aliases": [
+      "The Bread And Roses Theatre, UK"
+    ],
+    "kind": "theatre",
+    "area": "Clapham",
+    "website": "https://www.breadandrosestheatre.co.uk"
   },
   {
     "id": "the-other-palace",
