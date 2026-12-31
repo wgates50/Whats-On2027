@@ -1567,7 +1567,7 @@
   {
     "id": "hackney-empire",
     "name": "Hackney Empire",
-    "enabled": true,
+    "enabled": false,
     "venueId": "hackney-empire",
     "adapter": {
       "type": "pages",
@@ -1579,7 +1579,7 @@
         "dates": "span.c-media__posttitle"
       }
     },
-    "notes": "Auto-configured by `npm run probe` on 2026-11-02."
+    "notes": "Disabled 2026-12-31: hackneyempire.co.uk answers HTTP 403 to automated requests (from GitHub Actions and elsewhere). Not worked around (MAINTAINING rule 3). Ticketmaster still lists its shows."
   },
   {
     "id": "up-the-creek",
