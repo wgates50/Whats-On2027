@@ -141,11 +141,6 @@
     "i": "https://plotmedia.b-cdn.net/2200x2200/fe0ac799b13c3940/uploads/2026/10/London-Clapham-Junction-1080x1080px.png?expires=1797984138&signature=686012d517378090cabfa43f3bd478e49aeaeb79d864a7d64c849177267855fe",
     "at": "2026-12-22"
   },
-  "https://claphamgrand.com/event/catseye-2/": {
-    "d": "WEDNESDAY 30TH DECEMBER / DOORS & BARS OPEN 11AM Due to large crowds and loud music, 4-years old is the youngest age we would recommend...",
-    "i": "https://plotmedia.b-cdn.net/1300x1300/fe0ac799b13c3940/uploads/2026/09/CATSEYE-1.jpg?expires=1798675675&signature=eda7beac0b20203a9ba4391169d1123ec9b5baff5865a773203706db4299a8a7",
-    "at": "2026-12-30"
-  },
   "https://claphamgrand.com/event/dumb-nathan-fielder-rave/": {
     "d": "FRIDAY 22ND JANUARY / DOORS & BAR OPEN 10:30PM / LAST ENTRY 12.30AM / 18+ Cool is Dead presents Dumb Nathan Fielder rave Celebration of...",
     "i": "https://plotmedia.b-cdn.net/1300x1300/fe0ac799b13c3940/uploads/2026/11/Dumb-Nathan-Fielder-Rave.jpg?expires=1798503423&signature=22e3338a870a72c47185635e79783a614e41c815bde5a654073ba5274c8a17eb",
@@ -166,10 +161,20 @@
     "i": "https://plotmedia.b-cdn.net/1300x1300/fe0ac799b13c3940/uploads/2026/11/London-Pitbulls-Birthday-Party.jpg?expires=1798157792&signature=18fb47a5be1186369babb0b40653994e09f3583d0af90755d257461b8cbf402e",
     "at": "2026-12-24"
   },
+  "https://claphamgrand.com/event/mood-sertanejo-gabriel-gava-edicao-o-cara-do-arrocha/": {
+    "d": "Mood Sertanejo at The Clapham Grand. Brazilian club night! Brazil night London. Traditional Brazilian music. Brazil party. Night out London.",
+    "i": "https://plotmedia.b-cdn.net/2200x2200/fe0ac799b13c3940/uploads/2026/12/WhatsApp-Image-2026-12-11-at-12.34.35.jpeg?expires=1798761678&signature=0dec6423232c90bcbf075c34a1198bc942e0ac79493f32505f7cd5a0c0b99d9e",
+    "at": "2026-12-31"
+  },
   "https://claphamgrand.com/event/shrek-rave-2/": {
     "d": "SATURDAY 23RD JANUARY / DOORS & BAR OPEN 10:30PM / LAST ENTRY 12.30AM / 18+ IT'S DUMB JUST COME HAVE FUN. WHO CARES. COOL IS...",
     "i": "https://plotmedia.b-cdn.net/1300x1300/fe0ac799b13c3940/uploads/2026/11/SHREK-RAVE.jpg?expires=1798677977&signature=3a196b796d82248c68c1168102767a8a7005a204ca03e6874933e586258cb2ac",
     "at": "2026-12-30"
+  },
+  "https://claphamgrand.com/event/slaystation-the-master-ball/": {
+    "d": "FRIDAY 29TH JANUARY / DOORS & BAR OPEN 6:30PM / SHOW STARTS APPROX. 1 HOUR AFTER DOORS / SHOW END 10:30PM WITH AFTERPARTY UNTIL MIDNIGHT...",
+    "i": "https://plotmedia.b-cdn.net/1300x1300/fe0ac799b13c3940/uploads/2026/11/SlayStation-The-Master-Ball-scaled.jpg?expires=1798761681&signature=0719e0b8400ad1595529e9113cdbd949e922bb91d44206cdce5774febdc2e7ec",
+    "at": "2026-12-31"
   },
   "https://dickensmuseum.com/blogs/all-events/a-party-for-charles-half-term-families-tour-and-activity": {
     "d": "£8 child ticket, £14 adult ticket.We do require that in every booking you have at least one adult and one child. Thursday 18 and Friday 19 February 2027 10.30am, 12.30pm and 2.30pm Suitable for ages 5-8 year - all children must be accompanied. the event lasts around 1 hour 15…",
@@ -697,11 +702,6 @@
   "https://london.thecomedystore.co.uk/event/mike-bubbins-ideas-man-15th-november": {
     "d": "Ideas Man, noun : 'A person who is particularly good at thinking of new or original ideas.' That's what Mike Bubbins is. Not an admin man. Not an organised man. Not an especially dedicated man. This comedy tour, for instance, is a case in point. Mike has got loads of really…",
     "at": "2026-11-07"
-  },
-  "https://london.thecomedystore.co.uk/event/nye-2026": {
-    "d": "See in 2027 at The Comedy Store! Join us on New Year’s Eve for an incredible night of comedy and music. Our cheerful bar staff will ensure that the drinks keep on flowing, and our delicious diner will be open late to ensure that nobody will leave hungry. And if that’s not…",
-    "i": "https://comedy-store.transforms.svdcdn.com/production/images/2026/headers/universe-new-years-eve-poster-2026-12-31.jpg?w=728&amp;h=291&amp;q=90&amp;auto=format&amp;fit=crop&amp;dm=1792327908&amp;s=e6e094ecad224a046cb7359e379d0e8b",
-    "at": "2026-11-06"
   },
   "https://london.thecomedystore.co.uk/event/old-rope/2027-01-11_19-30": {
     "d": "Old Rope is the legendary new material night, which has a monthly residency at The Comedy Store!Hosted by Tiff Stevenson and featuring cameos from some amazing comedians and a host of familiar faces. Recent guests have included:Stephen Merchant, Roisin Conaty, Brett Goldstein,…",
@@ -1852,7 +1852,7 @@
     "at": "2026-11-06"
   },
   "https://www.artsatmarblearch.com/events/mark-thompson-s-spectacular-science-show": {
-    "at": "2026-12-01"
+    "at": "2026-12-31"
   },
   "https://www.artsatmarblearch.com/events/svn-album-launch-party": {
     "at": "2026-12-24"
@@ -1860,15 +1860,20 @@
   "https://www.artsatmarblearch.com/events/the-delicate-sound-of-pink-floyd": {
     "at": "2026-12-15"
   },
-  "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/guildhall-big-band-with-elaine-delmar": {
-    "d": "Matt Skelton leads Guildhall Big Band in a dynamic programme of music by legendary British drummer Allan Ganley, featuring multi-award-winning vocalist Elaine Delmar.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Elaine%20Delmar%201%202023%20%28credit%20Stephen%20Boffey%29.jpg.avif?itok=RTAxbpGg",
-    "at": "2026-12-29"
+  "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/compagnie-la-tempete-obsession": {
+    "d": "Obsession, in all its enveloping and all-encompassing forms, is explored by La Tempête in this towering performance of light, music and movement.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/OBSESSION_%28c%29%20Fran%C3%A7ois%20le%20Guen%204.jpg.avif?itok=63s5nVqy",
+    "at": "2026-12-31"
   },
-  "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/guildhall-improvisers-ensemble-with-kendrick-scott": {
-    "d": "Guildhall Improvisers' Ensemble is joined by US composer and drummer Kendrick Scott for a fresh exploration of Scott's compositions for small and malleable ensembles.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/KendrickScott_web.jpeg.avif?itok=-ZynsOHp",
-    "at": "2026-12-29"
+  "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/punch-brothers": {
+    "d": "GRAMMY-winning folk quintet Punch Brothers perform highlights from across their acclaimed discography.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/punch%20brothers.jpeg.avif?itok=3vvlCYos",
+    "at": "2026-12-31"
+  },
+  "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/ziad": {
+    "d": "The songs of Lebanese composer & pianist Ziad Rahbani come alive again at the hands of Faraj Suleiman, joined by a 20-piece ensemble.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-07/Adaptation%20Website.jpg.avif?itok=O3AW_u-3",
+    "at": "2026-12-31"
   },
   "https://www.barbican.org.uk/whats-on/2025/event/concrete-and-clay-archiving-the-barbican": {
     "d": "This free installation invites visitors to orient themselves in the buildings and their complex, fascinating histories in an exciting new display at the heart of the Barbican’s Foyers.",
@@ -1880,11 +1885,6 @@
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/HHTTT_BarbicanWebsite_0.jpg.avif?itok=VwC6MP8G",
     "at": "2026-11-06"
   },
-  "https://www.barbican.org.uk/whats-on/2026/event/rachmaninovs-2nd-piano-concerto": {
-    "d": "Enjoy an evening of classical music's most beloved compositions including Elgar’s Enigma Variations and Rachmaninov’s sublime Piano Concerto No.2",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/470A2888%20.jpg.avif?itok=HUtRE2Ci",
-    "at": "2026-12-19"
-  },
   "https://www.barbican.org.uk/whats-on/2026/event/relaxed-view-of-robert-ryman-the-real-thing": {
     "d": "Our Relaxed Viewings are dedicated to visitors who would benefit from a more informal approach to noise and movement in the space. With a lower visitor capacity, visitors can enter and exit freely.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Winsor%204%20web%20image.jpg.avif?itok=nSlctZA1",
@@ -1894,11 +1894,6 @@
     "d": "‘You have to see the real thing… seeing a real painting is the only way to do it.’",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-10/12.%20Robert%20Ryman%20The%20Real%20Thing%2C%20Installation%20view%2C%20Barbican%20Art%20Gallery.%20%28c%29%20Thomas%20Adank%20and%20Barbican%20Centre.jpg.avif?itok=yKNcw8SV",
     "at": "2026-11-06"
-  },
-  "https://www.barbican.org.uk/whats-on/2026/event/the-glenn-miller-orchestra": {
-    "d": "The iconic ensemble brings the spirit of the 1940s to life, celebrating the unforgettable golden age of swing.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2023-06/GlennMillerBarbican.jpg.avif?itok=_-xoWbvW",
-    "at": "2026-12-19"
   },
   "https://www.barbican.org.uk/whats-on/2026/event/the-music-of-zimmer-vs-williams": {
     "d": "Prepare for an unforgettable evening as two of the greatest film composers of all time go head-to-head.",
@@ -1960,6 +1955,11 @@
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/ANWBB.Battles.Ferrelly-958_0.jpg.avif?itok=BwOc3l35",
     "at": "2026-12-21"
   },
+  "https://www.barbican.org.uk/whats-on/2027/event/britten-sinfonia-macmillan-and-beethoven": {
+    "d": "200 years since the death of Beethoven, Britten Sinfonia performs a string orchestra arrangement of his astonishing late quartet, Op.131, said to have been his favourite.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-02/MacMillan-Childs%20composite.jpg.avif?itok=4A2G5Pj8",
+    "at": "2026-12-31"
+  },
   "https://www.barbican.org.uk/whats-on/2027/event/bsl-tour-of-robert-ryman-the-real-thing": {
     "d": "A British Sign Language tour of the exhibition, exclusively for D/deaf and hard of hearing visitors, highlighting key artworks.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-06/Ryman%20web%20image%205.jpg.avif?itok=hbMbJxhC",
@@ -1975,15 +1975,20 @@
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Tout_Rien%201%20Cr%C3%A9dit%20Angela%20Malvasi.jpg.avif?itok=bScLY-d4",
     "at": "2026-12-21"
   },
-  "https://www.barbican.org.uk/whats-on/2027/event/compagnie-la-tempete-obsession": {
-    "d": "Obsession, in all its enveloping and all-encompassing forms, is explored by La Tempête in this towering performance of light, music and movement.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/OBSESSION_%28c%29%20Fran%C3%A7ois%20le%20Guen%204.jpg.avif?itok=63s5nVqy",
-    "at": "2026-11-08"
-  },
   "https://www.barbican.org.uk/whats-on/2027/event/free-friday-lunchtime-concert": {
     "d": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/240112%20LSO%20FLTC%20-%20low%20res.%20Credit_Tom%20Lovatt-136.jpg.avif?itok=VQ-ZGCdn",
     "at": "2026-12-27"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/guildhall-big-band-with-elaine-delmar": {
+    "d": "Matt Skelton leads Guildhall Big Band in a dynamic programme of music by legendary British drummer Allan Ganley, featuring multi-award-winning vocalist Elaine Delmar.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Elaine%20Delmar%201%202023%20%28credit%20Stephen%20Boffey%29.jpg.avif?itok=RTAxbpGg",
+    "at": "2026-12-31"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/guildhall-improvisers-ensemble-with-kendrick-scott": {
+    "d": "Guildhall Improvisers' Ensemble is joined by US composer and drummer Kendrick Scott for a fresh exploration of Scott's compositions for small and malleable ensembles.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/KendrickScott_web.jpeg.avif?itok=-ZynsOHp",
+    "at": "2026-12-31"
   },
   "https://www.barbican.org.uk/whats-on/2027/event/guildhall-school-lisola-disabitata-by-joseph-haydn": {
     "d": "What happens when a life is entirely shaped by a belief that turns out to be false? Delve into Joseph Haydn’s immensely expressive, four-hander dramatic opera.",
@@ -2004,6 +2009,11 @@
     "d": "A monstrous feast, a tumultuous celebration of life, and a ritual of the human psyche. Euripides’ classic is brought to searing life in a post-colonial adaptation by Wole Soyinka.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/2027_Spring_Season_digital%20assets_The%20Bacchae_1920x1080_no%20text.jpg.avif?itok=4HQ6VAGW",
     "at": "2026-12-21"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/jasdeep-singh-degun-x-bbc-symphony-orchestra": {
+    "d": "Kirill Karabits conducts Jasdeep Singh Degun's new Sitar Concerto and Sergei Prokofiev's seventh symphony in a programme that bridges cultures, contexts and continents.",
+    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/22%20Jan_RED_Image_Template%20Jasdeep%20Singh%20Degun%20Crop.jpg.avif?itok=_37ZTJjr",
+    "at": "2026-12-31"
   },
   "https://www.barbican.org.uk/whats-on/2027/event/john-waters-lets-take-over-the-world": {
     "d": "The legendary filmmaker, ‘Pope of Trash’ and writer with a brilliantly twisted mind is back on the road with a whole new radical comedy revival show.",
@@ -2059,11 +2069,6 @@
     "d": "Masterfully crafted life-sized puppets and striking visuals combine in this remarkable take on Ibsen's classic drama about grabbing hold of freedom.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/A%20Dolls%20House_Credit_Johan%20Karlsson.jpg.avif?itok=gOZO-jTn",
     "at": "2026-12-21"
-  },
-  "https://www.barbican.org.uk/whats-on/2027/event/punch-brothers": {
-    "d": "GRAMMY-winning folk quintet Punch Brothers perform highlights from across their acclaimed discography.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/punch%20brothers.jpeg.avif?itok=3vvlCYos",
-    "at": "2026-12-28"
   },
   "https://www.barbican.org.uk/whats-on/2027/event/robert-ryman-exhibition-tour-with-curator-wells-fray-smith": {
     "d": "Join Curator Wells Fray-Smith as she shares personal highlights from the exhibition and offers insights into Robert Ryman’s life and work.",
@@ -2149,11 +2154,6 @@
     "d": "A powerful theatrical adaptation of Alex Wheatle’s novella exploring courage, loyalty and the price of telling the truth.",
     "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Witness_1.jpg.avif?itok=sShP1OKF",
     "at": "2026-12-21"
-  },
-  "https://www.barbican.org.uk/whats-on/2027/event/ziad": {
-    "d": "The songs of Lebanese composer & pianist Ziad Rahbani come alive again at the hands of Faraj Suleiman, joined by a 20-piece ensemble.",
-    "i": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-07/Adaptation%20Website.jpg.avif?itok=O3AW_u-3",
-    "at": "2026-12-27"
   },
   "https://www.barbican.org.uk/whats-on/2027/event/zoo-co-three-men-on-a-billboard": {
     "d": "A charged, playful and unpredictably live performance based on the remarkable true story of three men who turned into unlikely celebrities.",
@@ -2396,7 +2396,7 @@
     "at": "2026-11-30"
   },
   "https://www.eventim.co.uk/event/deep-purple-eventim-apollo-20946636/?affiliate=HAL": {
-    "at": "2026-12-01"
+    "at": "2026-12-31"
   },
   "https://www.eventim.co.uk/event/denouement-an-improvised-mystery-eventim-apollo-22062162/?affiliate=HAL": {
     "at": "2026-12-08"
@@ -2459,7 +2459,7 @@
     "at": "2026-12-15"
   },
   "https://www.eventim.co.uk/event/the-fratellis-eventim-apollo-20138811/?affiliate=HAL": {
-    "at": "2026-11-30"
+    "at": "2026-12-31"
   },
   "https://www.eventim.co.uk/event/twilight-new-moon-eventim-apollo-21633663/?affiliate=HAL": {
     "at": "2026-12-24"
@@ -2518,7 +2518,7 @@
     "at": "2026-12-12"
   },
   "https://www.gasworks.org.uk/exhibitions/paloma-contreras-lomas-exhibition/": {
-    "at": "2026-12-01"
+    "at": "2026-12-31"
   },
   "https://www.gasworks.org.uk/exhibitions/pedro-neves-exhibition/": {
     "at": "2026-12-07"
@@ -2671,8 +2671,8 @@
     "i": "https://www.horniman.ac.uk/wp-content/uploads/2026/10/Untitled-design-4.jpg",
     "at": "2026-12-02"
   },
-  "https://www.jermynstreettheatre.co.uk/show/everybody/": {
-    "at": "2026-12-13"
+  "https://www.jermynstreettheatre.co.uk/show/everybody2027/": {
+    "at": "2026-12-31"
   },
   "https://www.jermynstreettheatre.co.uk/show/its-a-wonderful-life/": {
     "at": "2026-12-06"
@@ -2941,7 +2941,7 @@
     "at": "2026-12-27"
   },
   "https://www.pleasance.co.uk/event/frosty-and-fletch-work-progress": {
-    "at": "2026-12-01"
+    "at": "2026-12-31"
   },
   "https://www.pleasance.co.uk/event/glenn-moore-work-progress": {
     "at": "2026-12-29"
@@ -3081,7 +3081,8 @@
     "at": "2026-11-06"
   },
   "https://www.rbo.org.uk/things-to-do/christmas-in-covent-garden": {
-    "at": "2026-12-01"
+    "i": "https://images.prismic.io/royal-opera-house/kCmFYrRta6VDY9wb_RBOTree-8784.jpg?auto=format%2Ccompress&rect=0%2C1084%2C7957%2C2984&w=1440&h=540",
+    "at": "2026-12-31"
   },
   "https://www.rbo.org.uk/tickets-and-events/costume-design-tour-details": {
     "d": "Find out about Sip and Sketch: Costume Design Tour at the Royal Opera House. From concept to creation, explore the craftsmanship that transforms some of the most iconic costumes in stage history from concept to creation.",
@@ -3313,6 +3314,11 @@
     "i": "https://www.rmg.co.uk/sites/default/files/styles/large/public/2026-06/Chuck%20Ragan.png.webp?itok=GRe5IfNN",
     "at": "2026-11-22"
   },
+  "https://www.rmg.co.uk/whats-on/cutty-sark/heritage-crafts-weekend": {
+    "d": "We're celebrating the heritage craft skills used to build and maintain Cutty Sark with drop-in activities",
+    "i": "https://www.rmg.co.uk/sites/default/files/styles/large/public/2025-06/T4638-050.jpg.webp?itok=hoRtcJby",
+    "at": "2026-12-31"
+  },
   "https://www.rmg.co.uk/whats-on/cutty-sark/jack-nancy-family-trail": {
     "d": "Set sail for a thrilling adventure on board Cutty Sark this spring, inspired by Quentin Blake's gorgeous picture book, Jack and Nancy",
     "i": "https://www.rmg.co.uk/sites/default/files/styles/large/public/2026-12/Jack%20and%20Nancy%20boats%20and%20quayside%2C%20Quentin%20Blake.jpg.webp?itok=kS1Q80IE",
@@ -3367,11 +3373,6 @@
     "d": "Blast off on an unforgettable journey through space in this exciting science theatre show, and answer some big questions about the Universe along the way",
     "i": "https://www.rmg.co.uk/sites/default/files/styles/large/public/2026-02/Unboxing%20the%20Universe%20Hero%20Crop%201.jpg.webp?itok=DonDapVC",
     "at": "2026-11-29"
-  },
-  "https://www.rmg.co.uk/whats-on/national-maritime-museum/unboxing-universe-relaxed-performance": {
-    "d": "This relaxed performance of Unboxing the Universe is dedicated to children who are neurodivergent, along with their families and carers",
-    "i": "https://www.rmg.co.uk/sites/default/files/styles/large/public/2026-02/Unboxing%20the%20Universe%20Hero%20Crop%201.jpg.webp?itok=DonDapVC",
-    "at": "2026-12-03"
   },
   "https://www.rmg.co.uk/whats-on/national-maritime-museum/windrush-food-culture/exhibition": {
     "d": "This free exhibition explores Windrush food culture and its impact on Britain through the decades: from the margins to the mainstream",
@@ -3569,6 +3570,11 @@
     "i": "https://images.sadlerswells.com/uploads/2021/09/SWSecondaryLogo_red.jpg?fit=1024%2C1024",
     "at": "2026-11-07"
   },
+  "https://www.sadlerswells.com/whats-on/kandyan-pahim-path/": {
+    "d": "Kandyan Dancers Company - Pahim Path 2027 - Lilian Baylis Studio - Sadler's Wells",
+    "i": "https://images.sadlerswells.com/uploads/2021/09/SWSecondaryLogo_red.jpg?fit=1024%2C1024&webp=1",
+    "at": "2026-12-31"
+  },
   "https://www.sadlerswells.com/whats-on/kidd-pivot-crystal-pite-jonathon-young-assembly-hall-2027/": {
     "d": "Kidd Pivot - Crystal Pite & Jonathon Young - Assembly Hall - Sadler's Wells Theatre",
     "i": "https://images.sadlerswells.com/uploads/2021/09/SWSecondaryLogo_red.jpg?fit=1024%2C1024",
@@ -3598,11 +3604,6 @@
     "d": "Mythos: Ragnarök | Ed Gamester - Peacock Theatre - Sadler's Wells",
     "i": "https://images.sadlerswells.com/uploads/2021/09/SWSecondaryLogo_red.jpg?fit=1024%2C1024&webp=1",
     "at": "2026-11-12"
-  },
-  "https://www.sadlerswells.com/whats-on/northern-ballet-robin-hood/": {
-    "d": "Northern Ballet - Robin Hood - Sadler's Wells East",
-    "i": "https://images.sadlerswells.com/uploads/2021/09/SWSecondaryLogo_red.jpg?fit=1024%2C1024",
-    "at": "2026-12-24"
   },
   "https://www.sadlerswells.com/whats-on/northern-ballet-wuthering-heights/": {
     "d": "Northern Ballet - Wuthering Heights - Sadler's Wells Theatre",
@@ -3880,6 +3881,11 @@
     "i": "https://admin.somersethouse.org.uk/images/vdj9PlP2qSapV_EfFzuwSJ-gfF4=/6977/width-56/066A708B-63D4-4CAD-BAA5-16E7BB73A66C_1_201_a.jpeg",
     "at": "2026-11-13"
   },
+  "https://www.somersethouse.org.uk/whats-on/grounding-practice/sophia-al-maria-in-conversation-with-joss-bitelli": {
+    "d": "Sophia Al-Maria in conversation with cinematographer Joss Bitelli to discuss the making of Gravity ∞ Grace and 7ilween",
+    "i": "https://admin.somersethouse.org.uk/images/X4x0EFh3M7I0E2hTS4lLa04tGDM=/7107/width-56%7Cformat-jpeg/Screenshot_2026-12-02_144555.png",
+    "at": "2026-12-31"
+  },
   "https://www.somersethouse.org.uk/whats-on/sami-flag": {
     "d": "To coincide with Through Our Eyes: Sámi Art and Culture, the Sámi flag flies atop Somerset House’s dome overlooking London and the River Thames.",
     "i": "https://www.somersethouse.org.uk/images/social.jpg",
@@ -3894,11 +3900,6 @@
     "d": "For the final night of the season, Oluwa.MP4 steps up to close things out.",
     "i": "https://admin.somersethouse.org.uk/images/g3bvp-oWNCRWkXS7b0ZQwkvVtLw=/6844/width-56/OLUWA.jpg",
     "at": "2026-12-18"
-  },
-  "https://www.somersethouse.org.uk/whats-on/skate-lates-with-aperol-spritz-soft-life-ski": {
-    "d": "For this special winter session, we’re teaming up with Soft Life Ski.",
-    "i": "https://admin.somersethouse.org.uk/images/kQFMTnr6_-yKydlpaSGa2Fy5pTc=/6896/width-56/Soft_Life_Ski_HEADER.jpg",
-    "at": "2026-12-06"
   },
   "https://www.somersethouse.org.uk/whats-on/skate-new-years-eve-at-somerset-house-2026": {
     "d": "Celebrate New Year’s Eve 2026 in London at Somerset House with ice skating, live DJs, festive dining and exclusive fireworks views. Tickets from £71.50.",
@@ -3940,6 +3941,11 @@
     "i": "https://www.southlondongallery.org/wp-content/uploads/2026/12/Previous-Work-Young-jun-Tak.jpg",
     "at": "2026-12-25"
   },
+  "https://www.southlondongallery.org/events/the-conch-3/": {
+    "d": "Join us for The Conch, an event at which artists share works in progress and the audience is invited to share their reactions, thoughts and feedback. This edition of The Conch brings together three works (created by, Alexander Gallimore, Jess Rowley and Masato Yamada) shaped by…",
+    "i": "https://www.southlondongallery.org/wp-content/uploads/2026/12/ListeningGlossarySouthbankCentre_Credit_DevikaBilimoria.jpg",
+    "at": "2026-12-31"
+  },
   "https://www.stmartin-in-the-fields.org/whats-on/daytime-disco-in-the-crypt/": {
     "at": "2026-12-02"
   },
@@ -3961,10 +3967,6 @@
     "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/David_Hockney_My_Parents_1977._Tate._Purchased.width-600.jpg",
     "at": "2026-11-07"
   },
-  "https://www.tate.org.uk/whats-on/tate-britain/lgbtqia-tours-tate-britain": {
-    "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_guzegEz.jpg",
-    "at": "2026-12-11"
-  },
   "https://www.tate.org.uk/whats-on/tate-britain/save-the-dates": {
     "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Save_the_Dates_event_lead_image.width-600.jpg",
     "at": "2026-12-02"
@@ -3972,6 +3974,10 @@
   "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce": {
     "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Sonia_Boyce_2027_programme_lead_image.width-600.jpg",
     "at": "2026-11-07"
+  },
+  "https://www.tate.org.uk/whats-on/tate-britain/tate-britain-family-tours": {
+    "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/iBase_ID_52652_Membership_Marketing_Shoot_TB_..width-600.jpg",
+    "at": "2026-12-31"
   },
   "https://www.tate.org.uk/whats-on/tate-britain/tate-britain-members-welcome-tour": {
     "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/members_open28_y6v9T3x.width-600.jpg",
@@ -4036,6 +4042,10 @@
   "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc": {
     "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_the.width-600.jpg",
     "at": "2026-11-06"
+  },
+  "https://www.tate.org.uk/whats-on/tate-modern/lgbtqia-tours-at-tate-modern": {
+    "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_iBdl4U2.jpg",
+    "at": "2026-12-31"
   },
   "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic": {
     "i": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Fan_Ho_Smoky_World_ID_067_Light_and_Magic.width-600.jpg",
@@ -4311,6 +4321,11 @@
     "d": "History and myth converge in this cinematic short film",
     "i": "https://vanda-production-assets.s3.amazonaws.com/2026/07/14/16/09/42/1f25af9f-f3a9-4de3-b5fa-56e95080e7f8/saodat-ismailova-melted-into-the-sun_960.jpg",
     "at": "2026-11-06"
+  },
+  "https://www.vam.ac.uk/event/vbrAodAAed/members-welcome-tour-07-01-2027": {
+    "d": "Recently become a Member or wanting to reconnect with the museum? Join one of our free Members-only introductory tours.",
+    "i": "https://vanda-production-assets.s3.amazonaws.com/2026/12/11/15/43/19/4f688278-580c-49d7-97bf-2f9e6ae12b42/members-welcome-tour_960.jpg",
+    "at": "2026-12-31"
   },
   "https://www.vam.ac.uk/event/w2VbAjO8Gaq/motions-and-notions-of-fastening-2026-2027": {
     "d": "A new commission for V&A East’s New Work, exploring the theme The Stories of Clothes",

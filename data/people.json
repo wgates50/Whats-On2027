@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:52:13.501Z",
+  "generatedAt": "2026-12-31T01:42:23.426Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -1462,17 +1462,6 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Experimental Ambient"
-      ]
-    },
-    {
-      "id": "annastasia-baker",
-      "name": "Annastasia Baker",
-      "kind": "music",
-      "tm": [
-        "K8vZ917q28f"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
       ]
     },
     {
@@ -8260,23 +8249,6 @@
       ]
     },
     {
-      "id": "dj-drez-hip-hop-back-in-the-day",
-      "name": "DJ Drez (Hip-Hop Back In The Day)",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.djdrez.com/",
-        "spotify": "https://open.spotify.com/artist/5j3iObqG7iT7utWpTTmC7F",
-        "instagram": "https://www.instagram.com/djdrez/",
-        "youtube": "https://www.youtube.com/channel/UCxcpORf7Cu-Tvgy6S_Zeu9A"
-      },
-      "tm": [
-        "K8vZ917QzY0"
-      ],
-      "genres": [
-        "Music/Hip-Hop/Rap/Hip-Hop/Rap"
-      ]
-    },
-    {
       "id": "dj-frankie-d",
       "name": "DJ Frankie D",
       "kind": "music",
@@ -10557,6 +10529,17 @@
       ]
     },
     {
+      "id": "fleetwood-mac-our-own-way",
+      "name": "Fleetwood Mac: Our Own Way",
+      "kind": "music",
+      "tm": [
+        "K8vZ917r9hV"
+      ],
+      "genres": [
+        "Music/Rock/Classic Rock"
+      ]
+    },
+    {
       "id": "fleetwood-macs-rumours",
       "name": "Fleetwood Mac's Rumours",
       "kind": "music",
@@ -12170,7 +12153,10 @@
         "K8vZ917ut-f"
       ],
       "genres": [
-        "Music/Rock/Pop"
+        "Music/Rock/Pop",
+        "Music/Jazz",
+        "Music/Funk",
+        "Music/World Music"
       ]
     },
     {
@@ -12346,6 +12332,17 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Musical"
+      ]
+    },
+    {
+      "id": "hamish-shepherd",
+      "name": "Hamish Shepherd",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ917r777"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -14878,6 +14875,17 @@
       ]
     },
     {
+      "id": "javier-jarquin",
+      "name": "Javier Jarquin",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ9174R-0"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "jawjee",
       "name": "Jawjee",
       "kind": "music",
@@ -15632,24 +15640,6 @@
       ],
       "genres": [
         "Music/Pop/Pop"
-      ]
-    },
-    {
-      "id": "jools-holland-and-his-rhythm-and-blues-orchestra",
-      "name": "Jools Holland and His Rhythm & Blues Orchestra",
-      "kind": "music",
-      "links": {
-        "homepage": "https://www.joolsholland.com",
-        "spotify": "https://open.spotify.com/artist/6eLbRJP12OhyvUv4ntto4e",
-        "instagram": "https://www.instagram.com/jools.holland.official/",
-        "wiki": "https://en.wikipedia.org/wiki/Jools_Holland%27s_Rhythm_and_Blues_Orchestra",
-        "youtube": "https://www.youtube.com/joolsholland"
-      },
-      "tm": [
-        "K8vZ9175RR0"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
       ]
     },
     {
@@ -16466,6 +16456,11 @@
       ]
     },
     {
+      "id": "kaytranada",
+      "name": "Kaytranada",
+      "kind": "music"
+    },
+    {
       "id": "keep-it-clean-for-the-hygiene-bank",
       "name": "Keep It Clean! for The Hygiene Bank",
       "kind": "comedy",
@@ -16789,6 +16784,17 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Podcast"
+      ]
+    },
+    {
+      "id": "kimberly-rose",
+      "name": "Kimberly Rose",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ917NA1f"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -19215,20 +19221,6 @@
       ]
     },
     {
-      "id": "mark-silcox",
-      "name": "Mark Silcox",
-      "kind": "comedy",
-      "links": {
-        "instagram": "https://www.instagram.com/silcox_mark/"
-      },
-      "tm": [
-        "K8vZ917LyxV"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "marlon-davis",
       "name": "Marlon Davis",
       "kind": "comedy",
@@ -20432,21 +20424,6 @@
       ]
     },
     {
-      "id": "miles-mindlin",
-      "name": "Miles Mindlin",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/5okdLjzBfmCf68X4zbFka6",
-        "instagram": "https://www.instagram.com/milesmindlin/"
-      },
-      "tm": [
-        "K8vZ917x4S0"
-      ],
-      "genres": [
-        "Music/Jazz/Jazz"
-      ]
-    },
-    {
       "id": "milkfest",
       "name": "Milkfest",
       "kind": "music",
@@ -20480,6 +20457,17 @@
       ],
       "genres": [
         "Music/Hip-Hop/Rap/Hip-Hop/Rap"
+      ]
+    },
+    {
+      "id": "milton-jones",
+      "name": "Milton Jones",
+      "kind": "comedy",
+      "tm": [
+        "K8vZ917GA87"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -21041,20 +21029,6 @@
       ]
     },
     {
-      "id": "muhsin-yesilada",
-      "name": "muhsin yesilada",
-      "kind": "comedy",
-      "links": {
-        "instagram": "https://www.instagram.com/muhsin_yesilada/"
-      },
-      "tm": [
-        "K8vZ917qCDf"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "mundy",
       "name": "Mundy",
       "kind": "music",
@@ -21255,11 +21229,6 @@
       "genres": [
         "Music/Hip-Hop/Rap/Urban"
       ]
-    },
-    {
-      "id": "nabil-abdul-rashid",
-      "name": "Nabil Abdul Rashid",
-      "kind": "comedy"
     },
     {
       "id": "nabil-abdulrashid",
@@ -23351,28 +23320,6 @@
       ]
     },
     {
-      "id": "paul-merton",
-      "name": "Paul Merton",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ9175Ucf"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
-      "id": "paul-merton-and-suki-websters-improv-show",
-      "name": "Paul Merton & Suki Webster's Improv Show",
-      "kind": "theatre",
-      "tm": [
-        "K8vZ917qyV7"
-      ],
-      "genres": [
-        "Arts & Theatre/Theatre/Comedy"
-      ]
-    },
-    {
       "id": "paul-stephan",
       "name": "Paul Stephan",
       "kind": "music",
@@ -24505,6 +24452,17 @@
       ]
     },
     {
+      "id": "rancoeur",
+      "name": "Rancoeur",
+      "kind": "music",
+      "tm": [
+        "K8vZ917NASV"
+      ],
+      "genres": [
+        "Music/Rock/Oi!"
+      ]
+    },
+    {
       "id": "rapperholic-uk",
       "name": "Rapperholic UK",
       "kind": "music",
@@ -25461,20 +25419,6 @@
       ]
     },
     {
-      "id": "room-187",
-      "name": "Room 187",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/room187uk/"
-      },
-      "tm": [
-        "K8vZ917Lx37"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
-      ]
-    },
-    {
       "id": "room-on-the-broom",
       "name": "Room On the Broom",
       "kind": "family",
@@ -26309,6 +26253,17 @@
       ],
       "genres": [
         "Music/Metal/Heavy Metal"
+      ]
+    },
+    {
+      "id": "saxon-sound",
+      "name": "Saxon Sound",
+      "kind": "music",
+      "tm": [
+        "K8vZ917r4S7"
+      ],
+      "genres": [
+        "Music/Reggae/Reggae"
       ]
     },
     {
@@ -28770,20 +28725,6 @@
       ],
       "genres": [
         "Music/Alternative/Alternative"
-      ]
-    },
-    {
-      "id": "suki-webster",
-      "name": "Suki Webster",
-      "kind": "comedy",
-      "links": {
-        "instagram": "https://www.instagram.com/sukiwebster/"
-      },
-      "tm": [
-        "K8vZ917LjY7"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -32805,6 +32746,20 @@
       ]
     },
     {
+      "id": "tom-witcombe",
+      "name": "Tom Witcombe",
+      "kind": "comedy",
+      "links": {
+        "instagram": "https://www.instagram.com/tomwitcombecomedy/"
+      },
+      "tm": [
+        "K8vZ917-hQV"
+      ],
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ]
+    },
+    {
       "id": "tomas-fuentes",
       "name": "Tomàs Fuentes",
       "kind": "comedy",
@@ -33730,20 +33685,6 @@
       ],
       "genres": [
         "Music/Pop/Adult Alternative Pop"
-      ]
-    },
-    {
-      "id": "velvet-indigo",
-      "name": "Velvet Indigo",
-      "kind": "music",
-      "links": {
-        "instagram": "https://www.instagram.com/velvetindigo.uk/"
-      },
-      "tm": [
-        "K8vZ917Opl7"
-      ],
-      "genres": [
-        "Music/R&B/Soul"
       ]
     },
     {
@@ -35119,17 +35060,17 @@
       "venueId": "",
       "sourceId": "ticketmaster",
       "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L0R&date=2026-12-30&time=7.45PM",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L15&date=2026-12-31&time=3.00PM",
       "type": "concert",
       "category": "shows",
-      "startDate": "2026-12-30",
+      "startDate": "2026-12-31",
       "endDate": "2027-08-30",
       "firstSeen": "2026-11-02",
       "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
       "schedule": {
-        "from": "2026-12-30",
+        "from": "2026-12-31",
         "times": [],
-        "days": "1101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
+        "days": "101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
       },
       "genres": [
         "Music/Pop/Electro Pop"
@@ -35138,250 +35079,6 @@
         "abba-voyage"
       ],
       "venueName": "ABBA Arena"
-    },
-    {
-      "id": "~blue-note-london:event-2300656e80e209b7",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Jools Holland and His Rhythm and Blues Orchestra",
-      "url": "https://www.ticketmaster.co.uk/jools-holland-and-his-rhythm-and-london-30-12-2026/event/2300656E80E209B7",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-12-30",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/a/348/04757786-7779-4d73-82e5-87c82e80a348_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Doors 17:00",
-      "genres": [
-        "Music/R&B/R&B"
-      ],
-      "people": [
-        "jools-holland-and-his-rhythm-and-blues-orchestra"
-      ],
-      "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-the-sound-of-tina-tickets-fp4y0t-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Sound of Tina",
-      "url": "https://www.universe.com/events/the-sound-of-tina-tickets-FP4Y0T?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-12-17",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/R&B"
-      ],
-      "people": [
-        "annastasia-baker"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~jazz-cafe:events-the-score-revisited-30th-anniversary-tickets-9b5wdl-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Score Revisited - 30th Anniversary",
-      "url": "https://www.universe.com/events/the-score-revisited-30th-anniversary-tickets-9B5WDL?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Soul"
-      ],
-      "people": [
-        "velvet-indigo",
-        "dj-drez-hip-hop-back-in-the-day"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~new-cross-inn:events-peter-and-the-test-tube-babies-tickets-qv5sb3-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Peter And The Test Tube Babies",
-      "url": "https://www.universe.com/events/peter-and-the-test-tube-babies-tickets-QV5SB3?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Pop"
-      ],
-      "people": [
-        "peter-and-the-test-tube-babies"
-      ],
-      "venueName": "New Cross Inn"
-    },
-    {
-      "id": "~outernet-live:event-3700657e91471d28",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Room 187: Slow Jams Special",
-      "url": "https://www.ticketmaster.co.uk/room-187-slow-jams-special-london-30-12-2026/event/3700657E91471D28",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-12-08",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/e/3c4/aa8c66d3-484d-4ac3-9bb4-e8121d24b3c4_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/R&B"
-      ],
-      "people": [
-        "room-187"
-      ],
-      "venueName": "Outernet Live"
-    },
-    {
-      "id": "~the-boom-boom-club:fleetwood-bac-42807002",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "Fleetwood Bac",
-      "url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Fleetwood-Bac/42807002/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "19:30",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/b/1/5/2352230_f3beb238_fleetwood-bac.jpg",
-      "description": "Fleetwood Bac replicate a full Fleetwood Mac show as they were back in the 70s & 80s.",
-      "price": "paid",
-      "genres": [
-        "Music/Covers Band/Tribute Act"
-      ],
-      "people": [
-        "fleetwood-bac"
-      ],
-      "venueName": "The Boom Boom Club"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2I&date=2026-12-30&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24I&date=2026-12-30&time=7.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": "2027-12-29",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-30",
-        "times": [],
-        "days": "11111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111101011"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
-    },
-    {
-      "id": "~the-top-secret-comedy-club:bring-the-laughter-the-last-laugh-of-2026-in-london-43361648",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "Bring The Laughter : The Last Laugh of 2026 in London",
-      "url": "https://www.skiddle.com/whats-on/London/The-Top-Secret-Comedy-Club/Bring-The-Laughter--The-Last-Laugh-of-2026-in-London/43361648/",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-12-16",
-      "startTime": "18:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/0/d/e/2493322_e5cf90e7_bring-the-laughter-the-last-laugh-of-2026-in-london.jpg",
-      "description": "Bring The Laughter returns for a spectacular end of year comedy special, bringing together four fantastic comedians to see out the year in style.",
-      "genres": [
-        "Comedy"
-      ],
-      "people": [
-        "nabil-abdul-rashid",
-        "nabil-abdulrashid",
-        "muhsin-yesilada"
-      ],
-      "venueName": "The Top Secret Comedy Club"
-    },
-    {
-      "id": "~top-secret-comedy-club:events-bring-the-laughter-the-last-laugh-of-2026-london-tickets-qmlg82-ref-ticke",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Bring The Laughter: The Last Laugh of 2026 - London",
-      "url": "https://www.universe.com/events/bring-the-laughter-the-last-laugh-of-2026-london-tickets-QMLG82?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-12-16",
-      "startTime": "18:00",
-      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "tommy-sandhu",
-        "nabil-abdulrashid",
-        "mark-silcox",
-        "muhsin-yesilada"
-      ],
-      "venueName": "Top Secret Comedy Club"
-    },
-    {
-      "id": "~vortex-jazz-club:events-miles-mindlin-and-friends-tickets-ys7892-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Miles Mindlin and Friends",
-      "url": "https://www.universe.com/events/miles-mindlin-and-friends-tickets-YS7892?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-30",
-      "endDate": null,
-      "firstSeen": "2026-11-24",
-      "startTime": "19:45",
-      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Jazz/Jazz"
-      ],
-      "people": [
-        "miles-mindlin"
-      ],
-      "venueName": "Vortex Jazz Club"
     },
     {
       "id": "~blue-note-london:event-2300655ae3a9126d",
@@ -35626,16 +35323,36 @@
       "venueName": "The Cross"
     },
     {
-      "id": "~the-phoenix:events-old-school-indie-nye-party-thu-31-december-8-30pm-1-30am-18-tickets-k4dbg",
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
       "venueId": "",
       "sourceId": "ticketmaster",
-      "title": "Old School Indie NYE Party - Thu 31 December, 8:30pm-1:30am (18+)",
-      "url": "https://www.universe.com/events/old-school-indie-nye-party-thu-31-december-8-30pm-1-30am-18-tickets-K4DBGV?ref=ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2K&date=2026-12-31&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-02",
+      "firstSeen": "2026-11-28",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
+    },
+    {
+      "id": "~the-phoenix:events-old-school-indie-nye-party-thu-31-december-8-30pm-18-90-sold-tickets-k4db",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Old School Indie NYE Party - Thu 31 December, 8:30pm (18+) 90% sold",
+      "url": "https://www.universe.com/events/old-school-indie-nye-party-thu-31-december-8-30pm-18-90-sold-tickets-K4DBGV?ref=ticketmaster",
       "type": "concert",
       "category": "shows",
       "startDate": "2026-12-31",
       "endDate": null,
-      "firstSeen": "2026-11-02",
+      "firstSeen": "2026-12-31",
       "startTime": "20:30",
       "image": "https://s1.ticketm.net/dam/a/5a7/e30aa7b5-613e-4355-884e-1c23852cb5a7_RETINA_LANDSCAPE_16_9.jpg",
       "genres": [
@@ -35645,6 +35362,31 @@
         "an-afternoon-of-indie-indie-for-the-over-30s"
       ],
       "venueName": "The Phoenix"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24K&date=2026-12-31&time=4.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2026-12-31",
+      "endDate": "2027-12-30",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2026-12-31",
+        "times": [],
+        "days": "1111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111101111010111"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
     },
     {
       "id": "~vortex-jazz-club:events-ian-shaws-new-years-eve-bash-tickets-bgst1m-ref-ticketmaster",
@@ -35845,6 +35587,28 @@
         "comedy-carnival"
       ],
       "venueName": "Comedy Carnival Covent Garden"
+    },
+    {
+      "id": "~drumsheds-london:kaytranada-concert-43419734",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "KAYTRANADA Concert",
+      "url": "https://www.skiddle.com/whats-on/London/Drumsheds-London/KAYTRANADA-Concert/43419734/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-02",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "15:00",
+      "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+      "description": "Kaytranada concert - Drumsheds",
+      "genres": [
+        "Live music"
+      ],
+      "people": [
+        "kaytranada"
+      ],
+      "venueName": "Drumsheds London"
     },
     {
       "id": "~jazz-cafe:events-riva-starr-tickets-hk0l26-ref-ticketmaster",
@@ -36453,6 +36217,27 @@
         "afriquoi"
       ],
       "venueName": "Blue Note London"
+    },
+    {
+      "id": "~boisdale-canary-wharf:events-dj-nights-mi-soul-radio-fridays-tickets-6rd012-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "DJ Nights: Mi-Soul Radio Fridays",
+      "url": "https://www.universe.com/events/dj-nights-mi-soul-radio-fridays-tickets-6RD012?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-08",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/R&B/Classic R&B"
+      ],
+      "people": [
+        "mi-soul"
+      ],
+      "venueName": "Boisdale, Canary Wharf"
     },
     {
       "id": "~boisdale-canary-wharf:events-fil-straughan-presents-the-spirit-of-luther-vandross-tickets-l8jndy-ref-t",
@@ -38050,6 +37835,27 @@
       "venueName": "Boisdale, Canary Wharf"
     },
     {
+      "id": "~boisdale-canary-wharf:events-dj-nights-the-caribbean-one-love-dinner-after-party-with-saxon-sound-tick",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "DJ Nights: The Caribbean One Love Dinner & After-Party with Saxon Sound",
+      "url": "https://www.universe.com/events/dj-nights-the-caribbean-one-love-dinner-after-party-with-saxon-sound-tickets-Q52VYK?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-16",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "20:00",
+      "image": "https://s1.ticketm.net/dam/c/27e/458d1b62-6e4f-4ffd-8941-9ed303d8e27e_106041_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Reggae/Reggae"
+      ],
+      "people": [
+        "saxon-sound"
+      ],
+      "venueName": "Boisdale, Canary Wharf"
+    },
+    {
       "id": "~cart-and-horses:events-fab-femme-the-tr5s-cold-july-tickets-ypmqwj-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -38302,6 +38108,31 @@
         "emma-rawicz"
       ],
       "venueName": "Vortex Jazz Club"
+    },
+    {
+      "id": "~blue-note-jazz-club:shez-raja-ft-guthrie-govan-43418423",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Shez Raja ft Guthrie Govan",
+      "url": "https://www.skiddle.com/whats-on/London/Blue-Note-Jazz-Club/Shez-Raja-ft-Guthrie-Govan/43418423/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-17",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "18:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/3/6/2/2504029_bfb52db2_shez-raja-ft-guthrie-govan.jpg",
+      "description": "Virtuoso bass player Shez Raja and guitar legend Guthrie Govan join forces for an evening of unparalleled musical virtuosity",
+      "price": "paid",
+      "genres": [
+        "Music/Jazz",
+        "Music/Funk",
+        "Music/World Music"
+      ],
+      "people": [
+        "guthrie-govan"
+      ],
+      "venueName": "Blue Note Jazz Club"
     },
     {
       "id": "~blue-note-london:event-2300655eb02b1438",
@@ -39761,7 +39592,11 @@
         "Arts & Theatre/Comedy/Comedy"
       ],
       "people": [
-        "comedy-carnival"
+        "comedy-carnival",
+        "tom-witcombe",
+        "kimberly-rose",
+        "javier-jarquin",
+        "hamish-shepherd"
       ],
       "venueName": "Comedy Carnival Covent Garden"
     },
@@ -42368,6 +42203,32 @@
       "venueName": "Jazz Cafe"
     },
     {
+      "id": "~kensington-united-reformed-church:the-music-of-the-lord-of-the-rings-by-candlelight-43418421",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "The Music of The Lord of The Rings by candlelight",
+      "url": "https://www.skiddle.com/whats-on/London/Kensington-United-Reformed-Church/The-Music-of-The-Lord-of-The-Rings-by-candlelight/43418421/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-05",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "19:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/1/2/6/2504027_ab19c509_the-music-of-the-lord-of-the-rings-by-candlelight.jpg",
+      "description": "Join us on February 5th at the stunning Kensington United Reformed Church, lit by the flicker of hundreds of candles, for \"Our precious concert\"!",
+      "genres": [
+        "Music/Themed",
+        "Music/Classical",
+        "Music/Covers Band/Tribute Act",
+        "Music/World Music",
+        "Music/Orchestral"
+      ],
+      "people": [
+        "mystery-ensemble"
+      ],
+      "venueName": "Kensington United Reformed Church"
+    },
+    {
       "id": "~new-cross-inn:events-ion-maiden-tickets-1qrj57-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -42653,6 +42514,27 @@
         "dj-funky-flirt"
       ],
       "venueName": "ADVANCED BEATS STUDIO And RECORD SHOP"
+    },
+    {
+      "id": "~boisdale-canary-wharf:events-fleetwood-mac-our-own-way-tickets-f6yjt1-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Fleetwood Mac: Our Own Way",
+      "url": "https://www.universe.com/events/fleetwood-mac-our-own-way-tickets-F6YJT1?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-06",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "21:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Classic Rock"
+      ],
+      "people": [
+        "fleetwood-mac-our-own-way"
+      ],
+      "venueName": "Boisdale, Canary Wharf"
     },
     {
       "id": "~cart-and-horses:events-megadeth-uk-brian-maiden-tickets-5jpntb-ref-ticketmaster",
@@ -48522,6 +48404,27 @@
         "tonedefs-a-tribute-to-the-deftones"
       ],
       "venueName": "New Cross Inn"
+    },
+    {
+      "id": "~new-river-studios:events-rancoeur-tickets-08wzsg-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Rancoeur",
+      "url": "https://www.universe.com/events/rancoeur-tickets-08WZSG?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-03-06",
+      "endDate": null,
+      "firstSeen": "2026-12-31",
+      "startTime": "19:30",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Rock/Oi!"
+      ],
+      "people": [
+        "rancoeur"
+      ],
+      "venueName": "New River Studios"
     },
     {
       "id": "~o2-forum-kentish-town:events-cult-of-luna-tickets-h0t1bn-ref-ticketmaster",
