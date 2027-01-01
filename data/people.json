@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:42:23.426Z",
+  "generatedAt": "2027-01-01T01:53:59.893Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -326,15 +326,6 @@
       ],
       "genres": [
         "Music"
-      ]
-    },
-    {
-      "id": "absolute",
-      "name": "ABSOLUTE.",
-      "kind": "music",
-      "genres": [
-        "Music/Electro House",
-        "Music/Disco House"
       ]
     },
     {
@@ -3064,17 +3055,6 @@
       ]
     },
     {
-      "id": "big-belly-stand-up-comedy-show",
-      "name": "Big Belly Stand Up Comedy Show",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917rMf0"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "big-big-train",
       "name": "Big Big Train",
       "kind": "music",
@@ -3249,15 +3229,6 @@
       ]
     },
     {
-      "id": "bimini",
-      "name": "Bimini",
-      "kind": "music",
-      "genres": [
-        "Music/Electro House",
-        "Music/Disco House"
-      ]
-    },
-    {
       "id": "birth-of-the-cool-70th-anniversary",
       "name": "Birth of the Cool 70th Anniversary",
       "kind": "music",
@@ -3308,6 +3279,20 @@
       ],
       "genres": [
         "Arts & Theatre/Theatre/Drama"
+      ]
+    },
+    {
+      "id": "black-is-the-colour-of-my-voice",
+      "name": "Black Is The Colour Of My Voice",
+      "kind": "theatre",
+      "links": {
+        "homepage": "https://thegarricktheatre.co.uk/tickets/black-is-the-color-of-my-voice/"
+      },
+      "tm": [
+        "K8vZ917NA57"
+      ],
+      "genres": [
+        "Arts & Theatre/Theatre/Musical"
       ]
     },
     {
@@ -4551,17 +4536,6 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Ambient"
-      ]
-    },
-    {
-      "id": "cafe-mambo-ibiza",
-      "name": "Cafe Mambo Ibiza",
-      "kind": "music",
-      "tm": [
-        "K8vZ9174D00"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
       ]
     },
     {
@@ -6381,22 +6355,6 @@
       ]
     },
     {
-      "id": "crazy-p",
-      "name": "Crazy P",
-      "kind": "music",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/6jOz2B9qeID4dLP1o8bFGf?autoplay=true",
-        "wiki": "https://en.wikipedia.org/wiki/Crazy_P",
-        "youtube": "https://www.youtube.com/user/crazypmusic"
-      },
-      "tm": [
-        "K8vZ917o3G7"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Club Dance"
-      ]
-    },
-    {
       "id": "creep-show",
       "name": "Creep Show",
       "kind": "music",
@@ -7083,17 +7041,6 @@
       ],
       "genres": [
         "Music/Rock/Alternative Rock"
-      ]
-    },
-    {
-      "id": "dave-fulton",
-      "name": "Dave Fulton",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917oj5V"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -8365,17 +8312,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "dnb-allstars",
-      "name": "DnB Allstars",
-      "kind": "music",
-      "tm": [
-        "K8vZ917rS5f"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Drum 'n' Bass"
       ]
     },
     {
@@ -11500,16 +11436,6 @@
       ]
     },
     {
-      "id": "ghost-uk",
-      "name": "Ghost UK",
-      "kind": "music",
-      "genres": [
-        "Music/Metal",
-        "Music/Covers Band/Tribute Act",
-        "Music/Nu Metal"
-      ]
-    },
-    {
       "id": "ghost-uk-a-tribute-to-the-band-ghost",
       "name": "Ghost UK: A Tribute to the band Ghost",
       "kind": "music",
@@ -11757,17 +11683,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "gordon-mac-mbe",
-      "name": "Gordon Mac MBE",
-      "kind": "music",
-      "tm": [
-        "K8vZ917r9jV"
-      ],
-      "genres": [
-        "Music/R&B/R&B"
       ]
     },
     {
@@ -13280,17 +13195,6 @@
       ]
     },
     {
-      "id": "horse-meat-disco",
-      "name": "Horse Meat Disco",
-      "kind": "music",
-      "tm": [
-        "K8vZ9178pMV"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ]
-    },
-    {
       "id": "horsebastard",
       "name": "Horsebastard",
       "kind": "music",
@@ -13538,17 +13442,6 @@
       ]
     },
     {
-      "id": "i-love-reggaeton",
-      "name": "I Love Reggaeton",
-      "kind": "music",
-      "tm": [
-        "K8vZ917jYRV"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ]
-    },
-    {
       "id": "iamddb",
       "name": "IAMDDB",
       "kind": "music",
@@ -13589,17 +13482,6 @@
       ],
       "genres": [
         "Music/Country/Country"
-      ]
-    },
-    {
-      "id": "ian-shaw",
-      "name": "Ian Shaw",
-      "kind": "music",
-      "tm": [
-        "K8vZ917CSo0"
-      ],
-      "genres": [
-        "Music/Rock/Pop"
       ]
     },
     {
@@ -14091,15 +13973,6 @@
       ],
       "genres": [
         "Music/Metal/Heavy Metal"
-      ]
-    },
-    {
-      "id": "ion-maiden",
-      "name": "Ion Maiden",
-      "kind": "music",
-      "genres": [
-        "Music/Metal",
-        "Music/Covers Band/Tribute Act"
       ]
     },
     {
@@ -15586,17 +15459,6 @@
       ]
     },
     {
-      "id": "jon-jules",
-      "name": "Jon Jules",
-      "kind": "music",
-      "tm": [
-        "K8vZ917rpm0"
-      ],
-      "genres": [
-        "Music/R&B/Pop-Soul"
-      ]
-    },
-    {
       "id": "jon-onabowu",
       "name": "Jon Onabowu",
       "kind": "music",
@@ -16340,11 +16202,6 @@
       ]
     },
     {
-      "id": "kat-boyce",
-      "name": "KAT Boyce",
-      "kind": "comedy"
-    },
-    {
       "id": "kataklysm",
       "name": "Kataklysm",
       "kind": "music",
@@ -16487,7 +16344,7 @@
     },
     {
       "id": "kelvin-momo",
-      "name": "kelvin momo",
+      "name": "Kelvin Momo",
       "kind": "music",
       "links": {
         "spotify": "https://open.spotify.com/artist/4VlxI0WKDh7HFgHjXcfj6v"
@@ -19360,20 +19217,6 @@
       ]
     },
     {
-      "id": "mary-bourke",
-      "name": "Mary Bourke",
-      "kind": "comedy",
-      "links": {
-        "instagram": "https://www.instagram.com/marybourkecomic/"
-      },
-      "tm": [
-        "K8vZ917rzVV"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "maryam",
       "name": "Maryam",
       "kind": "music",
@@ -19639,17 +19482,6 @@
       ],
       "genres": [
         "Music/New Age/Progressive Electronic"
-      ]
-    },
-    {
-      "id": "mayor-of-londons-new-years-eve-fireworks",
-      "name": "Mayor of London's New Year's Eve Fireworks",
-      "kind": "other",
-      "tm": [
-        "K8vZ917quP7"
-      ],
-      "genres": [
-        "Miscellaneous/Fairs & Festivals/Fairs & Festivals"
       ]
     },
     {
@@ -21618,39 +21450,6 @@
       ]
     },
     {
-      "id": "new-years-eve-metal-heart-party",
-      "name": "NEW YEAR’S EVE – METAL HEART PARTY",
-      "kind": "music",
-      "tm": [
-        "K8vZ917rgq0"
-      ],
-      "genres": [
-        "Music/Metal/Metal"
-      ]
-    },
-    {
-      "id": "new-years-eve-at-jazz-cafe",
-      "name": "New Year's Eve at Jazz Cafe",
-      "kind": "music",
-      "tm": [
-        "K8vZ917-TL7"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ]
-    },
-    {
-      "id": "new-years-eve-comedy-and-after-show-party",
-      "name": "New Years Eve Comedy and After Show Party",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917O23f"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ]
-    },
-    {
       "id": "newen-afrobeat",
       "name": "Newen Afrobeat",
       "kind": "music",
@@ -21710,14 +21509,6 @@
       ],
       "genres": [
         "Music/Rock/Alternative Rock"
-      ]
-    },
-    {
-      "id": "nickelback-uk",
-      "name": "Nickelback UK",
-      "kind": "music",
-      "genres": [
-        "Music/Hard Rock"
       ]
     },
     {
@@ -24633,15 +24424,6 @@
       ]
     },
     {
-      "id": "red-hot-chili-peppers-uk-tribute-band",
-      "name": "Red Hot Chili peppers UK - Tribute Band",
-      "kind": "music",
-      "genres": [
-        "Music/Rock",
-        "Music/Covers Band/Tribute Act"
-      ]
-    },
-    {
       "id": "red-hot-chili-peppers-uk-tribute",
       "name": "Red Hot Chili Peppers Uk -Tribute",
       "kind": "music",
@@ -24890,7 +24672,7 @@
     {
       "id": "richard-blackwood",
       "name": "Richard Blackwood",
-      "kind": "comedy",
+      "kind": "music",
       "tm": [
         "K8vZ917ovK7"
       ],
@@ -25369,17 +25151,6 @@
       ],
       "genres": [
         "Music/Dance/Electronic/Club Dance"
-      ]
-    },
-    {
-      "id": "ronnie-herel",
-      "name": "Ronnie Herel",
-      "kind": "music",
-      "tm": [
-        "K8vZ917fEz7"
-      ],
-      "genres": [
-        "Music/Hip-Hop/Rap/Urban"
       ]
     },
     {
@@ -26083,17 +25854,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "sandy-rivera",
-      "name": "Sandy Rivera",
-      "kind": "music",
-      "tm": [
-        "K8vZ917q7J7"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
       ]
     },
     {
@@ -27603,7 +27363,7 @@
     },
     {
       "id": "some-kind-of-metallica",
-      "name": "Some Kind Of Metallica",
+      "name": "Some Kind of Metallica",
       "kind": "music",
       "links": {
         "instagram": "https://www.instagram.com/somekindofmetallicauk/"
@@ -29423,15 +29183,6 @@
       ]
     },
     {
-      "id": "the-animals",
-      "name": "The Animals",
-      "kind": "music",
-      "genres": [
-        "Music/Rock",
-        "Music/Blues"
-      ]
-    },
-    {
       "id": "the-animals-and-friends",
       "name": "The Animals and Friends",
       "kind": "music",
@@ -29683,17 +29434,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "the-brit-funk-assoication",
-      "name": "The Brit Funk Assoication",
-      "kind": "music",
-      "genres": [
-        "Music/R&B",
-        "Music/Jazz",
-        "Music/Soul",
-        "Music/Funk"
       ]
     },
     {
@@ -30209,17 +29949,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "the-friday-night-show-at-up-the-creek",
-      "name": "The Friday Night Show At Up the Creek",
-      "kind": "comedy",
-      "tm": [
-        "K8vZ917qxb0"
-      ],
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
       ]
     },
     {
@@ -31118,20 +30847,6 @@
       ],
       "genres": [
         "Music/Rock/Pop"
-      ]
-    },
-    {
-      "id": "the-paddington-bear-experience",
-      "name": "The Paddington Bear Experience",
-      "kind": "family",
-      "links": {
-        "homepage": "https://paddingtonbearexperience.com/"
-      },
-      "tm": [
-        "K8vZ917qXAV"
-      ],
-      "genres": [
-        "Miscellaneous/Family"
       ]
     },
     {
@@ -35056,360 +34771,6 @@
   ],
   "elsewhere": [
     {
-      "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "ABBA Voyage",
-      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L15&date=2026-12-31&time=3.00PM",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": "2027-08-30",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-31",
-        "times": [],
-        "days": "101100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
-      },
-      "genres": [
-        "Music/Pop/Electro Pop"
-      ],
-      "people": [
-        "abba-voyage"
-      ],
-      "venueName": "ABBA Arena"
-    },
-    {
-      "id": "~blue-note-london:event-2300655ae3a9126d",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "New Year's Eve with The Brand New Heavies",
-      "url": "https://www.ticketmaster.co.uk/new-years-eve-with-the-brand-london-31-12-2026/event/2300655AE3A9126D",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/e/0bb/a42d8fba-78ee-41ae-b88d-c2e00e5730bb_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Doors will open at 6pm, two hours before the start of the event, at 8pm.",
-      "genres": [
-        "Music/Hip-Hop/Rap/Trap"
-      ],
-      "people": [
-        "the-brand-new-heavies"
-      ],
-      "venueName": "Blue Note London"
-    },
-    {
-      "id": "~boisdale-canary-wharf:events-mi-soul-radio-new-years-eve-2026-tickets-w46jtl-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Mi-Soul Radio New Year's Eve 2026",
-      "url": "https://www.universe.com/events/mi-soul-radio-new-years-eve-2026-tickets-W46JTL?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-12-15",
-      "startTime": "19:00",
-      "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/R&B/Classic R&B"
-      ],
-      "people": [
-        "mi-soul",
-        "gordon-mac-mbe",
-        "ronnie-herel",
-        "jon-jules"
-      ],
-      "venueName": "Boisdale, Canary Wharf"
-    },
-    {
-      "id": "~cart-and-horses:events-new-year-s-eve-2026-metal-heart-metal-djs-tickets-c3s94g-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "NEW YEAR’S EVE 2026: METAL HEART + METAL DJs",
-      "url": "https://www.universe.com/events/new-year-s-eve-2026-metal-heart-metal-djs-tickets-C3S94G?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-04",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Metal/Metal"
-      ],
-      "people": [
-        "new-years-eve-metal-heart-party"
-      ],
-      "venueName": "Cart & Horses"
-    },
-    {
-      "id": "~central-london:event-35006547cbcc8880",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Mayor of London's New Year's Eve Fireworks 2026",
-      "url": "https://www.ticketmaster.co.uk/mayor-of-londons-new-years-eve-london-31-12-2026/event/35006547CBCC8880",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/a/3a7/c343b2e4-77e9-4456-98a4-562b284ce3a7_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "Children under 16 years old must be accompanied by a guardian (18 or over) at all times. N.B This event is not suitable for small children, as it will be very busy and loud. For bigger families and groups, another adult in the family or group can buy up to the same number of tick",
-      "genres": [
-        "Miscellaneous/Fairs & Festivals/Fairs & Festivals"
-      ],
-      "people": [
-        "mayor-of-londons-new-years-eve-fireworks"
-      ],
-      "venueName": "Central London"
-    },
-    {
-      "id": "~electric-brixton:events-i-love-reggaeton-new-years-eve-2027-party-electric-brixton-tickets-ktsjfp",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "I LOVE REGGAETON NEW YEAR'S EVE 2027 PARTY @ ELECTRIC BRIXTON",
-      "url": "https://www.universe.com/events/i-love-reggaeton-new-years-eve-2027-party-electric-brixton-tickets-KTSJFP?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-12-08",
-      "startTime": "22:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ],
-      "people": [
-        "i-love-reggaeton"
-      ],
-      "venueName": "Electric Brixton"
-    },
-    {
-      "id": "~jazz-cafe:events-new-years-eve-at-jazz-cafe-tickets-kn46wb-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "New Year's Eve at Jazz Cafe",
-      "url": "https://www.universe.com/events/new-years-eve-at-jazz-cafe-tickets-KN46WB?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ],
-      "people": [
-        "new-years-eve-at-jazz-cafe"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~outernet-live:event-3700656cb56b9683",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "New Years Eve Extravaganza: Crazy P, Horse Meat Disco",
-      "url": "https://www.ticketmaster.co.uk/new-years-eve-extravaganza-crazy-p-london-31-12-2026/event/3700656CB56B9683",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-18",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Amapiano"
-      ],
-      "people": [
-        "crazy-p",
-        "horse-meat-disco"
-      ],
-      "venueName": "Outernet Live"
-    },
-    {
-      "id": "~seven-dials-42-earlham-street-london-wc2:nye-sofar-sounds-43191156",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "NYE Sofar Sounds",
-      "url": "https://www.skiddle.com/whats-on/London/Seven-Dials-42-Earlham-Street-London-WC2H-9LJ--And-573/NYE-Sofar-Sounds/43191156/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-12-25",
-      "startTime": "20:00",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/d/5/a/2472751_7ffd791b_nye-sofar-sounds.jpg",
-      "description": "To end 2026, we're blowing the roof off Seven Dials Market (not literally). Join us for ate, loud live music in Covent Garden.",
-      "genres": [
-        "Music/Electro House",
-        "Music/Disco House"
-      ],
-      "people": [
-        "absolute",
-        "bimini"
-      ],
-      "venueName": "Seven Dials 42 Earlham Street London WC2H 9LJ And 573"
-    },
-    {
-      "id": "~seven-dials-club:events-new-years-eve-comedy-covent-garden-tickets-vbcsmg-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "New Year's Eve Comedy, Covent Garden",
-      "url": "https://www.universe.com/events/new-years-eve-comedy-covent-garden-tickets-VBCSMG?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "comedy-carnival",
-        "mary-bourke",
-        "dave-fulton"
-      ],
-      "venueName": "Seven Dials Club"
-    },
-    {
-      "id": "~the-broadcaster:events-cafe-mambo-ibiza-nye-london-rooftop-party-tickets-5g7m9d-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Cafe Mambo Ibiza NYE London Rooftop Party",
-      "url": "https://www.universe.com/events/cafe-mambo-ibiza-nye-london-rooftop-party-tickets-5G7M9D?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "20:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ],
-      "people": [
-        "cafe-mambo-ibiza"
-      ],
-      "venueName": "The Broadcaster"
-    },
-    {
-      "id": "~the-cross:events-ritual-nye-masked-ball-with-kings-of-tomorrow-tickets-07zck4-ref-ticketma",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Ritual NYE Masked Ball with Kings of Tomorrow",
-      "url": "https://www.universe.com/events/ritual-nye-masked-ball-with-kings-of-tomorrow-tickets-07ZCK4?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "21:00",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ],
-      "people": [
-        "sandy-rivera"
-      ],
-      "venueName": "The Cross"
-    },
-    {
-      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Great Christmas Feast",
-      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2K&date=2026-12-31&time=12.45PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-28",
-      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "the-great-christmas-feast"
-      ],
-      "venueName": "The Lost Estate"
-    },
-    {
-      "id": "~the-phoenix:events-old-school-indie-nye-party-thu-31-december-8-30pm-18-90-sold-tickets-k4db",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Old School Indie NYE Party - Thu 31 December, 8:30pm (18+) 90% sold",
-      "url": "https://www.universe.com/events/old-school-indie-nye-party-thu-31-december-8-30pm-18-90-sold-tickets-K4DBGV?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-12-31",
-      "startTime": "20:30",
-      "image": "https://s1.ticketm.net/dam/a/5a7/e30aa7b5-613e-4355-884e-1c23852cb5a7_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Alternative/Indie Rock"
-      ],
-      "people": [
-        "an-afternoon-of-indie-indie-for-the-over-30s"
-      ],
-      "venueName": "The Phoenix"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24K&date=2026-12-31&time=4.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": "2027-12-30",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2026-12-31",
-        "times": [],
-        "days": "1111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111101111010111"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
-    },
-    {
-      "id": "~vortex-jazz-club:events-ian-shaws-new-years-eve-bash-tickets-bgst1m-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Ian Shaw's New Year's Eve Bash",
-      "url": "https://www.universe.com/events/ian-shaws-new-years-eve-bash-tickets-BGST1M?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "21:30",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Rock/Pop"
-      ],
-      "people": [
-        "ian-shaw"
-      ],
-      "venueName": "Vortex Jazz Club"
-    },
-    {
       "id": "~city-of-westminster:event-350064d6acd1b599",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35521,6 +34882,56 @@
         "the-real-thing"
       ],
       "venueName": "Jazz Cafe"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24M&date=2027-01-01&time=7.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2027-01-01",
+        "times": [],
+        "days": "111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111001111100111110011111011110101111"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
+    },
+    {
+      "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "ABBA Voyage",
+      "url": "https://theatre.ticketmaster.co.uk/book/1H8DJ-abba-voyage-admissions/#perf=1H8DJ-L1J&date=2027-01-02&time=3.00PM",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-02",
+      "endDate": "2027-08-30",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/ff6/ee6672ad-77bc-4de3-b7c8-8a8ebf5bfff6_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2027-01-02",
+        "times": [],
+        "days": "1100111110011111001111100111110011111001111110111110011111001111100111110011111001111110111110011111001111100111110011111101111100111110011111000011110111111001111100111110011111001111100111110011111001111100111110011111001111100111110111111"
+      },
+      "genres": [
+        "Music/Pop/Electro Pop"
+      ],
+      "people": [
+        "abba-voyage"
+      ],
+      "venueName": "ABBA Arena"
     },
     {
       "id": "~blue-note-london:event-2300655eafe013e0",
@@ -35652,6 +35063,27 @@
         "soul-city"
       ],
       "venueName": "Jazz Cafe"
+    },
+    {
+      "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Great Christmas Feast",
+      "url": "https://theatre.ticketmaster.co.uk/book/1JB08-the-great-christmas-feast-2026/#perf=1JB08-2L&date=2027-01-02&time=12.45PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-02",
+      "endDate": null,
+      "firstSeen": "2026-11-28",
+      "startTime": "12:45",
+      "image": "https://s1.ticketm.net/dam/a/9ab/a27a8570-6e43-496c-9bee-70b5692ad9ab_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "the-great-christmas-feast"
+      ],
+      "venueName": "The Lost Estate"
     },
     {
       "id": "~vortex-jazz-club:events-tony-kofi-and-the-organisation-celebrates-lou-donaldson-tickets-47gcyk-re",
@@ -37374,8 +36806,7 @@
         "mr-cee",
         "kat-b",
         "sharifa-butterfly",
-        "diesel",
-        "kat-boyce"
+        "diesel"
       ],
       "venueName": "Top Secret Comedy Club"
     },
@@ -37420,8 +36851,7 @@
       ],
       "people": [
         "the-animals-and-friends",
-        "geno-washington",
-        "the-animals"
+        "geno-washington"
       ],
       "venueName": "229"
     },
@@ -37633,8 +37063,7 @@
         "Music/Rock/Rock"
       ],
       "people": [
-        "red-hot-chili-peppers-uk-tribute",
-        "red-hot-chili-peppers-uk-tribute-band"
+        "red-hot-chili-peppers-uk-tribute"
       ],
       "venueName": "New Cross Inn"
     },
@@ -41963,16 +41392,16 @@
       "venueName": "The Lower Third"
     },
     {
-      "id": "~the-troubadour:events-theo-zellus-george-charlton-more-tba-tickets-gh4cdv-ref-ticketmaster",
+      "id": "~the-troubadour:events-theo-zellus-george-charlton-jade-morgan-kelly-tickets-gh4cdv-ref-ticketma",
       "venueId": "",
       "sourceId": "ticketmaster",
-      "title": "THEO ZELLUS + GEORGE CHARLTON + MORE TBA",
-      "url": "https://www.universe.com/events/theo-zellus-george-charlton-more-tba-tickets-GH4CDV?ref=ticketmaster",
+      "title": "THEO ZELLUS + GEORGE CHARLTON + JADE MORGAN KELLY",
+      "url": "https://www.universe.com/events/theo-zellus-george-charlton-jade-morgan-kelly-tickets-GH4CDV?ref=ticketmaster",
       "type": "concert",
       "category": "shows",
       "startDate": "2027-02-04",
       "endDate": null,
-      "firstSeen": "2026-12-03",
+      "firstSeen": "2027-01-01",
       "startTime": "19:30",
       "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
       "genres": [
@@ -42245,8 +41674,7 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ion-maiden-fully-charged-tribute-to-iron-maiden",
-        "ion-maiden"
+        "ion-maiden-fully-charged-tribute-to-iron-maiden"
       ],
       "venueName": "New Cross Inn"
     },
@@ -43906,8 +43334,7 @@
       ],
       "people": [
         "tom-browne",
-        "brit-funk-association",
-        "the-brit-funk-assoication"
+        "brit-funk-association"
       ],
       "venueName": "229"
     },
@@ -44086,8 +43513,7 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ghost-uk-a-tribute-to-the-band-ghost",
-        "ghost-uk"
+        "ghost-uk-a-tribute-to-the-band-ghost"
       ],
       "venueName": "New Cross Inn"
     },
@@ -47161,8 +46587,7 @@
         "Music/Alternative/Alternative"
       ],
       "people": [
-        "nickelback-uk-tribute-to-nickelback",
-        "nickelback-uk"
+        "nickelback-uk-tribute-to-nickelback"
       ],
       "venueName": "New Cross Inn"
     },
