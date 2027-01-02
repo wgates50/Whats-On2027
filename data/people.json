@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:53:59.893Z",
+  "generatedAt": "2027-01-02T01:58:18.054Z",
   "people": [
     {
       "id": "0-800-disco",
@@ -459,17 +459,6 @@
       ],
       "genres": [
         "Music/World/Afro-Beat"
-      ]
-    },
-    {
-      "id": "afro-house-party-at-jazz-cafe",
-      "name": "Afro-house Party at Jazz Cafe",
-      "kind": "music",
-      "tm": [
-        "K8vZ917OeRf"
-      ],
-      "genres": [
-        "Music/Dance/Electronic/World Dance"
       ]
     },
     {
@@ -5908,6 +5897,17 @@
       ],
       "genres": [
         "Music/Alternative/Alternative"
+      ]
+    },
+    {
+      "id": "cliffords",
+      "name": "Cliffords",
+      "kind": "music",
+      "tm": [
+        "K8vZ917q1gV"
+      ],
+      "genres": [
+        "Music/Rock/Alternative Rock"
       ]
     },
     {
@@ -11436,6 +11436,16 @@
       ]
     },
     {
+      "id": "ghost-uk",
+      "name": "Ghost UK",
+      "kind": "music",
+      "genres": [
+        "Music/Metal",
+        "Music/Covers Band/Tribute Act",
+        "Music/Nu Metal"
+      ]
+    },
+    {
       "id": "ghost-uk-a-tribute-to-the-band-ghost",
       "name": "Ghost UK: A Tribute to the band Ghost",
       "kind": "music",
@@ -13976,6 +13986,15 @@
       ]
     },
     {
+      "id": "ion-maiden",
+      "name": "Ion Maiden",
+      "kind": "music",
+      "genres": [
+        "Music/Metal",
+        "Music/Covers Band/Tribute Act"
+      ]
+    },
+    {
       "id": "ion-maiden-fully-charged-tribute-to-iron-maiden",
       "name": "Ion Maiden - Fully Charged Tribute to Iron Maiden",
       "kind": "music",
@@ -14798,6 +14817,20 @@
       ],
       "genres": [
         "Music/R&B/R&B"
+      ]
+    },
+    {
+      "id": "jazz-cafe-festival",
+      "name": "Jazz Cafe Festival",
+      "kind": "music",
+      "links": {
+        "instagram": "https://www.instagram.com/jazzcafefestival/"
+      },
+      "tm": [
+        "K8vZ917LxrV"
+      ],
+      "genres": [
+        "Music/R&B/Soul"
       ]
     },
     {
@@ -16202,6 +16235,11 @@
       ]
     },
     {
+      "id": "kat-boyce",
+      "name": "KAT Boyce",
+      "kind": "comedy"
+    },
+    {
       "id": "kataklysm",
       "name": "Kataklysm",
       "kind": "music",
@@ -16313,11 +16351,6 @@
       ]
     },
     {
-      "id": "kaytranada",
-      "name": "Kaytranada",
-      "kind": "music"
-    },
-    {
       "id": "keep-it-clean-for-the-hygiene-bank",
       "name": "Keep It Clean! for The Hygiene Bank",
       "kind": "comedy",
@@ -16344,7 +16377,7 @@
     },
     {
       "id": "kelvin-momo",
-      "name": "Kelvin Momo",
+      "name": "kelvin momo",
       "kind": "music",
       "links": {
         "spotify": "https://open.spotify.com/artist/4VlxI0WKDh7HFgHjXcfj6v"
@@ -17956,20 +17989,6 @@
       ],
       "genres": [
         "Music/Religious/Gospel"
-      ]
-    },
-    {
-      "id": "london-parade",
-      "name": "London Parade",
-      "kind": "family",
-      "links": {
-        "homepage": "https://londonparade.com/"
-      },
-      "tm": [
-        "K8vZ9174q_f"
-      ],
-      "genres": [
-        "Miscellaneous/Family"
       ]
     },
     {
@@ -21063,6 +21082,11 @@
       ]
     },
     {
+      "id": "nabil-abdul-rashid",
+      "name": "Nabil Abdul Rashid",
+      "kind": "comedy"
+    },
+    {
       "id": "nabil-abdulrashid",
       "name": "Nabil Abdulrashid",
       "kind": "comedy",
@@ -21509,6 +21533,14 @@
       ],
       "genres": [
         "Music/Rock/Alternative Rock"
+      ]
+    },
+    {
+      "id": "nickelback-uk",
+      "name": "Nickelback UK",
+      "kind": "music",
+      "genres": [
+        "Music/Hard Rock"
       ]
     },
     {
@@ -24424,6 +24456,15 @@
       ]
     },
     {
+      "id": "red-hot-chili-peppers-uk-tribute-band",
+      "name": "Red Hot Chili peppers UK - Tribute Band",
+      "kind": "music",
+      "genres": [
+        "Music/Rock",
+        "Music/Covers Band/Tribute Act"
+      ]
+    },
+    {
       "id": "red-hot-chili-peppers-uk-tribute",
       "name": "Red Hot Chili Peppers Uk -Tribute",
       "kind": "music",
@@ -24672,7 +24713,7 @@
     {
       "id": "richard-blackwood",
       "name": "Richard Blackwood",
-      "kind": "music",
+      "kind": "comedy",
       "tm": [
         "K8vZ917ovK7"
       ],
@@ -27363,7 +27404,7 @@
     },
     {
       "id": "some-kind-of-metallica",
-      "name": "Some Kind of Metallica",
+      "name": "Some Kind Of Metallica",
       "kind": "music",
       "links": {
         "instagram": "https://www.instagram.com/somekindofmetallicauk/"
@@ -28358,7 +28399,8 @@
         "K8vZ9171_27"
       ],
       "genres": [
-        "Music/Rock/Alternative Rock"
+        "Music/Rock/Alternative Rock",
+        "Music/Hardcore Punk"
       ]
     },
     {
@@ -29183,6 +29225,15 @@
       ]
     },
     {
+      "id": "the-animals",
+      "name": "The Animals",
+      "kind": "music",
+      "genres": [
+        "Music/Rock",
+        "Music/Blues"
+      ]
+    },
+    {
       "id": "the-animals-and-friends",
       "name": "The Animals and Friends",
       "kind": "music",
@@ -29434,6 +29485,17 @@
       ],
       "genres": [
         "Music/Rock/Pop"
+      ]
+    },
+    {
+      "id": "the-brit-funk-assoication",
+      "name": "The Brit Funk Assoication",
+      "kind": "music",
+      "genres": [
+        "Music/R&B",
+        "Music/Jazz",
+        "Music/Soul",
+        "Music/Funk"
       ]
     },
     {
@@ -33815,6 +33877,14 @@
       ]
     },
     {
+      "id": "wednesday-campanella",
+      "name": "Wednesday Campanella",
+      "kind": "music",
+      "genres": [
+        "Music/J-pop"
+      ]
+    },
+    {
       "id": "weezer",
       "name": "Weezer",
       "kind": "music",
@@ -34771,144 +34841,6 @@
   ],
   "elsewhere": [
     {
-      "id": "~city-of-westminster:event-350064d6acd1b599",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "London Parade 2027",
-      "url": "https://www.ticketmaster.co.uk/london-parade-2027-london-01-01-2027/event/350064D6ACD1B599",
-      "type": "family",
-      "category": "shows",
-      "startDate": "2027-01-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "13:00",
-      "image": "https://s1.ticketm.net/dam/a/282/ab97fa8f-fbcf-4724-ac67-c08b4cb29282_RETINA_LANDSCAPE_16_9.jpg",
-      "description": "London Parade 2027 London Parade 2027, now in its 41st year, will showcase the vim, vigour, talent and diversity of the remarkable city and indeed Country that it serves. An incredible mixture of over x70 wonderful entries from all over the World will be on hand to entertain you ",
-      "genres": [
-        "Miscellaneous/Family"
-      ],
-      "people": [
-        "london-parade"
-      ],
-      "venueName": "City of Westminster"
-    },
-    {
-      "id": "~comedy-carnival-covent-garden:events-international-stand-up-comedy-covent-garden-tickets-6sqnpd-ref-ticketmast",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "International Stand Up Comedy, Covent Garden",
-      "url": "https://www.universe.com/events/international-stand-up-comedy-covent-garden-tickets-6SQNPD?ref=ticketmaster",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2027-01-01",
-      "endDate": "2027-05-29",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2027-01-01",
-        "times": [
-          "20:00",
-          "20:30"
-        ],
-        "days": "22000002200000220000022000012200000220000122000002200001220000022000012200001220000122000002200000220000122000002200001220000022000012200000220000122"
-      },
-      "genres": [
-        "Arts & Theatre/Comedy/Comedy"
-      ],
-      "people": [
-        "comedy-carnival"
-      ],
-      "venueName": "Comedy Carnival Covent Garden"
-    },
-    {
-      "id": "~jazz-cafe:events-afro-house-party-at-jazz-cafe-tickets-nv69wq-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Afro-house Party at Jazz Cafe",
-      "url": "https://www.universe.com/events/afro-house-party-at-jazz-cafe-tickets-NV69WQ?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "22:30",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ],
-      "people": [
-        "club-nights-the-jazz-cafe",
-        "afro-house-party-at-jazz-cafe"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~jazz-cafe:events-new-years-day-p-montana-all-night-long-tickets-cjbk4r-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "New Years Day: P Montana (All Night Long)",
-      "url": "https://www.universe.com/events/new-years-day-p-montana-all-night-long-tickets-CJBK4R?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-01",
-      "endDate": null,
-      "firstSeen": "2026-11-02",
-      "startTime": "22:30",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music/Dance/Electronic/Dance/Electronic"
-      ],
-      "people": [
-        "club-nights-the-jazz-cafe"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~jazz-cafe:events-the-real-thing-tickets-xrl97h-ref-ticketmaster",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "The Real Thing",
-      "url": "https://www.universe.com/events/the-real-thing-tickets-XRL97H?ref=ticketmaster",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-02",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
-      "genres": [
-        "Music"
-      ],
-      "people": [
-        "the-real-thing"
-      ],
-      "venueName": "Jazz Cafe"
-    },
-    {
-      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
-      "venueId": "",
-      "sourceId": "ticketmaster",
-      "title": "Magic Mike Live!",
-      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24M&date=2027-01-01&time=7.00PM",
-      "type": "show",
-      "category": "shows",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "firstSeen": "2026-11-02",
-      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
-      "schedule": {
-        "from": "2027-01-01",
-        "times": [],
-        "days": "111.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................11111001111100111110011111001111100111110011111001111100111110011111001111100111110011111011110101111"
-      },
-      "genres": [
-        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
-      ],
-      "people": [
-        "magic-mike-live"
-      ],
-      "venueName": "The Theatre at the Hippodrome Casino"
-    },
-    {
       "id": "~abba-arena:book-1h8dj-abba-voyage-admissions",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -34979,6 +34911,34 @@
       "venueName": "Boisdale, Canary Wharf"
     },
     {
+      "id": "~comedy-carnival-covent-garden:events-international-stand-up-comedy-covent-garden-tickets-6sqnpd-ref-ticketmast",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "International Stand Up Comedy, Covent Garden",
+      "url": "https://www.universe.com/events/international-stand-up-comedy-covent-garden-tickets-6SQNPD?ref=ticketmaster",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-02",
+      "endDate": "2027-05-29",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/c32/a105cee3-8277-4651-8115-567d507a7c32_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2027-01-02",
+        "times": [
+          "20:00",
+          "20:30"
+        ],
+        "days": "2000002200000220000022000012200000220000122000002200001220000022000012200001220000122000002200000220000122000002200001220000022000012200000220000122"
+      },
+      "genres": [
+        "Arts & Theatre/Comedy/Comedy"
+      ],
+      "people": [
+        "comedy-carnival"
+      ],
+      "venueName": "Comedy Carnival Covent Garden"
+    },
+    {
       "id": "~comedy-carnival-covent-garden:events-saturday-comedy-club-london-covent-garden-tickets-2pxh4g-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -34998,28 +34958,6 @@
         "comedy-carnival"
       ],
       "venueName": "Comedy Carnival Covent Garden"
-    },
-    {
-      "id": "~drumsheds-london:kaytranada-concert-43419734",
-      "venueId": "",
-      "sourceId": "skiddle",
-      "title": "KAYTRANADA Concert",
-      "url": "https://www.skiddle.com/whats-on/London/Drumsheds-London/KAYTRANADA-Concert/43419734/",
-      "type": "concert",
-      "category": "shows",
-      "startDate": "2027-01-02",
-      "endDate": null,
-      "firstSeen": "2026-12-31",
-      "startTime": "15:00",
-      "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
-      "description": "Kaytranada concert - Drumsheds",
-      "genres": [
-        "Live music"
-      ],
-      "people": [
-        "kaytranada"
-      ],
-      "venueName": "Drumsheds London"
     },
     {
       "id": "~jazz-cafe:events-riva-starr-tickets-hk0l26-ref-ticketmaster",
@@ -35065,6 +35003,27 @@
       "venueName": "Jazz Cafe"
     },
     {
+      "id": "~jazz-cafe:events-the-real-thing-tickets-l7znxf-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "The Real Thing",
+      "url": "https://www.universe.com/events/the-real-thing-tickets-L7ZNXF?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-01-02",
+      "endDate": null,
+      "firstSeen": "2027-01-02",
+      "startTime": "18:30",
+      "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music"
+      ],
+      "people": [
+        "the-real-thing"
+      ],
+      "venueName": "Jazz Cafe"
+    },
+    {
       "id": "~the-lost-estate:book-1jb08-the-great-christmas-feast-2026",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -35084,6 +35043,31 @@
         "the-great-christmas-feast"
       ],
       "venueName": "The Lost Estate"
+    },
+    {
+      "id": "~the-theatre-at-the-hippodrome-casino:book-1fhac-magic-mike-live-bp-9",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Magic Mike Live!",
+      "url": "https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/#perf=1FHAC-24N&date=2027-01-02&time=4.00PM",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-01-02",
+      "endDate": "2028-01-01",
+      "firstSeen": "2026-11-02",
+      "image": "https://s1.ticketm.net/dam/a/3e7/62c8d4be-2b0c-4ecc-a11c-5912742693e7_RETINA_LANDSCAPE_16_9.jpg",
+      "schedule": {
+        "from": "2027-01-02",
+        "times": [],
+        "days": "11.........1111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110011111.......................111110011111001111100111110011111001111100111110011111001111100111110011111001111100111110111101011111"
+      },
+      "genres": [
+        "Arts & Theatre/Miscellaneous Theatre/Miscellaneous Theatre"
+      ],
+      "people": [
+        "magic-mike-live"
+      ],
+      "venueName": "The Theatre at the Hippodrome Casino"
     },
     {
       "id": "~vortex-jazz-club:events-tony-kofi-and-the-organisation-celebrates-lou-donaldson-tickets-47gcyk-re",
@@ -36806,7 +36790,8 @@
         "mr-cee",
         "kat-b",
         "sharifa-butterfly",
-        "diesel"
+        "diesel",
+        "kat-boyce"
       ],
       "venueName": "Top Secret Comedy Club"
     },
@@ -36851,7 +36836,8 @@
       ],
       "people": [
         "the-animals-and-friends",
-        "geno-washington"
+        "geno-washington",
+        "the-animals"
       ],
       "venueName": "229"
     },
@@ -37063,7 +37049,8 @@
         "Music/Rock/Rock"
       ],
       "people": [
-        "red-hot-chili-peppers-uk-tribute"
+        "red-hot-chili-peppers-uk-tribute",
+        "red-hot-chili-peppers-uk-tribute-band"
       ],
       "venueName": "New Cross Inn"
     },
@@ -38772,9 +38759,6 @@
       "firstSeen": "2026-11-02",
       "startTime": "15:00",
       "image": "https://s1.ticketm.net/dam/a/fe0/0d9f4814-a13d-4936-828f-ea67fbee1fe0_RETINA_LANDSCAPE_16_9.jpg",
-      "onSale": {
-        "start": "2027-01-23T15:00:00Z"
-      },
       "genres": [
         "Music/Alternative/Adult Alternative Pop/Rock"
       ],
@@ -41674,7 +41658,8 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ion-maiden-fully-charged-tribute-to-iron-maiden"
+        "ion-maiden-fully-charged-tribute-to-iron-maiden",
+        "ion-maiden"
       ],
       "venueName": "New Cross Inn"
     },
@@ -43334,7 +43319,8 @@
       ],
       "people": [
         "tom-browne",
-        "brit-funk-association"
+        "brit-funk-association",
+        "the-brit-funk-assoication"
       ],
       "venueName": "229"
     },
@@ -43513,7 +43499,8 @@
         "Music/Metal/Metal"
       ],
       "people": [
-        "ghost-uk-a-tribute-to-the-band-ghost"
+        "ghost-uk-a-tribute-to-the-band-ghost",
+        "ghost-uk"
       ],
       "venueName": "New Cross Inn"
     },
@@ -45444,6 +45431,30 @@
       "venueName": "The Grace, London"
     },
     {
+      "id": "~the-lexington:events-cliffords-tickets-27sv9z-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Cliffords",
+      "url": "https://www.universe.com/events/cliffords-tickets-27SV9Z?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-02-23",
+      "endDate": null,
+      "firstSeen": "2027-01-02",
+      "startTime": "19:00",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "onSale": {
+        "start": "2027-01-06T10:00:00Z"
+      },
+      "genres": [
+        "Music/Rock/Alternative Rock"
+      ],
+      "people": [
+        "cliffords"
+      ],
+      "venueName": "The Lexington"
+    },
+    {
       "id": "~the-lower-third:events-wizthemc-tickets-czn5h7-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -46587,7 +46598,8 @@
         "Music/Alternative/Alternative"
       ],
       "people": [
-        "nickelback-uk-tribute-to-nickelback"
+        "nickelback-uk-tribute-to-nickelback",
+        "nickelback-uk"
       ],
       "venueName": "New Cross Inn"
     },
@@ -51712,6 +51724,50 @@
       "venueName": "The Garage"
     },
     {
+      "id": "~earth-evolutionary-arts-hackney:wednesday-campanella-europe-2027-tour-vip-package-43181447",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Wednesday Campanella Europe 2027 Tour : VIP Package",
+      "url": "https://www.skiddle.com/whats-on/London/EartH-%28Evolutionary-Arts-Hackney%29/Wednesday-Campanella-Europe-2027-Tour--VIP-Package/43181447/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-01",
+      "endDate": null,
+      "firstSeen": "2027-01-02",
+      "startTime": "19:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/8/f/8/2470775_77a1835f_wednesday-campanella-europe-2027-tour-vip-package.jpg",
+      "description": "Our VIP UPGRADE includes an exclusive gift pack plus early entry to the venue for merch shopping and finding your favourite place to watch the show",
+      "genres": [
+        "Music/J-pop"
+      ],
+      "people": [
+        "wednesday-campanella"
+      ],
+      "venueName": "EartH (Evolutionary Arts Hackney)"
+    },
+    {
+      "id": "~earth-evolutionary-arts-hackney:wednesday-campanella-europe-2027-tour-vvip-tickets-43180286",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "Wednesday Campanella Europe 2027 Tour : VVIP Tickets!",
+      "url": "https://www.skiddle.com/whats-on/London/EartH-%28Evolutionary-Arts-Hackney%29/Wednesday-Campanella-Europe-2027-Tour--VVIP-Tickets/43180286/",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-04-01",
+      "endDate": null,
+      "firstSeen": "2027-01-02",
+      "startTime": "19:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/0/1/f/2470316_7afe285b_wednesday-campanella-europe-2027-tour-vvip-tickets-.jpg",
+      "description": "VVIP UPGRADE includes all the VIP items plus meet&greet with the band! Early entry for merch & favourite place to watch the show plus exclusive gifts",
+      "genres": [
+        "Music/J-pop"
+      ],
+      "people": [
+        "wednesday-campanella"
+      ],
+      "venueName": "EartH (Evolutionary Arts Hackney)"
+    },
+    {
       "id": "~koko:events-moses-boyd-tickets-nvt05s-ref-ticketmaster",
       "venueId": "",
       "sourceId": "ticketmaster",
@@ -51752,6 +51808,28 @@
         "strung-out"
       ],
       "venueName": "New Cross Inn"
+    },
+    {
+      "id": "~the-top-secret-comedy-club:cobo-comedy-shutdown-april-fools-in-london-43161923",
+      "venueId": "",
+      "sourceId": "skiddle",
+      "title": "COBO : Comedy Shutdown April Fools in London",
+      "url": "https://www.skiddle.com/whats-on/London/The-Top-Secret-Comedy-Club/COBO--Comedy-Shutdown-April-Fools-in-London/43161923/",
+      "type": "show",
+      "category": "shows",
+      "startDate": "2027-04-01",
+      "endDate": null,
+      "firstSeen": "2027-01-02",
+      "startTime": "19:00",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/e/e/c/2467681_e146c53d_cobo-comedy-shutdown-april-fools-in-london.jpg",
+      "description": "Bring your friends, family or crew and get ready for an unforgettable evening powered by some of the sharpest comedians in the game",
+      "genres": [
+        "Comedy"
+      ],
+      "people": [
+        "nabil-abdul-rashid"
+      ],
+      "venueName": "The Top Secret Comedy Club"
     },
     {
       "id": "~top-secret-comedy-club:events-cobo-comedy-shutdown-april-fools-london-tickets-d9l8w4-ref-ticketmaster",
@@ -59858,6 +59936,28 @@
         "the-claim"
       ],
       "venueName": "100 Club"
+    },
+    {
+      "id": "~burgess-park:events-jazz-cafe-festival-2027-ezra-collective-tickets-f0x41d-ref-ticketmaster",
+      "venueId": "",
+      "sourceId": "ticketmaster",
+      "title": "Jazz Cafe Festival 2027: Ezra Collective",
+      "url": "https://www.universe.com/events/jazz-cafe-festival-2027-ezra-collective-tickets-F0X41D?ref=ticketmaster",
+      "type": "concert",
+      "category": "shows",
+      "startDate": "2027-08-01",
+      "endDate": null,
+      "firstSeen": "2027-01-02",
+      "startTime": "12:00",
+      "image": "https://s1.ticketm.net/dam/a/398/2b4ffdcf-d915-48f8-862f-15928d5d3398_RETINA_LANDSCAPE_16_9.jpg",
+      "genres": [
+        "Music/Jazz/African Jazz"
+      ],
+      "people": [
+        "ezra-collective",
+        "jazz-cafe-festival"
+      ],
+      "venueName": "Burgess Park"
     },
     {
       "id": "~hampton-court:event-1f0065718f6730ab",
